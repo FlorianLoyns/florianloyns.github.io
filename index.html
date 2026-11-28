@@ -374,6 +374,7 @@
     .case-link .case-q { color: var(--muted); font-weight: 500; }
     .case-link .case-cta { color: var(--teal-dark); font-weight: 600; white-space: nowrap; }
     .case-link:hover .case-cta { text-decoration: underline; }
+    .card.marine .case-link .case-cta { color: var(--marine-dark); }
 
     /* GitHub-Sterne (aus stars.json, erst ab 5) */
     .star-badge {
@@ -958,12 +959,18 @@
             <span class="cta">Jetzt nutzen →</span>
           </a>
 
-          <a class="card marine" data-repo="osce-planer" href="https://florianloyns.com/osce-planer/">
+          <div class="card marine" data-repo="osce-planer">
             <span class="tag">Prüfungsplanung</span>
             <h3>OSCE-Prüfungen planen</h3>
             <p>Rotationspläne mit automatischer Logik, editierbaren Pausenzeiten und drei fertigen Word-Exporten.</p>
-            <span class="cta">Jetzt nutzen →</span>
-          </a>
+            <div class="card-actions">
+              <a href="https://florianloyns.com/osce-planer/">Jetzt nutzen →</a>
+            </div>
+            <a class="case-link" href="https://florianloyns.com/fallstudien/osce-pruefbogen/">
+              <span class="case-q">Wie ein OSCE-Prüfbogen begründet wird</span>
+              <span class="case-cta">Fallstudie →</span>
+            </a>
+          </div>
 
           <a class="card marine" data-repo="unterrichtstimer" href="https://florianloyns.com/unterrichtstimer/">
             <span class="tag">Unterricht</span>
