@@ -516,8 +516,13 @@
     .fan-open.fan-ready:hover .sheet-back.b2 { transform: rotate(-19deg) translate3d(-13%,0,0); }
     @media (max-width: 860px) {
       .sheet-wrap { align-items: center; }
-      .sheet-wrap .mock-note { margin: 14px auto 0; }
-      .sheet-stack { width: 220px; margin: 0 auto; left: 28px; }
+      .sheet-wrap .mock-note { margin: 26px auto 0; }
+      /* einspaltig: Fächer symmetrisch um die Mitte, damit nichts über den Rand ragt */
+      .sheet-stack { width: 220px; max-width: 54vw; margin: 6px auto 0; left: 0; }
+      .sheet-stack .sheet-thumb, .sheet-stack .sheet-thumb:hover { transform: none; }
+      .sheet-back { transform-origin: 50% 100%; }
+      .fan-open .sheet-back.b1, .fan-open.fan-ready:hover .sheet-back.b1 { transform: rotate(-7deg) translate3d(-14%,1%,0); }
+      .fan-open .sheet-back.b2, .fan-open.fan-ready:hover .sheet-back.b2 { transform: rotate(7deg) translate3d(14%,1%,0); }
     }
     @media (prefers-reduced-motion: reduce) { .sheet-back { transition: none !important; } }
   </style>
