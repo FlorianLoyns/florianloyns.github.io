@@ -494,6 +494,30 @@
     @media (max-width: 600px) { .bl-chart .bl-size button { font-size: 13px; padding: 7px 4px; } .bl-chart .bl-size .lg { display: none; } .bl-chart .bl-size .sm { display: inline; } }
     .bl-chart .bl-size .bl-size-l { display: flex; align-items: center; flex: 0 0 auto; }
     .bl-chart .bl-size button { flex: 1 1 0; text-align: center; padding: 8px 10px; font-size: 14px; }
+
+    /* Fächer: Unterlagen des Skills Labs hinter dem Prüfbogen */
+    .sheet-wrap { align-items: flex-end; }
+    .sheet-wrap .mock-note { margin-right: 0; max-width: 300px; }
+    .sheet-stack { position: relative; width: 280px; max-width: 62vw; margin: 0 6px 0 auto; }
+    .sheet-stack .sheet-thumb { position: relative; z-index: 3; width: 100%; max-width: none; }
+    .sheet-back {
+      position: absolute; top: 0; left: 0; width: 100%; height: auto; border-radius: 6px; background: #fff;
+      box-shadow: 0 20px 40px -24px rgba(15,23,42,.45), 0 0 0 1px var(--border);
+      transform-origin: 0% 100%; transition: transform .25s ease;
+    }
+    .sheet-back.b1 { z-index: 2; transform: rotate(-8deg) translateX(-5%); filter: brightness(.98); animation: fanB1 .9s cubic-bezier(.2,.8,.2,1) .35s both; }
+    .sheet-back.b2 { z-index: 1; transform: rotate(-16deg) translateX(-10%); filter: brightness(.95); animation: fanB2 .9s cubic-bezier(.2,.8,.2,1) .35s both; }
+    @keyframes fanB1 { from { transform: rotate(0deg) translateX(0); } to { transform: rotate(-8deg) translateX(-5%); } }
+    @keyframes fanB2 { from { transform: rotate(0deg) translateX(0); } to { transform: rotate(-16deg) translateX(-10%); } }
+    .sheet-stack:hover .sheet-back.b1 { animation: none; transform: rotate(-10deg) translateX(-7%); }
+    .sheet-stack:hover .sheet-back.b2 { animation: none; transform: rotate(-19deg) translateX(-13%); }
+    [data-theme="dark"] .sheet-back { filter: brightness(.85); }
+    @media (max-width: 860px) {
+      .sheet-wrap { align-items: center; }
+      .sheet-wrap .mock-note { margin: 14px auto 0; }
+      .sheet-stack { width: 220px; margin: 0 auto; left: 28px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .sheet-back { transition: none; animation: none !important; } }
   </style>
 </head>
 <body>
@@ -517,9 +541,7 @@
           <p class="eyebrow">Fallstudie</p>
           <h1>Ein Prüfbogen, bei dem jede Zeile begründet ist</h1>
           <p class="lead">
-            Ein OSCE-Bewertungsbogen für die Pflegeausbildung, bei dem jede Zeile auf Literatur beruht:
-            Er macht gefährliche Fehler sichtbar, bewertet eindeutig und lässt offen, ob die
-            Bestehensgrenze fest ist oder aus der Prüfung selbst bestimmt wird.
+            Wie aus der OSCE-Literatur ein Bewertungsbogen für die Pflegeausbildung wird.
           </p>
           <p class="byline">OSCE-Prüfbogen · von der Checkliste zum begründeten Bewertungsinstrument</p>
           <div class="actions">
@@ -528,12 +550,16 @@
         </div>
 
         <div class="sheet-wrap">
+          <div class="sheet-stack">
+          <img class="sheet-back b2" src="fan-beobachtungsbogen.webp" alt="" width="420" height="593" loading="eager" aria-hidden="true">
+          <img class="sheet-back b1" src="fan-spickzettel.webp" alt="" width="420" height="593" loading="eager" aria-hidden="true">
           <a href="#bogen" class="sheet-thumb" aria-label="Zum kommentierten Prüfbogen springen">
             <picture>
               <source srcset="pruefbogen-absaugen.webp" type="image/webp">
               <img src="pruefbogen-absaugen.png" alt="" width="1406" height="1988" loading="eager">
             </picture>
           </a>
+          </div>
           <p class="mock-note">Beispiel: Station „Absaugen oral und nasal“, 2. Ausbildungsdrittel.</p>
         </div>
       </div>
