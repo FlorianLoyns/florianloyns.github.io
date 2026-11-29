@@ -503,21 +503,23 @@
     .sheet-back {
       position: absolute; top: 0; left: 0; width: 100%; height: auto; border-radius: 6px; background: #fff;
       box-shadow: 0 20px 40px -24px rgba(15,23,42,.45), 0 0 0 1px var(--border);
-      transform-origin: 0% 100%; transition: transform .25s ease;
+      transform-origin: 0% 100%; transform: rotate(0deg) translate3d(0,0,0);
+      will-change: transform; backface-visibility: hidden;
+      transition: transform .9s cubic-bezier(.22,.9,.24,1);
     }
-    .sheet-back.b1 { z-index: 2; transform: rotate(-8deg) translateX(-5%); filter: brightness(.98); animation: fanB1 .9s cubic-bezier(.2,.8,.2,1) .35s both; }
-    .sheet-back.b2 { z-index: 1; transform: rotate(-16deg) translateX(-10%); filter: brightness(.95); animation: fanB2 .9s cubic-bezier(.2,.8,.2,1) .35s both; }
-    @keyframes fanB1 { from { transform: rotate(0deg) translateX(0); } to { transform: rotate(-8deg) translateX(-5%); } }
-    @keyframes fanB2 { from { transform: rotate(0deg) translateX(0); } to { transform: rotate(-16deg) translateX(-10%); } }
-    .sheet-stack:hover .sheet-back.b1 { animation: none; transform: rotate(-10deg) translateX(-7%); }
-    .sheet-stack:hover .sheet-back.b2 { animation: none; transform: rotate(-19deg) translateX(-13%); }
-    [data-theme="dark"] .sheet-back { filter: brightness(.85); }
+    .sheet-back.b1 { z-index: 2; }
+    .sheet-back.b2 { z-index: 1; transition-delay: .06s; }
+    .fan-open .sheet-back.b1 { transform: rotate(-8deg) translate3d(-5%,0,0); }
+    .fan-open .sheet-back.b2 { transform: rotate(-16deg) translate3d(-10%,0,0); }
+    .fan-open.fan-ready .sheet-back { transition-duration: .35s; transition-delay: 0s; }
+    .fan-open.fan-ready:hover .sheet-back.b1 { transform: rotate(-10deg) translate3d(-7%,0,0); }
+    .fan-open.fan-ready:hover .sheet-back.b2 { transform: rotate(-19deg) translate3d(-13%,0,0); }
     @media (max-width: 860px) {
       .sheet-wrap { align-items: center; }
       .sheet-wrap .mock-note { margin: 14px auto 0; }
       .sheet-stack { width: 220px; margin: 0 auto; left: 28px; }
     }
-    @media (prefers-reduced-motion: reduce) { .sheet-back { transition: none; animation: none !important; } }
+    @media (prefers-reduced-motion: reduce) { .sheet-back { transition: none !important; } }
   </style>
 </head>
 <body>
@@ -592,7 +594,7 @@
           </div>
           <div class="item">
             <dt>Status</dt>
-            <dd>Ausgearbeitet und druckfertig</dd>
+            <dd>Ausgearbeitet und druckfertig; nächster Schritt ist die wissenschaftliche Validierung</dd>
           </div>
         </dl>
       </div>
@@ -1118,6 +1120,24 @@
     data = makeData();
     drawDots(false);
     apply(false);
+  })();
+  
+  /* Fächer im Kopf: erst öffnen, wenn die Bilder fertig dekodiert sind, sonst ruckelt es */
+  (function() {
+    var st = document.querySelector('.sheet-stack');
+    if (!st) return;
+    var imgs = [].slice.call(st.querySelectorAll('img'));
+    var done = false;
+    function open() {
+      if (done) return; done = true;
+      requestAnimationFrame(function() { requestAnimationFrame(function() {
+        st.classList.add('fan-open');
+        setTimeout(function() { st.classList.add('fan-ready'); }, 1100);
+      }); });
+    }
+    Promise.all(imgs.map(function(i) { return i.decode ? i.decode().catch(function(){}) : Promise.resolve(); }))
+      .then(function() { setTimeout(open, 250); });
+    setTimeout(open, 2500);
   })();
   </script>
 </body>
