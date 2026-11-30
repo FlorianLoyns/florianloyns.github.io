@@ -1,0 +1,1173 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Fallstudie: Folienstil – Florian Loyns</title>
+
+  <meta name="description" content="Fallstudie zum Folienstil der Unterrichtsvorträge in der Pflegeausbildung: jede Gestaltungsregel mit einem Befund aus der Lernforschung begründet – vom Aufbau einer Folie bis zum Lernskript.">
+  <link rel="canonical" href="https://florianloyns.com/fallstudien/folienstil/">
+  <link rel="preload" href="../../fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#127878">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://florianloyns.com/fallstudien/folienstil/">
+  <meta property="og:title" content="Fallstudie: Folienstil – Florian Loyns">
+  <meta property="og:description" content="Eine Folie, eine Aussage: wie Folien für den Pflegeunterricht am Smartboard gebaut sind und welcher Befund hinter jeder Regel steht.">
+  <meta property="og:image" content="https://florianloyns.com/og-image.png?v=2">
+  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fallstudie: Folienstil – Florian Loyns">
+  <meta name="twitter:description" content="Von der Stichwortfolie zum Vortrag mit Lernskript: eine Fallstudie aus der Pflegeausbildung.">
+  <meta name="twitter:image" content="https://florianloyns.com/og-image.png?v=2">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2317a09b%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230b5c60%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.22%22%2F%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url%28%23s%29%22%2F%3E%3Crect%20x%3D%22.5%22%20y%3D%22.5%22%20width%3D%2263%22%20height%3D%2263%22%20rx%3D%2213.5%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.22%22%2F%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M33.22%2025.34V29.89H19.87V25.34ZM23.18%2045.0V24.29Q23.18%2022.03%2024.03%2020.54Q24.87%2019.05%2026.38%2018.31Q27.89%2017.57%2029.87%2017.57Q31.16%2017.57%2032.31%2017.78Q33.46%2017.98%2034.00%2018.13L33.01%2022.62Q32.66%2022.52%2032.18%2022.44Q31.70%2022.37%2031.24%2022.37Q30.14%2022.37%2029.71%2022.87Q29.28%2023.37%2029.28%2024.24V45.0Z%20M42.43%2018.80V45.0H36.30V18.80Z%22%2F%3E%3C%2Fsvg%3E">
+
+  <style>
+    @font-face {
+      font-family: "Inter";
+      src: url("../../fonts/inter-latin-wght-normal.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    :root {
+      --teal: #127878;
+      --teal-dark: #0e5f5f;
+      --teal-soft: #e6f3f3;
+      --marine: #2c4a6e;
+      --marine-dark: #1e3452;
+      --marine-soft: #eef2f7;
+      --ink: #111827;
+      --body: #374151;
+      --muted: #6b7280;
+      --bg: #fbfbfc;
+      --surface: #ffffff;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --teal: #2dd4bf; --teal-dark: #14b8a6; --teal-soft: rgba(45,212,191,.12);
+        --marine: #7dd3fc; --marine-dark: #38bdf8; --marine-soft: rgba(125,211,252,.1);
+        --ink: #f1f5f9; --body: #cbd5e1; --muted: #94a3b8;
+        --bg: #0f172a; --surface: #1e293b; --border: #334155;
+      }
+    }
+    [data-theme="dark"] {
+      --teal: #2dd4bf; --teal-dark: #14b8a6; --teal-soft: rgba(45,212,191,.12);
+      --marine: #7dd3fc; --marine-dark: #38bdf8; --marine-soft: rgba(125,211,252,.1);
+      --ink: #f1f5f9; --body: #cbd5e1; --muted: #94a3b8;
+      --bg: #0f172a; --surface: #1e293b; --border: #334155;
+    }
+    [data-theme="light"] {
+      --teal: #127878; --teal-dark: #0e5f5f; --teal-soft: #e6f3f3;
+      --marine: #2c4a6e; --marine-dark: #1e3452; --marine-soft: #eef2f7;
+      --ink: #111827; --body: #374151; --muted: #6b7280;
+      --bg: #fbfbfc; --surface: #ffffff; --border: #e5e7eb;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--body);
+      line-height: 1.6;
+      font-size: 17px;
+      -webkit-font-smoothing: antialiased;
+      -webkit-tap-highlight-color: transparent;
+    }
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; border-radius: 4px; }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+      padding-left: max(24px, env(safe-area-inset-left));
+      padding-right: max(24px, env(safe-area-inset-right));
+    }
+
+    /* ========== Top-Bar ========== */
+    .topbar {
+      position: sticky; top: 0; z-index: 50;
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: saturate(180%) blur(12px);
+      -webkit-backdrop-filter: saturate(180%) blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar .row {
+      display: flex; align-items: center; gap: 16px;
+      height: 58px;
+    }
+    .back-link {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 14.5px; font-weight: 600; color: var(--body);
+      text-decoration: none; transition: gap .15s ease, color .15s ease;
+    }
+    .back-link:hover { gap: 12px; color: var(--teal); }
+    #btn-theme {
+      width: 36px; height: 36px; border-radius: 8px;
+      background: transparent; border: 1px solid var(--border);
+      display: grid; place-items: center; color: var(--muted);
+      cursor: pointer; transition: background .15s; flex-shrink: 0; margin-left: auto;
+    }
+    #btn-theme:hover { background: var(--border); }
+
+    /* ========== Hero ========== */
+    .hero { padding: 64px 0 40px; border-bottom: 1px solid var(--border); }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 48px; align-items: center;
+    }
+    .eyebrow {
+      color: var(--teal); font-weight: 700; font-size: 13px;
+      letter-spacing: 2.5px; text-transform: uppercase; margin: 0 0 20px;
+    }
+    .hero h1 {
+      margin: 0 0 20px; color: var(--ink);
+      font-size: clamp(32px, 4.4vw, 52px); font-weight: 900;
+      line-height: 1.08; letter-spacing: -0.02em;
+    }
+    .hero .lead {
+      max-width: 560px; margin: 0 0 20px;
+      font-size: clamp(18px, 2vw, 20px); color: var(--body);
+    }
+    .hero .byline { font-size: 14.5px; color: var(--muted); margin: 0 0 28px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 13px 22px; border-radius: 10px; font-weight: 600;
+      font-size: 16px; text-decoration: none;
+      transition: transform .15s ease, background .15s ease, gap .15s ease;
+      border: 1px solid transparent;
+    }
+    .btn-primary { background: var(--teal); color: #fff; }
+    .btn-primary:hover { background: var(--teal-dark); gap: 12px; }
+    .btn-secondary { background: transparent; color: var(--marine); border-color: var(--marine); }
+    .btn-secondary:hover { background: var(--marine); color: #fff; gap: 12px; }
+
+    /* ========== Phone-Mockup ========== */
+    .phone-wrap { display: flex; justify-content: center; }
+    .phone {
+      position: relative;
+      width: 264px; aspect-ratio: 1179 / 2556;
+      background: #0a1622;
+      border-radius: 40px;
+      padding: 11px;
+      box-shadow: 0 40px 80px -30px rgba(15,23,42,.45), 0 0 0 2px rgba(148,163,184,.12);
+    }
+    .phone-screen {
+      position: relative; height: 100%; width: 100%;
+      background: var(--surface); border-radius: 30px; overflow: hidden;
+      display: flex; flex-direction: column;
+      border: 1px solid var(--border);
+    }
+    .phone-screen img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+    .phone-mock { display: block; width: 264px; max-width: 72vw; height: auto; margin: 0 auto; filter: drop-shadow(0 30px 55px rgba(15,23,42,.34)); }
+    .app-top {
+      padding: 26px 16px 12px; background: var(--teal);
+      color: #fff; flex-shrink: 0;
+    }
+    .app-top .app-row { display: flex; align-items: center; justify-content: space-between; }
+    .app-name { font-size: 13px; font-weight: 800; letter-spacing: -.01em; }
+    .app-pill {
+      font-size: 9.5px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase;
+      background: rgba(255,255,255,.22); padding: 3px 8px; border-radius: 999px;
+    }
+    .app-progress { display: flex; gap: 3px; margin-top: 14px; }
+    .app-progress span { flex: 1; height: 5px; border-radius: 3px; background: rgba(255,255,255,.28); }
+    .app-progress span.done { background: rgba(255,255,255,.85); }
+    .app-progress span.now { background: #fff; box-shadow: 0 0 0 2px rgba(255,255,255,.35); }
+    .app-step { font-size: 10.5px; font-weight: 600; margin-top: 10px; opacity: .92; }
+
+    .app-body { padding: 16px; flex: 1; display: flex; flex-direction: column; gap: 10px; }
+    .app-h { font-size: 15px; font-weight: 800; color: var(--ink); margin: 2px 0 2px; line-height: 1.3; }
+    .app-sub { font-size: 11px; color: var(--muted); margin: 0; }
+    .app-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .app-chip {
+      font-size: 10.5px; font-weight: 600; color: var(--teal-dark);
+      background: var(--teal-soft); border: 1px solid color-mix(in srgb, var(--teal) 28%, transparent);
+      padding: 5px 9px; border-radius: 8px;
+    }
+    .app-chip.ghost { color: var(--muted); background: transparent; border-style: dashed; border-color: var(--border); }
+    .app-cta {
+      margin-top: auto; background: var(--teal); color: #fff;
+      text-align: center; font-size: 12.5px; font-weight: 700;
+      padding: 11px; border-radius: 12px;
+    }
+    .mock-note {
+      text-align: center; font-size: 12.5px; color: var(--muted);
+      margin: 14px auto 0; max-width: 260px;
+    }
+
+    /* ========== Auf einen Blick ========== */
+    .glance { padding: 44px 0 8px; }
+    .glance-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 8px 30px; position: relative; overflow: hidden;
+    }
+    .glance-card::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: var(--teal); }
+    .glance dl { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 44px; }
+    .glance .item { padding: 20px 0; border-bottom: 1px solid var(--border); }
+    .glance dt {
+      font-size: 11px; font-weight: 700; letter-spacing: 1.3px; text-transform: uppercase;
+      color: var(--teal); margin: 0 0 6px;
+    }
+    .glance dd { margin: 0; font-size: 15.5px; color: var(--body); }
+    .glance dd strong { color: var(--ink); font-weight: 700; }
+
+    /* ========== Narrative-Blöcke ========== */
+    .story { padding: 20px 0 8px; }
+    .step { display: grid; grid-template-columns: 96px 1fr; gap: 8px 28px; padding: 40px 0; border-bottom: 1px solid var(--border); }
+    .step-num {
+      font-size: 46px; font-weight: 900; line-height: 1;
+      color: var(--teal); opacity: .9; letter-spacing: -.03em;
+    }
+    .step-label {
+      font-size: 11.5px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase;
+      color: var(--muted); margin: 4px 0 12px;
+    }
+    .step h2 { margin: 0 0 14px; font-size: clamp(23px, 2.6vw, 30px); font-weight: 800; color: var(--ink); letter-spacing: -.01em; line-height: 1.2; }
+    .step p { margin: 0 0 14px; font-size: 17.5px; color: var(--body); max-width: 660px; }
+    .step p:last-child { margin-bottom: 0; }
+    .step .lead-line { font-size: 19px; color: var(--ink); font-weight: 600; }
+
+    /* Ehrlichkeits-Callout */
+    .callout {
+      background: var(--teal-soft);
+      border: 1px solid color-mix(in srgb, var(--teal) 30%, transparent);
+      border-radius: 14px; padding: 20px 22px; margin: 8px 0 0; max-width: 660px;
+    }
+    .callout p { margin: 0; font-size: 16px; color: var(--body); }
+    .callout p strong { color: var(--ink); }
+    .callout + .callout { margin-top: 14px; }
+
+    /* ========== Abschluss-CTA (leicht) ========== */
+    .endcta { padding: 40px 0 8px; }
+    .endcta-line { margin: 0 0 22px; font-size: 17px; color: var(--muted); }
+
+    /* ========== Abschluss-CTA-Stile: siehe .endcta oben ========== */
+
+    /* ========== Footer ========== */
+    footer { margin-top: 16px; padding: 20px 0 28px; color: var(--muted); font-size: 14.5px; border-top: 1px solid var(--border); }
+    footer .row { display: flex; gap: 24px; flex-wrap: wrap; align-items: center; }
+    footer a { color: var(--muted); text-decoration: none; transition: opacity .15s; }
+    footer a:hover { opacity: .65; }
+    footer p { margin: 6px 0; }
+    footer .small { font-size: 13px; opacity: .8; margin-top: 16px; }
+
+    /* ========== Responsive ========== */
+    @media (max-width: 860px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+      .phone-wrap { order: 0; margin-top: 8px; }
+      .glance dl { grid-template-columns: 1fr; gap: 0; }
+      .glance .item { padding: 16px 0; }
+      .meta-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .container { padding-left: max(18px, env(safe-area-inset-left)); padding-right: max(18px, env(safe-area-inset-right)); }
+      .hero { padding: 40px 0 32px; }
+      .step { grid-template-columns: 1fr; gap: 4px; padding: 32px 0; }
+      .step-num { font-size: 38px; }
+      .glance-card { padding: 8px 20px; }
+    }
+  
+    /* ========== Bogen im Hero ========== */
+    .sheet-wrap { display: flex; flex-direction: column; align-items: center; }
+    .sheet-thumb {
+      display: block; width: 300px; max-width: 74vw;
+      border-radius: 6px; overflow: hidden; background: #fff;
+      box-shadow: 0 30px 60px -28px rgba(15,23,42,.45), 0 0 0 1px var(--border);
+      transform: rotate(1.6deg); transition: transform .2s ease;
+    }
+    .sheet-thumb:hover { transform: rotate(0deg) translateY(-3px); }
+    .sheet-thumb img { display: block; width: 100%; height: auto; }
+
+    a.cite { color: var(--teal-dark); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--teal) 40%, transparent); text-underline-offset: 3px; }
+    [data-theme="dark"] a.cite { color: var(--teal); }
+
+    /* ========== Kommentierter Bogen ========== */
+    .annot { padding: 48px 0 40px; border-bottom: 1px solid var(--border); background: var(--marine-soft); scroll-margin-top: 58px; }
+    .annot-h { margin: 0 0 6px; font-size: clamp(23px, 2.6vw, 30px); font-weight: 800; color: var(--ink); letter-spacing: -.01em; }
+    .annot-hint { margin: 0 0 26px; font-size: 15px; color: var(--muted); }
+    .annot-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 36px; align-items: start; }
+    .annot-fig { margin: 0; position: sticky; top: 76px; max-width: calc((100vh - 130px) * 0.7072); justify-self: center; width: 100%; }
+    .fig-inner {
+      position: relative; background: #fff; border-radius: 6px;
+      box-shadow: 0 24px 50px -30px rgba(15,23,42,.45), 0 0 0 1px var(--border);
+    }
+    .fig-inner img { display: block; width: 100%; height: auto; border-radius: 6px; }
+    .annot-fig figcaption { margin-top: 12px; font-size: 13.5px; color: var(--muted); }
+    .annot-fig figcaption a { color: var(--muted); }
+
+    .hs {
+      position: absolute; transform: translate(-50%, -50%);
+      width: 26px; height: 26px; border-radius: 50%;
+      display: grid; place-items: center;
+      background: var(--teal); color: #fff; text-decoration: none;
+      font-size: 12px; font-weight: 800; line-height: 1;
+      box-shadow: 0 0 0 3px rgba(255,255,255,.95), 0 4px 10px rgba(15,23,42,.3);
+      transition: transform .15s ease, background .15s ease;
+      z-index: 2;
+    }
+    .hs:hover, .hs.on { background: #0b4f4f; transform: translate(-50%, -50%) scale(1.18); }
+    .hs.on::after {
+      content: ""; position: absolute; inset: -7px; border-radius: 50%;
+      border: 2px solid var(--teal); animation: hsPulse 1.4s ease-out 2;
+    }
+    @keyframes hsPulse { from { opacity: 1; transform: scale(.8); } to { opacity: 0; transform: scale(1.6); } }
+    @media (prefers-reduced-motion: reduce) { .hs.on::after { animation: none; } html { scroll-behavior: auto; } }
+
+    .notes { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+    .note {
+      position: relative; padding: 14px 18px 14px 56px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      cursor: pointer; transition: border-color .15s ease, box-shadow .15s ease;
+      scroll-margin-top: 80px;
+    }
+    .note::before {
+      content: attr(data-n); position: absolute; left: 16px; top: 14px;
+      width: 26px; height: 26px; border-radius: 50%;
+      display: grid; place-items: center;
+      background: var(--teal-soft); color: var(--teal-dark);
+      font-size: 12px; font-weight: 800;
+    }
+    [data-theme="dark"] .note::before { color: var(--teal); }
+    .note h3 { margin: 2px 0 4px; font-size: 16px; font-weight: 700; color: var(--ink); line-height: 1.35; }
+    .note p { margin: 0; font-size: 15px; line-height: 1.55; color: var(--body); }
+    .note:hover { border-color: color-mix(in srgb, var(--teal) 45%, var(--border)); }
+    .note.on, .note:target {
+      border-color: var(--teal);
+      box-shadow: 0 0 0 3px color-mix(in srgb, var(--teal) 18%, transparent);
+    }
+    .note.on::before, .note:target::before { background: var(--teal); color: #fff; }
+
+    /* ========== Literatur ========== */
+    .refs { padding: 40px 0 8px; }
+    .refs h2 { margin: 0 0 16px; font-size: 13px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: var(--muted); }
+    .refs ul { list-style: none; margin: 0; padding: 0; max-width: 820px; }
+    .refs li { font-size: 14.5px; line-height: 1.55; color: var(--body); padding-left: 24px; text-indent: -24px; margin: 0 0 10px; scroll-margin-top: 80px; }
+    .refs li:target { background: var(--teal-soft); border-radius: 6px; }
+    .refs a { color: var(--muted); word-break: break-all; }
+
+    @media (max-width: 860px) {
+      .annot-grid { grid-template-columns: 1fr; gap: 24px; }
+      .annot-fig { position: static; }
+      .sheet-thumb { width: 240px; }
+    }
+    @media (max-width: 600px) {
+      .hs { width: 22px; height: 22px; font-size: 10.5px; box-shadow: 0 0 0 2px rgba(255,255,255,.95), 0 3px 8px rgba(15,23,42,.3); }
+      .note { padding: 12px 14px 12px 50px; }
+      .note::before { left: 13px; top: 12px; }
+    }
+
+    /* ========== Borderline zum Ausprobieren ========== */
+    .bl { padding: 36px 0 32px; border-bottom: 1px solid var(--border); scroll-margin-top: 70px; }
+    .bl h2 { margin: 0 0 12px; font-size: clamp(23px, 2.6vw, 30px); font-weight: 800; color: var(--ink); letter-spacing: -.01em; line-height: 1.2; }
+    .bl-lead { margin: 0 0 10px; font-size: 17.5px; max-width: 780px; }
+    .bl-choice { margin: 0 0 20px; font-size: 15px; color: var(--muted); max-width: 780px; }
+    .bl-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+    .bl-chart { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 16px 14px; }
+    #bl-svg { display: block; width: 100%; height: auto; overflow: visible; }
+    .bl-xlabels {
+      display: grid; grid-template-columns: repeat(6, 1fr);
+      padding: 0 calc(14 / 520 * 100%) 0 calc(44 / 520 * 100%);
+      margin-top: 4px; font-size: 12px; line-height: 1.25; color: var(--muted); text-align: center;
+    }
+    .bl-xlabels span { padding: 0 2px; hyphens: auto; }
+    .bl-xlabels .mid { color: var(--teal-dark); font-weight: 600; }
+    [data-theme="dark"] .bl-xlabels .mid { color: var(--teal); }
+    .bl-axisname { margin: 10px 0 0; font-size: 12.5px; color: var(--muted); text-align: center; }
+
+    #bl-svg .grid line { stroke: var(--border); stroke-width: 1; }
+    #bl-svg .tick { fill: var(--muted); font-size: 12px; font-family: inherit; }
+    #bl-svg .band { fill: var(--teal-soft); }
+    #bl-svg .dot { fill: var(--muted); fill-opacity: .55; transition: transform .7s cubic-bezier(.2,.8,.2,1), opacity .4s ease, fill .4s ease, fill-opacity .4s ease; }
+    #bl-svg .dot.bl-in { fill: var(--teal); fill-opacity: .95; }
+    #bl-svg .fixed line { stroke: var(--muted); stroke-width: 1.2; stroke-dasharray: 2 4; }
+    #bl-svg .fixed text { fill: var(--muted); font-size: 11.5px; }
+    #bl-svg .gline { stroke: var(--teal); stroke-width: 2.4; }
+    #bl-svg .glabel { fill: var(--teal-dark); font-size: 12px; font-weight: 700; }
+    [data-theme="dark"] #bl-svg .glabel { fill: var(--teal); }
+    #bl-svg .rline { stroke: var(--marine); stroke-width: 2.4; }
+    #bl-svg .rread { stroke: var(--marine); stroke-width: 1.4; stroke-dasharray: 4 4; }
+    #bl-svg .rdot { fill: var(--marine); }
+    #bl-svg .rlabel { fill: var(--marine); font-size: 12px; font-weight: 700; }
+    #bl-svg .draw { transition: stroke-dashoffset 1.1s ease; }
+    #bl-svg .fade { transition: opacity .5s ease; }
+
+    .bl-steps {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .bl-steps button, .bl-size button, .bl-new {
+      font: inherit; font-size: 14px; font-weight: 600; cursor: pointer;
+      border-radius: 9px; padding: 10px 12px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--body); transition: background .15s, border-color .15s, color .15s;
+    }
+    .bl-steps button {
+      width: 100%;
+      min-width: 0;
+      text-align: center;
+      line-height: 1.25;
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .bl-steps button[aria-pressed="true"] { background: var(--marine); border-color: var(--marine); color: #fff; }
+    [data-theme="dark"] .bl-steps button[aria-pressed="true"] { color: #0f172a; }
+    .bl-steps button:hover, .bl-size button:hover, .bl-new:hover { border-color: var(--marine); }
+    .bl-text { margin: 0 0 12px; font-size: 15px; min-height: 4.5em; }
+    .bl-out { margin: 0 0 16px; display: grid; gap: 0; border-top: 1px solid var(--border); }
+    .bl-out div { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--border); }
+    .bl-out dt { font-size: 14px; color: var(--muted); }
+    .bl-out dd { margin: 0; font-size: 15px; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; text-align: right; }
+    .bl-out .g dt { color: var(--teal-dark); }
+    .bl-out .r dt { color: var(--marine); }
+    [data-theme="dark"] .bl-out .g dt { color: var(--teal); }
+    .bl-ctrl { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
+    .bl-size { display: inline-flex; }
+    .bl-size button { border-radius: 0; }
+    .bl-size button:first-of-type { border-radius: 9px 0 0 9px; }
+    .bl-size button + button { margin-left: -1px; }
+    .bl-size button:last-child { border-radius: 0 9px 9px 0; }
+    .bl-size button[aria-pressed="true"] { background: var(--marine-soft); border-color: var(--marine); color: var(--marine-dark); position: relative; }
+    [data-theme="dark"] .bl-size button[aria-pressed="true"] { color: var(--marine); }
+    .bl-note { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.45; }
+    .bl-fineprint { margin-top: 7px; font-size: 12px; }
+
+    @media (max-width: 860px) {
+      .bl-grid { grid-template-columns: 1fr; gap: 22px; }
+      .bl-text { min-height: 0; }
+    }
+    @media (max-width: 600px) {
+      .bl-chart { padding: 12px 8px 10px; }
+      .bl-xlabels { font-size: 10.5px; }
+      .bl-steps { gap: 8px; }
+      .bl-steps button {
+        padding: 8px 8px;
+        font-size: 13px;
+        min-height: 58px;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #bl-svg .dot, #bl-svg .draw, #bl-svg .fade { transition: none; }
+    }
+
+    .bl-how { list-style: none; margin: 0 0 20px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .bl-how li { padding: 14px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; font-size: 14px; line-height: 1.45; }
+    .bl-how h3 { margin: 0 0 5px; font-size: 15px; line-height: 1.35; color: var(--ink); }
+    .bl-how p { margin: 0; }
+    .bl-out div.is-active { background: var(--marine-soft); border-radius: 6px; padding-left: 9px; padding-right: 9px; }
+    .bl-out dd .big { display: block; }
+    .bl-out dd .small { display: block; font-size: 12.5px; font-weight: 500; color: var(--muted); }
+    #bl-svg .dot.bl-all { fill: var(--marine); fill-opacity: .85; }
+    @media (max-width: 860px) { .bl-how { grid-template-columns: 1fr; } }
+    .bl-grade { margin: 22px 0 0; font-size: 15.5px; line-height: 1.55; max-width: 820px; color: var(--body); }
+    .bl-grade strong { color: var(--ink); }
+    .bl-when { margin: 0 0 6px; font-size: 15.5px; font-weight: 600; color: var(--ink); max-width: 780px; }
+
+
+    /* reduzierter Borderline-Teil */
+    .bl-chart .bl-size { display: flex; align-items: center; margin: 0 0 10px; }
+    .bl-size-l { font-size: 13.5px; font-weight: 600; color: var(--muted); margin-right: 10px; }
+    .bl-size button { padding: 6px 12px; font-size: 13.5px; }
+    .bl-tab { width: 100%; border-collapse: collapse; font-size: 14.5px; font-variant-numeric: tabular-nums; }
+    .bl-tab th, .bl-tab td { text-align: right; padding: 8px 8px; border-bottom: 1px solid var(--border); }
+    .bl-tab th:first-child { text-align: left; }
+    .bl-tab thead th { font-size: 11.5px; font-weight: 700; letter-spacing: .8px; text-transform: uppercase; color: var(--muted); }
+    .bl-tab tbody th { font-weight: 600; color: var(--body); }
+    .bl-tab td { font-weight: 700; color: var(--ink); }
+    .bl-tab tr.is-active th, .bl-tab tr.is-active td { background: var(--marine-soft); }
+    .bl-text { min-height: 0 !important; font-size: 15.5px !important; }
+
+
+    .bl-chart .bl-size { display: flex; width: 100%; margin: 0 0 12px; padding: 0 calc(14 / 520 * 100%) 0 calc(44 / 520 * 100%); box-sizing: border-box; }
+    .bl-chart .bl-size .sm { display: none; }
+    @media (max-width: 600px) { .bl-chart .bl-size button { font-size: 13px; padding: 7px 4px; } .bl-chart .bl-size .lg { display: none; } .bl-chart .bl-size .sm { display: inline; } }
+    .bl-chart .bl-size .bl-size-l { display: flex; align-items: center; flex: 0 0 auto; }
+    .bl-chart .bl-size button { flex: 1 1 0; text-align: center; padding: 8px 10px; font-size: 14px; }
+
+    /* Fächer: Unterlagen des Skills Labs hinter dem Prüfbogen */
+    .sheet-wrap { align-items: flex-end; }
+    .sheet-wrap .mock-note { margin-right: 0; max-width: 300px; }
+    .sheet-stack { position: relative; width: 280px; max-width: 62vw; margin: 0 6px 0 auto; }
+    .sheet-stack .sheet-thumb { position: relative; z-index: 3; width: 100%; max-width: none; }
+    .sheet-back {
+      position: absolute; top: 0; left: 0; width: 100%; height: auto; border-radius: 6px; background: #fff;
+      box-shadow: 0 20px 40px -24px rgba(15,23,42,.45), 0 0 0 1px var(--border);
+      transform-origin: 0% 100%; transform: rotate(0deg) translate3d(0,0,0);
+      will-change: transform; backface-visibility: hidden;
+      transition: transform .9s cubic-bezier(.22,.9,.24,1);
+    }
+    .sheet-back.b1 { z-index: 2; }
+    .sheet-back.b2 { z-index: 1; transition-delay: .06s; }
+    .fan-open .sheet-back.b1 { transform: rotate(-8deg) translate3d(-5%,0,0); }
+    .fan-open .sheet-back.b2 { transform: rotate(-16deg) translate3d(-10%,0,0); }
+    .fan-open.fan-ready .sheet-back { transition-duration: .35s; transition-delay: 0s; will-change: auto; backface-visibility: visible; }
+    .fan-open.fan-ready:hover .sheet-back.b1 { transform: rotate(-10deg) translate3d(-7%,0,0); }
+    .fan-open.fan-ready:hover .sheet-back.b2 { transform: rotate(-19deg) translate3d(-13%,0,0); }
+    @media (max-width: 860px) {
+      .sheet-wrap { align-items: center; }
+      .sheet-wrap .mock-note { margin: 26px auto 0; }
+      /* einspaltig: Fächer symmetrisch um die Mitte, damit nichts über den Rand ragt */
+      .sheet-stack { width: 220px; max-width: 54vw; margin: 6px auto 0; left: 0; }
+      .sheet-stack .sheet-thumb, .sheet-stack .sheet-thumb:hover { transform: none; }
+      .sheet-back { transform-origin: 50% 100%; }
+      .fan-open .sheet-back.b1, .fan-open.fan-ready:hover .sheet-back.b1 { transform: rotate(-7deg) translate3d(-14%,1%,0); }
+      .fan-open .sheet-back.b2, .fan-open.fan-ready:hover .sheet-back.b2 { transform: rotate(7deg) translate3d(14%,1%,0); }
+    }
+    @media (prefers-reduced-motion: reduce) { .sheet-back { transition: none !important; } }
+  
+    /* ========== Fallstudie Folienstil ========== */
+    .vn { display:flex; flex-direction:column; gap:14px; align-items:center; }
+    .vn-toggle { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; }
+    .vn-toggle button { font:600 14px/1.2 inherit; font-family:inherit; padding:11px 16px; min-height:44px; border-radius:10px; border:1px solid var(--border); background:var(--surface); color:var(--body); cursor:pointer; }
+    .vn-toggle button[aria-pressed="true"] { background:var(--marine-dark); border-color:var(--marine-dark); color:#fff; }
+    [data-theme="dark"] .vn-toggle button[aria-pressed="true"] { color:#0f172a; }
+    .slide-frame { width:100%; max-width:540px; aspect-ratio:16/9; border-radius:10px; overflow:hidden; background:#fff; box-shadow:0 30px 60px -28px rgba(15,23,42,.45),0 0 0 1px var(--border); }
+    .slide-frame img, .shot img { width:100%; height:100%; display:block; object-fit:cover; }
+    .vn .mock-note { text-align:center; }
+    .fig-inner.slide { aspect-ratio:16/9; background:#fff; }
+    .fig-note { position:relative; margin-top:10px; padding:10px 14px 10px 46px; border:1px dashed var(--border); border-radius:8px; font-size:14px; color:var(--muted); background:var(--surface); }
+    .fig-note .hs { left:22px; top:50%; }
+    .shot { aspect-ratio:16/9; border-radius:8px; overflow:hidden; background:#fff; box-shadow:0 0 0 1px var(--border),0 14px 30px -20px rgba(15,23,42,.45); }
+    .bogen { padding:56px 0 48px; border-bottom:1px solid var(--border); }
+    .bogen h2, .sprache h2 { margin:0 0 8px; color:var(--ink); font-size:clamp(23px,2.6vw,30px); font-weight:800; line-height:1.2; }
+    .bogen .intro, .sprache .intro { margin:0 0 30px; max-width:720px; font-size:17.5px; }
+    .bogen-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:36px 26px; }
+    .bogen-item { display:flex; flex-direction:column; gap:10px; margin:0; }
+    .bogen-k { margin:6px 0 0; font-size:11.5px; font-weight:700; letter-spacing:1.3px; text-transform:uppercase; color:var(--teal-dark); }
+    .bogen-item p { margin:0; font-size:15.5px; line-height:1.55; }
+    .bogen-item .beleg { font-size:13.5px; color:var(--muted); }
+    .skript-row { grid-column:1/-1; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.85fr); gap:20px; align-items:start; margin-top:8px; padding-top:30px; border-top:1px solid var(--border); }
+    .skript-row .txt { display:flex; flex-direction:column; gap:10px; }
+    .skript-row .txt p { margin:0; font-size:15.5px; line-height:1.55; }
+    .sprache { padding:56px 0 48px; background:var(--marine-soft); border-bottom:1px solid var(--border); }
+    .sprache-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:26px; }
+    @media (max-width:860px) { .bogen-grid, .sprache-grid { grid-template-columns:1fr 1fr; } .skript-row { grid-template-columns:1fr 1fr; } .skript-row .txt { grid-column:1/-1; } }
+    @media (max-width:560px) { .bogen-grid, .sprache-grid, .skript-row { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container">
+      <div class="row">
+        <a class="back-link" href="https://florianloyns.com/">← Werkzeuge für die Pflegepädagogik</a>
+        <button id="btn-theme" aria-label="Farbschema umschalten">
+          <svg id="theme-icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg id="theme-icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Fallstudie</p>
+          <h1>Eine Folie, eine Aussage</h1>
+          <p class="lead">
+            Wie Folien für den Pflegeunterricht am Smartboard gebaut sind – und welcher Befund hinter jeder Regel steht.
+          </p>
+          <p class="byline">Unterrichtsvorträge · von der Stichwortfolie zum Vortrag mit Lernskript</p>
+          <div class="actions">
+            <a href="#folie" class="btn btn-primary">Die Folie, Stelle für Stelle ↓</a>
+            <a href="#bogen" class="btn btn-secondary">Der Vortrag als Bogen ↓</a>
+          </div>
+        </div>
+
+        <div class="vn">
+          <div class="vn-toggle" role="group" aria-label="Folienvariante">
+            <button type="button" data-v="stichwort" aria-pressed="false">Stichwortfolie</button>
+            <button type="button" data-v="aussage" aria-pressed="true">Aussagefolie</button>
+          </div>
+          <div class="slide-frame">
+            <img id="vn-img" src="folie-aussage.webp" width="1600" height="900" loading="eager"
+                 data-aussage="folie-aussage.webp" data-stichwort="folie-stichwort.webp"
+                 data-alt-aussage="Aussagefolie: „Herzinsuffizienz wird mit dem Alter häufig – und führt oft ins Krankenhaus.“ Darunter drei große Zahlen – 1 %, 10 %, 5 % – und ein Merke-Kasten."
+                 data-alt-stichwort="Stichwortfolie: Überschrift „Herzinsuffizienz – Epidemiologie“, darunter fünf Spiegelstriche mit denselben Prozentangaben."
+                 alt="Aussagefolie: „Herzinsuffizienz wird mit dem Alter häufig – und führt oft ins Krankenhaus.“ Darunter drei große Zahlen – 1 %, 10 %, 5 % – und ein Merke-Kasten.">
+          </div>
+          <p class="mock-note">Gleicher Inhalt, gleiches Design, zwei Folien – aus dem Vortrag zur Herzinsuffizienz.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="glance">
+    <div class="container">
+      <div class="glance-card">
+        <dl>
+          <div class="item">
+            <dt>Kontext</dt>
+            <dd>Theorieunterricht der generalistischen Pflegeausbildung, Vorträge am Smartboard, sprachlich gemischte Klassen</dd>
+          </div>
+          <div class="item">
+            <dt>Meine Rolle</dt>
+            <dd>Konzept, Literaturarbeit und Gestaltung</dd>
+          </div>
+          <div class="item">
+            <dt>Das Ergebnis</dt>
+            <dd>Ein einheitlicher Folienstil für den Unterricht und ein Lernskript zum Nacharbeiten</dd>
+          </div>
+          <div class="item">
+            <dt>Fachliche Basis</dt>
+            <dd>Garner &amp; Alley (2013), Mayer &amp; Moreno (2003), Roediger &amp; Karpicke (2006), Fleiner &amp; Daase (2024), Lee &amp; Mayer (2018)</dd>
+          </div>
+          <div class="item">
+            <dt>Plattform</dt>
+            <dd>Folien im Browser, ohne Internet, per Berührung bedienbar; Ausdruck als PDF</dd>
+          </div>
+          <div class="item">
+            <dt>Status</dt>
+            <dd>Im Unterricht im Einsatz. Belegt sind die einzelnen Prinzipien, nicht der Stil als Ganzes.</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <main class="story">
+    <div class="container">
+
+      <div class="step">
+        <div class="step-num">01</div>
+        <div>
+          <p class="step-label">Das Problem</p>
+          <h2>Auf der Stichwortfolie fehlt die Aussage</h2>
+          <p class="lead-line">Die Folie zeigt das Thema, aber nicht, was man darüber wissen soll.</p>
+          <p>
+            Oben ein Schlagwort, darunter fünf Spiegelstriche. Was davon wichtig ist, muss die Klasse selbst
+            herausfinden – während sie liest und gleichzeitig zuhört.
+          </p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">02</div>
+        <div>
+          <p class="step-label">Der Befund</p>
+          <h2>Gleicher Vortrag, andere Folien – die Aussagefolie gewinnt</h2>
+          <p>
+            110 Studierende hörten denselben Vortrag zu unterschiedlichen Folien (<a class="cite" href="#lit-garner">Garner &amp; Alley, 2013, S. 1569–1571</a>).
+            Wer Aussagesatz und Bild sah, erklärte den Stoff besser, hatte weniger Fehlvorstellungen und wusste nach einer
+            Woche mehr (<a class="cite" href="#lit-garner">S. 1574</a>). Beim reinen Wiedererkennen von Fakten gab es keinen Unterschied.
+          </p>
+          <p>
+            Deshalb stützt sich jede Regel des Folienstils auf einen Befund. Wo es keinen gibt, steht ausdrücklich: eigene Festlegung.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <section class="annot" id="folie" aria-labelledby="folie-heading">
+      <div class="container">
+        <h2 id="folie-heading" class="annot-h">Die Folie, Stelle für Stelle</h2>
+        <p class="annot-hint">Tippen Sie auf eine Nummer in der Folie oder auf eine Anmerkung.</p>
+        <div class="annot-grid">
+          <figure class="annot-fig">
+            <div class="fig-inner slide">
+              <img src="folie-aussage.webp" width="1600" height="900" loading="lazy"
+                   alt="Folie „Herzinsuffizienz wird mit dem Alter häufig – und führt oft ins Krankenhaus.“ mit drei großen Zahlen, Merke-Kasten und Quellenzeile.">
+              <a class="hs" href="#a1" data-n="1" style="left:91%;top:17%" aria-label="Anmerkung 1: Aussage oben">1</a>
+              <a class="hs" href="#a2" data-n="2" style="left:61%;top:42%" aria-label="Anmerkung 2: sichtbarer Beleg">2</a>
+              <a class="hs" href="#a3" data-n="3" style="left:3%;top:60%" aria-label="Anmerkung 3: Erklärung an der Zahl">3</a>
+              <a class="hs" href="#a4" data-n="4" style="left:3%;top:73%" aria-label="Anmerkung 4: feste Farben">4</a>
+              <a class="hs" href="#a5" data-n="5" style="left:95%;top:42%" aria-label="Anmerkung 5: Schritt für Schritt">5</a>
+              <a class="hs" href="#a7" data-n="7" style="left:3%;top:92%" aria-label="Anmerkung 7: Quelle">7</a>
+            </div>
+            <div class="fig-note">
+              <a class="hs" href="#a6" data-n="6" aria-label="Anmerkung 6: Sprechernotiz">6</a>
+              Sprechernotiz, nur für die Lehrkraft: „Vor der ersten Zahl fragen: Was schätzen Sie – wie viele 70-Jährige haben eine Herzinsuffizienz?“
+            </div>
+            <figcaption>Folie aus dem Vortrag zur Herzinsuffizienz, nach dem letzten Schritt.</figcaption>
+          </figure>
+
+          <ol class="notes">
+            <li id="a1" class="note" data-n="1">
+              <h3>Die Aussage steht oben</h3>
+              <p>Die Überschrift ist ein ganzer Satz, kein Stichwort. Wer nur sie liest, hat das Wichtigste schon (<a class="cite" href="#lit-garner">Garner &amp; Alley, 2013, S. 1566–1567</a>; <a class="cite" href="#lit-minto">Minto, 2010, S. 194</a>).</p>
+            </li>
+            <li id="a2" class="note" data-n="2">
+              <h3>Der Beleg ist sichtbar, keine Liste</h3>
+              <p>Drei Zahlen tragen den Satz. Zehnmal so viele Betroffene mit 70 wie mit 50 – das sieht man, statt es zu lesen. Mit Folien aus Aussage und sichtbarem Beleg entstanden weniger Fehlvorstellungen (<a class="cite" href="#lit-garner">Garner &amp; Alley, 2013, S. 1574</a>).</p>
+            </li>
+            <li id="a3" class="note" data-n="3">
+              <h3>Die Erklärung steht an der Zahl</h3>
+              <p>Was eine Zahl bedeutet, steht direkt darunter – nicht in einer Legende. Das ist das Prinzip der räumlichen Nähe (<a class="cite" href="#lit-mayer">Mayer &amp; Moreno, 2003, S. 49</a>).</p>
+            </li>
+            <li id="a4" class="note" data-n="4">
+              <h3>Farbe mit fester Bedeutung</h3>
+              <p>Der Merke-Kasten ist immer marineblau, Warnungen immer orange, Normwerte immer grün. Hinweise lenken die Aufmerksamkeit auf das Wesentliche (<a class="cite" href="#lit-mayer">Mayer &amp; Moreno, 2003, S. 48</a>); welche Farbe was bedeutet, ist eine eigene Festlegung.</p>
+            </li>
+            <li id="a5" class="note" data-n="5">
+              <h3>Eine Zahl nach der anderen</h3>
+              <p>Die Zahlen erscheinen einzeln auf Tippen, der Merke-Kasten zuletzt. Kleine Einheiten sind leichter zu verarbeiten als ein ganzer Block (<a class="cite" href="#lit-mayer">Mayer &amp; Moreno, 2003, S. 47</a>).</p>
+            </li>
+            <li id="a6" class="note" data-n="6">
+              <h3>Erst schätzen, dann zeigen</h3>
+              <p>Die Lehrkraft fragt, bevor die erste Zahl erscheint. Der ausformulierte Text steht in der Sprechernotiz, nicht auf der Folie: Denselben Text gleichzeitig zu lesen und zu hören hilft nicht, sondern schadet eher (<a class="cite" href="#lit-mayer">Mayer &amp; Moreno, 2003, S. 49</a>) – bei Lernenden in einer Zweitsprache gilt das nur eingeschränkt (<a class="cite" href="#lit-lee">Lee &amp; Mayer, 2018, S. 653</a>).</p>
+            </li>
+            <li id="a7" class="note" data-n="7">
+              <h3>Quelle unter jeder Folie</h3>
+              <p>Jede Zahl lässt sich nachschlagen. Die Lehrkraft macht vor, was sie von der Klasse verlangt – Lernen am Modell (<a class="cite" href="#lit-bandura">Bandura, 1977, S. 22</a>).</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="bogen" id="bogen" aria-labelledby="bogen-heading">
+      <div class="container">
+        <h2 id="bogen-heading">Der Vortrag als Bogen</h2>
+        <p class="intro">Nicht nur die Folie folgt festen Regeln, auch die Stunde. Jeder Vortrag hat dieselben Stationen an derselben Stelle – die Klasse muss sich nicht jedes Mal neu orientieren. Alle Folien hier stammen aus dem Vortrag zur Herzinsuffizienz.</p>
+        <div class="bogen-grid">
+          <figure class="bogen-item">
+            <div class="shot"><img src="bogen-einstieg.webp" width="1600" height="900" alt="Einstiegsfolie: Nachtdienst, Frau N. ringt nach Luft – vier Fallkacheln und ein Auftrag für zwei Minuten." loading="lazy"></div>
+            <figcaption>
+              <p class="bogen-k">1 · Ein Fall</p>
+              <p>Die Stunde beginnt mit einer Situation, nicht mit einer Definition. Die Klasse notiert in zwei Minuten, was sie tun würde – und prüft das später selbst.</p>
+              <p class="beleg">Eigene Festlegung</p>
+            </figcaption>
+          </figure>
+          <figure class="bogen-item">
+            <div class="shot"><img src="bogen-kompetenzen.webp" width="1600" height="900" alt="Kompetenzfolie: „Am Ende dieser Einheit können Sie …“ mit fünf nummerierten Kompetenzen; die Verben sind unterstrichen." loading="lazy"></div>
+            <figcaption>
+              <p class="bogen-k">2 · Was am Ende steht</p>
+              <p>Fünf Kompetenzen, eine je Teil. Bevor der Stoff beginnt, weiß die Klasse, wohin die Stunde führt. Übergeordnete Begriffe vorab erleichtern Lernen und Behalten.</p>
+              <p class="beleg"><a class="cite" href="#lit-ausubel">Ausubel, 1960, S. 267</a></p>
+            </figcaption>
+          </figure>
+          <figure class="bogen-item">
+            <div class="shot"><img src="bogen-quellen.webp" width="1600" height="900" alt="Vertiefungsfolie: Tabelle vergleicht die Einteilung der Ejektionsfraktion in der ESC-Leitlinie 2021, in I care 2025 und in der ESC-Leitlinie 2026." loading="lazy"></div>
+            <figcaption>
+              <p class="bogen-k">3 · Lehrbuch und Leitlinie</p>
+              <p>Wo das Lehrbuch und die aktuelle Leitlinie auseinandergehen, steht beides nebeneinander. Die Klasse sieht, dass Wissen einen Stand hat – Pflege soll nach dem aktuellen Stand der Erkenntnisse handeln.</p>
+              <p class="beleg"><a class="cite" href="#lit-pflbg">§ 5 Abs. 2 PflBG</a></p>
+            </figcaption>
+          </figure>
+          <figure class="bogen-item">
+            <div class="shot"><img src="bogen-abfrage.webp" width="1600" height="900" alt="Abfragefolie: Fallentscheidung zum Puls von 48/min vor der Betablocker-Gabe; die richtige Antwort ist markiert." loading="lazy"></div>
+            <figcaption>
+              <p class="bogen-k">4 · Abfrage am Ende jedes Teils</p>
+              <p>Drei bis vier Fragen direkt an der Tafel, oft als Entscheidung im Fall. Wer abgefragt wird, weiß nach einer Woche mehr als jemand, der nur wiederliest.</p>
+              <p class="beleg"><a class="cite" href="#lit-roediger">Roediger &amp; Karpicke, 2006, S. 249</a></p>
+            </figcaption>
+          </figure>
+          <figure class="bogen-item">
+            <div class="shot"><img src="bogen-zusammenfassung.webp" width="1600" height="900" alt="Dunkle Zusammenfassungsfolie „Was Sie mitnehmen“ mit fünf Kernaussagen." loading="lazy"></div>
+            <figcaption>
+              <p class="bogen-k">5 · Was Sie mitnehmen</p>
+              <p>Eine dunkle Folie bündelt die Kernaussagen – je Teil ein Satz. Sie ist zugleich die Checkliste für die Nacharbeit.</p>
+              <p class="beleg">Eigene Festlegung</p>
+            </figcaption>
+          </figure>
+
+          <div class="skript-row">
+            <div class="shot"><img src="skript-lernweg.webp" width="1600" height="900" alt="Skriptseite im Querformat: „So arbeiten Sie diese Stunde nach“ – fünf Schritte von Durchgehen bis Wiederholen." loading="lazy"></div>
+            <div class="shot"><img src="skript-glossar.webp" width="1600" height="900" alt="Skriptseite im Querformat: Glossar mit Fachbegriffen, Artikel und Mehrzahl sowie erklärten Operatoren." loading="lazy"></div>
+            <div class="txt">
+              <p class="bogen-k">6 · Das Skript</p>
+              <p>Ausgedruckt wird der Vortrag zum Lernskript im Querformat: mit Lernweg für die Nacharbeit, gelösten Aufgaben und Glossar. Im Unterricht hört die Klasse zu, statt abzuschreiben.</p>
+              <p class="beleg" style="margin:0;font-size:13.5px;color:var(--muted)"><a class="cite" href="#lit-dunlosky">Dunlosky et al., 2013, S. 4</a> · <a class="cite" href="#lit-mayer">Mayer &amp; Moreno, 2003, S. 47–48</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sprache" id="sprache" aria-labelledby="sprache-heading">
+      <div class="container">
+        <p class="step-label">Für alle Lernenden</p>
+        <h2 id="sprache-heading">Sprache ist Teil des Stoffs</h2>
+        <p class="intro">In den Klassen lernen Auszubildende mit und ohne Deutsch als Erstsprache. Sprachsensibel zu unterrichten nützt dabei allen – auch denen, die nur mit Deutsch aufgewachsen sind (<a class="cite" href="#lit-fleiner">Fleiner &amp; Daase, 2024, S. 11</a>). Drei Bausteine stecken deshalb in jedem Vortrag.</p>
+        <div class="sprache-grid">
+          <figure class="bogen-item">
+            <div class="shot"><img src="bogen-kompetenzen.webp" width="1600" height="900" alt="Kompetenzfolie mit unterstrichenen Operatoren wie erklären, unterscheiden, beschreiben, erkennen und planen." loading="lazy"></div>
+            <figcaption>
+              <p class="bogen-k">Operatoren erklären sich selbst</p>
+              <p>Das Verb jeder Kompetenz lässt sich antippen und steht mit seiner Bedeutung im Glossar. Gerade der bewusste Umgang mit solchen Arbeitsanweisungen fehlt im Unterricht oft.</p>
+              <p class="beleg"><a class="cite" href="#lit-fleiner">Fleiner &amp; Daase, 2024, S. 12–13</a></p>
+            </figcaption>
+          </figure>
+          <figure class="bogen-item">
+            <div class="shot"><img src="skript-glossar.webp" width="1600" height="900" alt="Glossarseite: Einträge wie „Aszites – (der; ohne Mz.)“ und „Ejektionsfraktion – (die; Mz. die Ejektionsfraktionen)“." loading="lazy"></div>
+            <figcaption>
+              <p class="bogen-k">Glossar mit Artikel und Mehrzahl</p>
+              <p>Jeder Fachbegriff steht mit Artikel und Mehrzahl im Glossar. So lässt er sich im eigenen Satz verwenden, nicht nur wiedererkennen.</p>
+              <p class="beleg">Eigene Festlegung</p>
+            </figcaption>
+          </figure>
+          <figure class="bogen-item">
+            <div class="shot"><img src="sprache-satzanfaenge.webp" width="1600" height="900" alt="Folie „Sprachhilfe · Satzanfänge“ mit vier Karten: Problem, Ziel, Maßnahme, ABEDL – je ein Satzanfang und ein Hinweis zum Satzbau." loading="lazy"></div>
+            <figcaption>
+              <p class="bogen-k">Satzanfänge für die Arbeitsphase</p>
+              <p>Unter jedem Arbeitsauftrag liegt eine Folie mit Satzanfängen und einem Hinweis zum Satzbau. Die Lehrkraft zeigt sie, wenn eine Gruppe nicht weiterkommt.</p>
+              <p class="beleg"><a class="cite" href="#lit-fleiner">Fleiner &amp; Daase, 2024, S. 21–23</a></p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+
+      <div class="step">
+        <div class="step-num">03</div>
+        <div>
+          <p class="step-label">Die Grenzen</p>
+          <h2>Was dieser Stil bewusst nicht leistet</h2>
+          <p>
+            Belegt sind die einzelnen Prinzipien, nicht der Stil als Ganzes. Die Befunde stammen aus Technik und
+            Naturwissenschaft, oft aus Versuchen mit kurzen Lernanimationen; für manche Prinzipien gab es 2003 erst eine
+            einzige Studie (<a class="cite" href="#lit-mayer">Mayer &amp; Moreno, 2003, S. 43, 51</a>).
+          </p>
+          <p>
+            Die Regel „gesprochen, nicht geschrieben“ gilt in sprachlich gemischten Klassen nur eingeschränkt: Wer in einer
+            Zweitsprache lernt, versteht mehr, wenn er die Wörter auch geschrieben sieht (<a class="cite" href="#lit-lee">Lee &amp; Mayer, 2018, S. 648</a>).
+            Deshalb steht die Kernaussage immer als Satz auf der Folie, und das Skript liefert den Rest nach.
+          </p>
+          <p>
+            Viel Struktur hilft Anfängerinnen und Anfängern, kann Fortgeschrittene aber bremsen (<a class="cite" href="#lit-kalyuga">Kalyuga et al., 2003, S. 23</a>).
+            Und wer ein vollständiges Skript bekommt, schreibt nicht mehr mit – und verarbeitet den Stoff dadurch weniger tief.
+            Abfragen und Arbeitsaufträge fangen das nur teilweise auf.
+          </p>
+        </div>
+      </div>
+
+      <section class="refs" aria-labelledby="refs-heading">
+        <h2 id="refs-heading">Literatur</h2>
+        <ul>
+          <li id="lit-ausubel">Ausubel, D. P. (1960). The use of advance organizers in the learning and retention of meaningful verbal material. <i>Journal of Educational Psychology, 51</i>(5), 267–272. <a href="https://doi.org/10.1037/h0046669" target="_blank" rel="noopener">https://doi.org/10.1037/h0046669</a></li>
+          <li id="lit-bandura">Bandura, A. (1977). <i>Social learning theory</i>. Prentice Hall.</li>
+          <li id="lit-dunlosky">Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J. &amp; Willingham, D. T. (2013). Improving students’ learning with effective learning techniques: Promising directions from cognitive and educational psychology. <i>Psychological Science in the Public Interest, 14</i>(1), 4–58. <a href="https://doi.org/10.1177/1529100612453266" target="_blank" rel="noopener">https://doi.org/10.1177/1529100612453266</a></li>
+          <li id="lit-fleiner">Fleiner, M. &amp; Daase, A. (2024). <i>Eckpunkte eines Konzepts des sprachsensiblen Fachunterrichts für die Pflegeausbildung</i> (Pflegeausbildung gestalten). Bundesinstitut für Berufsbildung. <a href="https://www.bibb.de/dienst/publikationen/de/20117" target="_blank" rel="noopener">https://www.bibb.de/dienst/publikationen/de/20117</a></li>
+          <li id="lit-garner">Garner, J. K. &amp; Alley, M. (2013). How the design of presentation slides affects audience comprehension: A case for the assertion–evidence approach. <i>International Journal of Engineering Education, 29</i>(6), 1564–1579.</li>
+          <li id="lit-kalyuga">Kalyuga, S., Ayres, P., Chandler, P. &amp; Sweller, J. (2003). The expertise reversal effect. <i>Educational Psychologist, 38</i>(1), 23–31. <a href="https://doi.org/10.1207/S15326985EP3801_4" target="_blank" rel="noopener">https://doi.org/10.1207/S15326985EP3801_4</a></li>
+          <li id="lit-lee">Lee, H. &amp; Mayer, R. E. (2018). Fostering learning from instructional video in a second language. <i>Applied Cognitive Psychology, 32</i>(5), 648–654. <a href="https://doi.org/10.1002/acp.3436" target="_blank" rel="noopener">https://doi.org/10.1002/acp.3436</a></li>
+          <li id="lit-mayer">Mayer, R. E. &amp; Moreno, R. (2003). Nine ways to reduce cognitive load in multimedia learning. <i>Educational Psychologist, 38</i>(1), 43–52. <a href="https://doi.org/10.1207/S15326985EP3801_6" target="_blank" rel="noopener">https://doi.org/10.1207/S15326985EP3801_6</a></li>
+          <li id="lit-minto">Minto, B. (2010). <i>The Minto pyramid principle: Logic in writing, thinking and problem solving</i>. Minto International.</li>
+          <li id="lit-pflbg">Pflegeberufegesetz (PflBG) vom 17. Juli 2017 (BGBl. I S. 2581), in der jeweils geltenden Fassung. <a href="https://www.gesetze-im-internet.de/pflbg/__5.html" target="_blank" rel="noopener">https://www.gesetze-im-internet.de/pflbg/__5.html</a></li>
+          <li id="lit-roediger">Roediger, H. L. &amp; Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. <i>Psychological Science, 17</i>(3), 249–255. <a href="https://doi.org/10.1111/j.1467-9280.2006.01693.x" target="_blank" rel="noopener">https://doi.org/10.1111/j.1467-9280.2006.01693.x</a></li>
+        </ul>
+      </section>
+
+    </div>
+  </main>
+
+  <section class="endcta">
+    <div class="container">
+      <p class="endcta-line">Wie die Folien technisch funktionieren – Quiz, Glossar, Abläufe, Bedienung mit dem Finger –, zeigen die Reveal-Plugins mit eigenen Demos.</p>
+      <div class="actions">
+        <a href="https://florianloyns.com/#plugins" class="btn btn-primary">Zu den Reveal-Plugins →</a>
+        <a href="https://florianloyns.com/" class="btn btn-secondary">Andere Werkzeuge ansehen</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="row">
+        <a href="https://florianloyns.com/Impressum/">Impressum</a>
+        <a href="https://github.com/FlorianLoyns" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/florianloyns/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  (function() {
+    var html = document.documentElement;
+    var stored = null;
+    try { stored = localStorage.getItem('fl-theme'); } catch (e) {}
+    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var isDark = stored ? stored === 'dark' : prefersDark;
+
+    function applyTheme(dark) {
+      isDark = dark;
+      html.setAttribute('data-theme', dark ? 'dark' : 'light');
+      try { localStorage.setItem('fl-theme', dark ? 'dark' : 'light'); } catch (e) {}
+      var sun  = document.getElementById('theme-icon-sun');
+      var moon = document.getElementById('theme-icon-moon');
+      if (sun)  sun.style.display  = dark ? 'block' : 'none';
+      if (moon) moon.style.display = dark ? 'none'  : 'block';
+    }
+    applyTheme(isDark);
+    document.getElementById('btn-theme').addEventListener('click', function() { applyTheme(!isDark); });
+  })();
+
+  /* Kommentierter Bogen: Nummer im Bild und Anmerkung gegenseitig hervorheben */
+  (function() {
+    var spots = document.querySelectorAll('.hs');
+    var notes = document.querySelectorAll('.note');
+    if (!spots.length) return;
+    var stacked = window.matchMedia('(max-width: 860px)');
+    var smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function select(n) {
+      spots.forEach(function(s) { s.classList.toggle('on', s.dataset.n === n); });
+      notes.forEach(function(x) { x.classList.toggle('on', x.dataset.n === n); });
+    }
+    spots.forEach(function(s) {
+      s.addEventListener('click', function(e) {
+        e.preventDefault();
+        var n = s.dataset.n;
+        select(n);
+        var note = document.getElementById('a' + n);
+        note.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: stacked.matches ? 'start' : 'nearest' });
+        if (history.replaceState) history.replaceState(null, '', '#a' + n);
+      });
+    });
+    notes.forEach(function(x) {
+      x.addEventListener('click', function(e) {
+        if (e.target.closest('a')) return;
+        var n = x.dataset.n;
+        select(n);
+        if (stacked.matches) {
+          var spot = document.querySelector('.hs[data-n="' + n + '"]');
+          spot.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'center' });
+        }
+      });
+    });
+    var m = location.hash.match(/^#a(\d+)$/);
+    if (m) select(m[1]);
+  })();
+
+  /* Borderline-Methode zum Ausprobieren (erfundene Daten) */
+  (function() {
+    var svg = document.getElementById('bl-svg');
+    if (!svg) return;
+    var NS = 'http://www.w3.org/2000/svg';
+    var X0 = 44, X1 = 506, Y0 = 310, Y1 = 14, MAX = 21;
+    var CW = (X1 - X0) / 6;
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var gBand = document.getElementById('bl-band'), gAxes = document.getElementById('bl-axes'),
+        gFixed = document.getElementById('bl-fixed'), gDots = document.getElementById('bl-dots'),
+        gGroup = document.getElementById('bl-group'), gReg = document.getElementById('bl-reg');
+    var txt = document.getElementById('bl-text');
+    var stepBtns = document.querySelectorAll('.bl-steps button');
+    var diffBtns = document.querySelectorAll('.bl-size button');
+    var n = 25, seed = 7, step = 1, data = [], diff = 'schwer';
+    var OFF = { leicht: 2.5, mittel: 0, schwer: -3 };
+    var DNAME = { leicht: 'leichten', mittel: 'mittelschweren', schwer: 'schweren' };
+
+    function xr(r) { return X0 + (r - 0.5) * CW; }
+    function ys(s) { return Y0 - s / MAX * (Y0 - Y1); }
+    function el(name, attrs, parent) {
+      var e = document.createElementNS(NS, name);
+      for (var k in attrs) e.setAttribute(k, attrs[k]);
+      if (parent) parent.appendChild(e);
+      return e;
+    }
+    function de(v) { return v.toFixed(1).replace('.', ','); }
+    function pct(v) { return Math.round(v / MAX * 100) + ' %'; }
+    function cutOf(v) { return Math.ceil(v - 1e-9); }
+    function check(v) {
+      var c = cutOf(v), fail = 0, pass = 0, ok = 0;
+      data.forEach(function(d) {
+        var p = d.s >= c, j = d.r >= 4;
+        if (p === j) ok++; else if (j) fail++; else pass++;
+      });
+      return { c: c, ok: ok, fail: fail, pass: pass };
+    }
+    function fill(i, v) {
+      var c = document.getElementById('bl-c' + i), k = document.getElementById('bl-k' + i);
+      if (v === null) { c.textContent = '–'; k.textContent = '–'; return; }
+      var r = check(v); c.textContent = r.c + ' Punkten'; k.textContent = r.ok + ' von ' + data.length;
+    }
+    function folge(v) {
+      var k = check(v), t = [];
+      if (k.fail) t.push(k.fail + (k.fail === 1 ? ' fällt' : ' fallen') + ' durch, obwohl die Prüfenden die Leistung als ausreichend sahen');
+      if (k.pass) t.push(k.pass + (k.pass === 1 ? ' besteht' : ' bestehen') + ', obwohl die Prüfenden die Leistung als nicht ausreichend sahen');
+      return t.length ? t.join('; ') + '.' : 'Das passt für alle zum Urteil der Prüfenden.';
+    }
+    function clear(g) { while (g.firstChild) g.removeChild(g.firstChild); }
+
+    function rng(a) {
+      return function() {
+        a |= 0; a = a + 0x6D2B79F5 | 0;
+        var t = Math.imul(a ^ a >>> 15, 1 | a);
+        t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+        return ((t ^ t >>> 14) >>> 0) / 4294967296;
+      };
+    }
+    function makeData() {
+      var R = rng(seed * 9973 + n), w = [0.04, 0.10, 0.18, 0.24, 0.28, 0.16], out = [];
+      for (var i = 0; i < n; i++) {
+        var u = R(), c = 0, r = 1;
+        for (var j = 0; j < 6; j++) { c += w[j]; if (u <= c) { r = j + 1; break; } r = 6; }
+        var z = Math.sqrt(-2 * Math.log(R() || 1e-9)) * Math.cos(2 * Math.PI * R());
+        var s = Math.round(MAX * (0.1975 + 0.115 * r) + OFF[diff] + z * 1.9);
+        s = Math.max(0, Math.min(MAX, s));
+        out.push({ r: r, s: s, jx: (R() - 0.5) * CW * 0.62 });
+      }
+      return out;
+    }
+    function groupMean() {
+      var b = data.filter(function(d) { return d.r === 3 || d.r === 4; });
+      if (!b.length) return { n: 0, v: null };
+      return { n: b.length, v: b.reduce(function(a, d) { return a + d.s; }, 0) / b.length };
+    }
+    function regression() {
+      var m = data.length, sx = 0, sy = 0, sxx = 0, sxy = 0;
+      data.forEach(function(d) { sx += d.r; sy += d.s; sxx += d.r * d.r; sxy += d.r * d.s; });
+      var den = m * sxx - sx * sx;
+      var b = den ? (m * sxy - sx * sy) / den : 0, a = (sy - b * sx) / m;
+      return { a: a, b: b, at: function(x) { return a + b * x; } };
+    }
+
+    function drawAxes() {
+      clear(gAxes); clear(gBand); clear(gFixed);
+      var g = el('g', { 'class': 'grid' }, gAxes);
+      [0, 7, 14, 21].forEach(function(s) {
+        el('line', { x1: X0, x2: X1, y1: ys(s), y2: ys(s) }, g);
+        var t = el('text', { x: X0 - 10, y: ys(s) + 4, 'text-anchor': 'end', 'class': 'tick' }, gAxes);
+        t.textContent = s;
+      });
+      for (var c = 0; c <= 6; c++) el('line', { x1: X0 + c * CW, x2: X0 + c * CW, y1: Y1, y2: Y0, opacity: c === 0 || c === 6 ? 1 : .45 }, g);
+      el('rect', { x: X0 + 2 * CW, y: Y1, width: 2 * CW, height: Y0 - Y1, 'class': 'band fade', opacity: 0, id: 'bl-bandrect' }, gBand);
+      var f = el('g', { 'class': 'fixed' }, gFixed), fy = ys(MAX * 0.6);
+      el('line', { x1: X0, x2: X1, y1: fy, y2: fy }, f);
+      var ft = el('text', { x: X1 - 4, y: fy - 6, 'text-anchor': 'end' }, f); ft.textContent = 'fest: 60 %';
+    }
+
+    function drawDots(animate) {
+      clear(gDots);
+      var anim = animate && !reduce;
+      data.forEach(function(d, i) {
+        var cy = ys(d.s);
+        var c = el('circle', { 'class': 'dot', cx: xr(d.r) + d.jx, cy: cy, r: n > 50 ? 4.2 : 5.6 }, gDots);
+        c.dataset.r = d.r;
+        if (anim) {
+          c.style.opacity = 0;
+          c.style.transform = 'translateY(' + (Y1 - 30 - cy) + 'px)';
+          c.style.transitionDelay = Math.round(i * (900 / n)) + 'ms';
+          requestAnimationFrame(function() { requestAnimationFrame(function() { c.style.transform = 'none'; c.style.opacity = 1; }); });
+        }
+      });
+    }
+
+    function drawLine(g, cls, x1, y1, x2, y2, animate) {
+      var l = el('line', { x1: x1, y1: y1, x2: x2, y2: y2, 'class': cls }, g);
+      if (animate && !reduce) {
+        var len = Math.hypot(x2 - x1, y2 - y1);
+        l.style.strokeDasharray = len; l.style.strokeDashoffset = len;
+        l.classList.add('draw');
+        requestAnimationFrame(function() { requestAnimationFrame(function() { l.style.strokeDashoffset = 0; }); });
+        l.addEventListener('transitionend', function() { l.style.strokeDasharray = ''; }, { once: true });
+      }
+      return l;
+    }
+    function label(g, cls, x, y, s, anchor) {
+      var t = el('text', { x: x, y: y, 'class': cls + ' fade', 'text-anchor': anchor || 'start', opacity: reduce ? 1 : 0 }, g);
+      t.textContent = s;
+      if (!reduce) setTimeout(function() { t.setAttribute('opacity', 1); }, 500);
+      return t;
+    }
+
+    function apply(animate) {
+      var gm = groupMean(), rg = regression();
+      document.getElementById('bl-bandrect').setAttribute('opacity', step >= 2 ? 1 : 0);
+      gDots.querySelectorAll('.dot').forEach(function(c) {
+        var r = +c.dataset.r;
+        c.classList.toggle('bl-in', step === 2 && (r === 3 || r === 4));
+        c.classList.toggle('bl-all', step === 3);
+      });
+      clear(gGroup); clear(gReg);
+      if (step === 2 && gm.v !== null) {
+        var gy = ys(gm.v);
+        drawLine(gGroup, 'gline', X0 + 2 * CW - 6, gy, X0 + 4 * CW + 6, gy, animate && step === 2);
+        label(gGroup, 'glabel', X0 + 2 * CW - 10, gy + 4, de(gm.v), 'end');
+      }
+      if (step === 3) {
+        var xa = 0.5, xb = 6.5, ya = rg.at(xa), yb = rg.at(xb);
+        drawLine(gReg, 'rline', xr(xa), ys(Math.max(-1, Math.min(MAX + 1, ya))), xr(xb), ys(Math.max(-1, Math.min(MAX + 1, yb))), animate);
+        var v = Math.max(0, Math.min(MAX, rg.at(3.5))), px = X0 + 3 * CW, py = ys(v);
+        var rd = el('g', { 'class': 'fade', opacity: reduce ? 1 : 0 }, gReg);
+        el('line', { x1: px, y1: Y0, x2: px, y2: py, 'class': 'rread' }, rd);
+        el('line', { x1: px, y1: py, x2: X0, y2: py, 'class': 'rread' }, rd);
+        el('circle', { cx: px, cy: py, r: 5, 'class': 'rdot' }, rd);
+        var lt = el('text', { x: X0 + 6, y: py - 7, 'class': 'rlabel' }, rd); lt.textContent = de(v);
+        if (!reduce) setTimeout(function() { rd.setAttribute('opacity', 1); }, animate ? 900 : 0);
+      }
+
+      var rv = Math.max(0, Math.min(MAX, rg.at(3.5)));
+      fill(1, MAX * 0.6); fill(2, gm.v); fill(3, rv);
+
+      if (step === 1) txt.textContent = 'Ab ' + cutOf(MAX * 0.6) + ' Punkten bestanden, an jeder Station. ' + folge(MAX * 0.6);
+      if (step === 2) txt.textContent = gm.n
+        ? 'Die ' + gm.n + ' knapp Bewerteten haben im Schnitt ' + de(gm.v) + ' Punkte, also bestanden ab ' + cutOf(gm.v) + '. ' + folge(gm.v)
+        : 'Niemand wurde knapp bewertet, daher gibt es hier keine Gruppengrenze.';
+      if (step === 3) txt.textContent = 'Regression heißt: Eine Linie wird so durch alle Punkte gelegt, dass sie ihnen möglichst nahe kommt. Zwischen den knappen Stufen zeigt sie ' + de(rv) + ' Punkte, also bestanden ab ' + cutOf(rv) + '. ' + folge(rv);
+      stepBtns.forEach(function(b) { b.setAttribute('aria-pressed', String(+b.dataset.step === step)); });
+      document.querySelectorAll('.bl-tab [data-method]').forEach(function(r) { r.classList.toggle('is-active', +r.dataset.method === step); });
+    }
+
+    function go(s, animate) { step = s; apply(animate); }
+    function newCourse(animate) {
+      data = makeData();
+      drawDots(animate);
+      apply(false);
+    }
+
+    stepBtns.forEach(function(b) { b.addEventListener('click', function() { go(+b.dataset.step, true); }); });
+    diffBtns.forEach(function(b) {
+      b.addEventListener('click', function() {
+        diff = b.dataset.d;
+        diffBtns.forEach(function(x) { x.setAttribute('aria-pressed', String(x === b)); });
+        newCourse(true);
+      });
+    });
+
+    drawAxes();
+    data = makeData();
+    drawDots(false);
+    apply(false);
+  })();
+  
+  /* Fächer im Kopf: erst öffnen, wenn die Bilder fertig dekodiert sind, sonst ruckelt es */
+  (function() {
+    var st = document.querySelector('.sheet-stack');
+    if (!st) return;
+    var imgs = [].slice.call(st.querySelectorAll('img'));
+    var done = false;
+    function open() {
+      if (done) return; done = true;
+      requestAnimationFrame(function() { requestAnimationFrame(function() {
+        st.classList.add('fan-open');
+        setTimeout(function() { st.classList.add('fan-ready'); }, 1100);
+      }); });
+    }
+    Promise.all(imgs.map(function(i) { return i.decode ? i.decode().catch(function(){}) : Promise.resolve(); }))
+      .then(function() { setTimeout(open, 250); });
+    setTimeout(open, 2500);
+  })();
+  
+  /* Vorher/Nachher-Umschalter */
+  (function() {
+    var img = document.getElementById('vn-img');
+    if (!img) return;
+    var btns = document.querySelectorAll('.vn-toggle button');
+    btns.forEach(function(b) {
+      b.addEventListener('click', function() {
+        var v = b.dataset.v;
+        img.src = img.dataset[v];
+        img.alt = img.getAttribute('data-alt-' + v);
+        btns.forEach(function(x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      });
+    });
+  })();
+</script>
+</body>
+</html>

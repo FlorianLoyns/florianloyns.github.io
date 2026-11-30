@@ -376,6 +376,17 @@
     .case-link:hover .case-cta { text-decoration: underline; }
     .card.marine .case-link .case-cta { color: var(--marine-dark); }
 
+    .case-band {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      margin: 0 0 26px; padding: 16px 20px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      text-decoration: none; font-size: 15px;
+    }
+    .case-band .case-q { color: var(--body); font-weight: 500; }
+    .case-band .case-cta { color: var(--marine-dark); font-weight: 600; white-space: nowrap; }
+    .case-band:hover .case-cta { text-decoration: underline; }
+    @media (max-width: 560px) { .case-band { flex-direction: column; align-items: flex-start; gap: 6px; } }
+
     /* GitHub-Sterne (aus stars.json, erst ab 5) */
     .star-badge {
       margin-left: auto;
@@ -993,7 +1004,12 @@
     <section class="block marine" id="plugins" aria-labelledby="plugins-heading">
       <div class="container">
         <h2 id="plugins-heading">Reveal-Plugins</h2>
-        <p class="section-lead"><a href="https://revealjs.com" target="_blank" rel="noopener noreferrer">reveal.js</a> ist ein freies Präsentations-Framework im Browser. Meine Plugins machen es fit für den Unterricht – mit dem Finger am Smartboard bedienbar, frei und quelloffen (MIT). <a href="https://florianloyns.com/reveal-showcase/">Alle Techniken live im Showcase →</a></p>
+        <p class="section-lead"><a href="https://revealjs.com" target="_blank" rel="noopener noreferrer">reveal.js</a> ist ein freies Präsentations-Framework im Browser. Meine Plugins machen es fit für den Unterricht – mit dem Finger am Smartboard bedienbar, frei und quelloffen (MIT).</p>
+
+        <a class="case-band" href="https://florianloyns.com/fallstudien/folienstil/">
+          <span class="case-q">Wie die Folien für den Unterricht gebaut sind – vom Aufbau der Stunde bis zu den Sprachhilfen</span>
+          <span class="case-cta">Fallstudie →</span>
+        </a>
 
         <div class="grid">
 
