@@ -255,6 +255,7 @@
     /* ========== Footer ========== */
     footer { margin-top: 16px; padding: 20px 0 28px; color: var(--muted); font-size: 14.5px; border-top: 1px solid var(--border); }
     footer .row { display: flex; gap: 24px; flex-wrap: wrap; align-items: center; }
+    footer .who { color: var(--ink); font-weight: 600; }
     footer a { color: var(--muted); text-decoration: none; transition: opacity .15s; }
     footer a:hover { opacity: .65; }
     footer p { margin: 6px 0; }
@@ -470,6 +471,16 @@
     .bl-out dd .big { display: block; }
     .bl-out dd .small { display: block; font-size: 12.5px; font-weight: 500; color: var(--muted); }
     #bl-svg .dot.bl-all { fill: var(--marine); fill-opacity: .85; }
+    #bl-svg .dot.miss { fill: var(--surface); fill-opacity: 1; stroke: var(--ink); stroke-width: 2.4; }
+    #bl-svg .cut line { stroke-width: 1.6; }
+    #bl-svg .cut.g line { stroke: var(--teal); } #bl-svg .cut.r line { stroke: var(--marine); }
+    #bl-svg .cut text { font-size: 11.5px; font-weight: 700; }
+    #bl-svg .cut.g text { fill: var(--teal-dark); } #bl-svg .cut.r text { fill: var(--marine); }
+    [data-theme="dark"] #bl-svg .cut.g text { fill: var(--teal); }
+    .bl-legend { margin: 6px 0 0; font-size: 12.5px; color: var(--muted); text-align: center; }
+    .bl-legend .ring { display: inline-block; width: 9px; height: 9px; border: 2px solid var(--ink); border-radius: 50%; background: var(--surface); vertical-align: -1px; margin-right: 6px; }
+    .bl-why { margin: 18px 0 0; padding: 12px 14px; border-left: 3px solid var(--marine); background: var(--marine-soft); border-radius: 0 10px 10px 0; font-size: 15px; line-height: 1.55; color: var(--body); }
+    .bl-why strong { color: var(--ink); }
     @media (max-width: 860px) { .bl-how { grid-template-columns: 1fr; } }
     .bl-grade { margin: 22px 0 0; font-size: 15.5px; line-height: 1.55; max-width: 820px; color: var(--body); }
     .bl-grade strong { color: var(--ink); }
@@ -756,6 +767,7 @@
           60 % gelten an jeder Station gleich, egal wie schwer sie ist (<a class="cite" href="#lit-schlegel">Schlegel, 2018, S.&nbsp;16</a>).
           Borderline legt die Grenze nach der Prüfung für jede Station fest: bei der Punktzahl, die die als „knapp“ bewerteten Prüflinge erreichen.
         </p>
+        <p class="bl-choice">Achten Sie darauf, ob „bestanden“ zum Gesamteindruck der Prüfenden passt, an einer leichten und an einer schweren Station.</p>
 
         <div class="bl-grid">
           <div class="bl-chart">
@@ -769,6 +781,7 @@
               <g id="bl-band"></g>
               <g id="bl-axes"></g>
               <g id="bl-fixed"></g>
+              <g id="bl-cut"></g>
               <g id="bl-dots"></g>
               <g id="bl-group"></g>
               <g id="bl-reg"></g>
@@ -777,6 +790,7 @@
               <span>ungenügend</span><span>schwach</span><span class="mid">knapp nicht ausreichend</span><span class="mid">knapp ausreichend</span><span>gut</span><span>sehr gut</span>
             </div>
             <p class="bl-axisname">25 erfundene Prüflinge · waagerecht: Gesamteindruck · senkrecht: Punkte von 21</p>
+            <p class="bl-legend"><span class="ring" aria-hidden="true"></span>Ergebnis passt nicht zum Gesamteindruck</p>
           </div>
 
           <div class="bl-panel">
@@ -787,13 +801,14 @@
             </div>
             <p class="bl-text" id="bl-text" aria-live="polite"></p>
             <table class="bl-tab">
-              <thead><tr><th scope="col"></th><th scope="col">bestanden ab</th><th scope="col">passt zum Urteil</th></tr></thead>
+              <thead><tr><th scope="col"></th><th scope="col">bestanden ab</th><th scope="col">passt zum Eindruck</th></tr></thead>
               <tbody>
                 <tr data-method="1"><th scope="row">Feste 60&nbsp;%</th><td id="bl-c1">–</td><td id="bl-k1">–</td></tr>
                 <tr data-method="2"><th scope="row">Gruppe</th><td id="bl-c2">–</td><td id="bl-k2">–</td></tr>
                 <tr data-method="3"><th scope="row">Regression</th><td id="bl-c3">–</td><td id="bl-k3">–</td></tr>
               </tbody>
             </table>
+            <p class="bl-why" id="bl-why" aria-live="polite"></p>
           </div>
         </div>
 
@@ -875,7 +890,8 @@
   <footer>
     <div class="container">
       <div class="row">
-        <a href="https://florianloyns.com/Impressum/">Impressum</a>
+        <span class="who">Florian Loyns · Lehrer für Pflegeberufe</span>
+        <a href="https://florianloyns.com/Impressum/">Impressum &amp; Datenschutz</a>
         <a href="https://github.com/FlorianLoyns" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/florianloyns/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
@@ -950,7 +966,7 @@
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var gBand = document.getElementById('bl-band'), gAxes = document.getElementById('bl-axes'),
         gFixed = document.getElementById('bl-fixed'), gDots = document.getElementById('bl-dots'),
-        gGroup = document.getElementById('bl-group'), gReg = document.getElementById('bl-reg');
+        gGroup = document.getElementById('bl-group'), gReg = document.getElementById('bl-reg'), gCut = document.getElementById('bl-cut');
     var txt = document.getElementById('bl-text');
     var stepBtns = document.querySelectorAll('.bl-steps button');
     var diffBtns = document.querySelectorAll('.bl-size button');
@@ -1044,7 +1060,7 @@
       data.forEach(function(d, i) {
         var cy = ys(d.s);
         var c = el('circle', { 'class': 'dot', cx: xr(d.r) + d.jx, cy: cy, r: n > 50 ? 4.2 : 5.6 }, gDots);
-        c.dataset.r = d.r;
+        c.dataset.r = d.r; c.dataset.s = d.s;
         if (anim) {
           c.style.opacity = 0;
           c.style.transform = 'translateY(' + (Y1 - 30 - cy) + 'px)';
@@ -1100,6 +1116,28 @@
 
       var rv = Math.max(0, Math.min(MAX, rg.at(3.5)));
       fill(1, MAX * 0.6); fill(2, gm.v); fill(3, rv);
+
+      /* Grenze der gewählten Methode und Prüflinge, deren Ergebnis dem Gesamteindruck widerspricht */
+      var cv = step === 1 ? MAX * 0.6 : step === 2 ? gm.v : rv;
+      clear(gCut);
+      if (step === 2 && cv !== null) {
+        var cc = cutOf(cv), cyy = ys(cc - 0.5), cg = el('g', { 'class': 'cut ' + (step === 2 ? 'g' : 'r') }, gCut);
+        el('line', { x1: X0, x2: X1, y1: cyy, y2: cyy }, cg);
+        var ctt = el('text', { x: X1 - 4, y: cyy - 6, 'text-anchor': 'end' }, cg); ctt.textContent = 'bestanden ab ' + cc;
+      }
+      gDots.querySelectorAll('.dot').forEach(function(c) {
+        var miss = false;
+        if (cv !== null) { var p = +c.dataset.s >= cutOf(cv), j = +c.dataset.r >= 4; miss = p !== j; }
+        c.classList.toggle('miss', miss);
+      });
+
+      /* Fazit zur gewählten Station */
+      var k1 = check(MAX * 0.6), k3 = check(rv), why = '<strong>Darum Borderline:</strong> ';
+      if (k1.c === k3.c || k1.ok === k3.ok) why = '<strong>An dieser ' + DNAME[diff] + ' Station</strong> liegen beide Grenzen ' + (k1.c === k3.c ? 'bei ' + k1.c + ' Punkten' : 'nah beieinander') + '. Hier macht die Methode kaum einen Unterschied; ihr Vorteil zeigt sich an leichten und schweren Stationen.';
+      else if (k1.c > k3.c) why += 'An dieser ' + DNAME[diff] + ' Station ist die feste Grenze zu streng: ' + k1.fail + (k1.fail === 1 ? ' Prüfling fällt' : ' Prüflinge fallen') + ' durch, obwohl die Prüfenden die Leistung als ausreichend sahen. Borderline senkt die Grenze von ' + k1.c + ' auf ' + k3.c + ' Punkte; dann passen ' + k3.ok + ' statt ' + k1.ok + ' von ' + data.length + ' Ergebnissen zum Gesamteindruck.';
+      else why += 'An dieser ' + DNAME[diff] + ' Station ist die feste Grenze zu milde: ' + k1.pass + (k1.pass === 1 ? ' Prüfling besteht' : ' Prüflinge bestehen') + ', obwohl die Prüfenden die Leistung als nicht ausreichend sahen. Borderline hebt die Grenze von ' + k1.c + ' auf ' + k3.c + ' Punkte; dann passen ' + k3.ok + ' statt ' + k1.ok + ' von ' + data.length + ' Ergebnissen zum Gesamteindruck.';
+      if (k1.c !== k3.c && k1.ok !== k3.ok) why += ' Der Maßstab bleibt so derselbe, auch wenn die Stationen unterschiedlich schwer sind.';
+      document.getElementById('bl-why').innerHTML = why;
 
       if (step === 1) txt.textContent = 'Ab ' + cutOf(MAX * 0.6) + ' Punkten bestanden, an jeder Station. ' + folge(MAX * 0.6);
       if (step === 2) txt.textContent = gm.n
