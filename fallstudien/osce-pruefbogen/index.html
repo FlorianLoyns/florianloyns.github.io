@@ -400,10 +400,6 @@
     #bl-svg .rread { stroke: var(--marine); stroke-width: 1.4; stroke-dasharray: 4 4; }
     #bl-svg .rdot { fill: var(--surface); stroke: var(--marine); stroke-width: 2.4; }
     #bl-svg .rlabel { fill: var(--marine); font-size: 12px; font-weight: 700; }
-    #bl-svg .rnote { fill: var(--marine); font-size: 11.5px; }
-    #bl-svg .rname { fill: var(--marine); font-size: 11.5px; font-style: italic; paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round; }
-    #bl-svg .rstat rect { fill: var(--surface); stroke: var(--border); }
-    #bl-svg .rstat text { fill: var(--body); font-size: 11.5px; font-variant-numeric: tabular-nums; }
     #bl-svg .draw { transition: stroke-dashoffset 1.1s ease; }
     #bl-svg .fade { transition: opacity .5s ease; }
 
@@ -799,6 +795,7 @@
               <g id="bl-reg"></g>
               <g id="bl-fixlabel" class="fixed"></g>
               <g id="bl-key" class="key" opacity="0"><circle class="dot miss" cx="62" cy="34" r="5.6"/><text x="74" y="38.5">Ergebnis passt nicht zum Gesamteindruck</text></g>
+              <g id="bl-key-reg" class="key" opacity="0"><line x1="54" x2="70" y1="56" y2="56" class="rline"/><text x="78" y="60.5">Regressionsgerade</text></g>
             </svg>
             <div class="bl-xlabels" aria-hidden="true">
               <span>ungenügend</span><span>schwach</span><span class="mid"><span class="lg">knapp nicht<br>ausreichend</span><span class="sm">knapp<br>nicht ausr.</span></span><span class="mid"><span class="lg">knapp<br>ausreichend</span><span class="sm">knapp<br>ausr.</span></span><span>gut</span><span>sehr gut</span>
@@ -1132,12 +1129,7 @@
         el('line', { x1: px, y1: py, x2: X0, y2: py, 'class': 'rread' }, rd);
         el('circle', { cx: px, cy: py, r: 5, 'class': 'rdot' }, rd);
         var lt = el('text', { x: X0 + 6, y: py - 7, 'class': 'rlabel' }, rd); lt.textContent = 'Grenze ' + de(v);
-        var lx = el('text', { x: px + 8, y: Y0 - 8, 'class': 'rnote' }, rd); lx.textContent = 'x = 3,5';
-        var ln = el('text', { x: X0 + 6, y: ys(Math.max(0, Math.min(MAX, rg.at(0.9)))) + 18, 'text-anchor': 'start', 'class': 'rname' }, rd); ln.textContent = 'Regressionsgerade';
-        var sb = el('g', { 'class': 'rstat' }, rd);
-        el('rect', { x: X1 - 178, y: Y0 - 58, width: 172, height: 48, rx: 6 }, sb);
-        var s1 = el('text', { x: X1 - 168, y: Y0 - 38 }, sb); s1.textContent = 'ŷ = ' + de2(rg.a) + ' + ' + de2(rg.b) + ' · x';
-        var s2 = el('text', { x: X1 - 168, y: Y0 - 20 }, sb); s2.textContent = 'R² = ' + de2(rg.r2) + ' · n = ' + data.length;
+
         if (!reduce) setTimeout(function() { rd.setAttribute('opacity', 1); }, animate ? 900 : 0);
       }
 
@@ -1155,6 +1147,7 @@
         if (miss) nMiss++;
       });
       document.getElementById('bl-key').setAttribute('opacity', nMiss ? 1 : 0);
+      document.getElementById('bl-key-reg').setAttribute('opacity', step === 3 ? 1 : 0);
 
       /* Fazit zur gewählten Station */
       var k1 = check(MAX * 0.6), k3 = check(rv), why = '<strong>Darum Borderline:</strong> ';
@@ -1167,7 +1160,7 @@
       if (step === 2) txt.textContent = gm.n
         ? 'Die Grenze ist der Mittelwert der ' + gm.n + ' Prüflinge, die als „knapp“ bewertet wurden: ' + de(gm.v) + ' Punkte, also bestanden ab ' + cutOf(gm.v) + '.'
         : 'Niemand wurde knapp bewertet, daher gibt es hier keine Gruppengrenze.';
-      if (step === 3) txt.textContent = 'Eine Regressionsgerade wird so durch alle ' + data.length + ' Punkte gelegt, dass sie ihnen möglichst nahe kommt. Wo sie zwischen den beiden knappen Stufen liegt (x = 3,5), ist die Grenze: ' + de(rv) + ' Punkte, also bestanden ab ' + cutOf(rv) + '.';
+      if (step === 3) txt.textContent = 'Eine Regressionsgerade wird so durch alle ' + data.length + ' Punkte gelegt, dass sie ihnen möglichst nahe kommt. Wo sie genau zwischen den beiden knappen Stufen liegt, ist die Grenze: ' + de(rv) + ' Punkte, also bestanden ab ' + cutOf(rv) + '.';
       stepBtns.forEach(function(b) { b.setAttribute('aria-pressed', String(+b.dataset.step === step)); });
       document.querySelectorAll('.bl-tab [data-method]').forEach(function(r) { r.classList.toggle('is-active', +r.dataset.method === step); });
     }
