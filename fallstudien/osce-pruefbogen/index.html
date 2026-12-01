@@ -352,7 +352,8 @@
     .refs ul { list-style: none; margin: 0; padding: 0; max-width: 820px; }
     .refs li { font-size: 14.5px; line-height: 1.55; color: var(--body); padding-left: 24px; text-indent: -24px; margin: 0 0 10px; scroll-margin-top: 80px; }
     .refs li:target { background: var(--teal-soft); border-radius: 6px; }
-    .refs a { color: var(--muted); word-break: break-all; }
+    .refs a { color: var(--teal-dark); word-break: break-all; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--teal) 40%, transparent); text-underline-offset: 3px; }
+    [data-theme="dark"] .refs a { color: var(--teal); }
 
     @media (max-width: 860px) {
       .annot-grid { grid-template-columns: 1fr; gap: 24px; }
@@ -582,16 +583,16 @@
             <dd>Generalistische Pflegeausbildung, praktische Prüfungen im Parcoursformat (OSCE)</dd>
           </div>
           <div class="item">
-            <dt>Meine Rolle</dt>
-            <dd>Konzept, Literaturarbeit, Gestaltung und technische Umsetzung</dd>
-          </div>
-          <div class="item">
-            <dt>Ergebnis</dt>
-            <dd>Prüfbogen und Türinstruktion je Station, erzeugt aus derselben Datendatei wie das zugehörige Skills Lab</dd>
-          </div>
-          <div class="item">
-            <dt>Fachliche Basis</dt>
+            <dt>Grundlage</dt>
             <dd>Harden et al. (2016), Pugh &amp; Smee (2013), Payne et al. (2008), Schlegel (2018)</dd>
+          </div>
+          <div class="item">
+            <dt>Beleglage</dt>
+            <dd>Überwiegend Empfehlungen aus Handbüchern und Leitfäden, wenige Einzelstudien; Festlegungen ohne Beleg sind gekennzeichnet</dd>
+          </div>
+          <div class="item">
+            <dt>Umsetzung</dt>
+            <dd>Prüfbogen und Türinstruktion je Station, erzeugt aus derselben Datendatei wie das zugehörige Skills Lab</dd>
           </div>
           <div class="item">
             <dt>Plattform</dt>
@@ -635,7 +636,7 @@
           <p class="step-label">Beobachtung</p>
           <h2>Hohe Punktzahl heißt nicht sichere Pflege</h2>
           <p>
-            Eine Studie mit 398 Studierenden zeigt das Kernproblem: Selbst unter denen mit überdurchschnittlicher
+            In einer Studie mit 398 Medizinstudierenden zeigte sich das Kernproblem: Selbst unter denen mit überdurchschnittlicher
             Punktzahl übersahen in neun von zehn Prüfungsfällen 6 bis 46 % genau die Handlung, auf die es für die
             Sicherheit ankam (<a class="cite" href="#lit-payne">Payne et al., 2008, S. 900</a>). In der Summe der
             Punkte fällt das nicht auf.
@@ -817,6 +818,11 @@
             Der Gesamteindruck taugt nur, wenn die Prüfenden vorher gemeinsam eingewiesen werden. Und Borderline
             braucht Prüfungsdaten: Vor der ersten Durchführung gibt es keine so ermittelte Grenze, und in kleinen
             Kursen schwankt sie stärker (<a class="cite" href="#lit-homer">Homer et al., 2020</a>).
+          </p>
+          <p>
+            Die meisten Empfehlungen und Studien stammen aus der Medizin; nur <a class="cite" href="#lit-schlegel">Schlegel (2018)</a>
+            bezieht sich auf die Pflegeausbildung. Dass sie sich übertragen lassen, ist naheliegend, aber nicht eigens geprüft.
+            Der Bogen als Ganzes ist noch nicht validiert.
           </p>
         </div>
       </div>
