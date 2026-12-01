@@ -294,6 +294,7 @@
     .annot { padding: 48px 0 40px; border-bottom: 1px solid var(--border); background: var(--marine-soft); scroll-margin-top: 58px; }
     .annot-h { margin: 0 0 6px; font-size: clamp(23px, 2.6vw, 30px); font-weight: 800; color: var(--ink); letter-spacing: -.01em; }
     .annot-hint { margin: 0 0 26px; font-size: 15px; color: var(--muted); }
+    .annot-h2 { margin: 56px 0 6px; padding-top: 40px; border-top: 1px solid var(--border); font-size: clamp(20px, 2.2vw, 25px); font-weight: 800; color: var(--ink); letter-spacing: -.01em; }
     .annot-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 36px; align-items: start; }
     .annot-fig { margin: 0; position: sticky; top: 76px; max-width: calc((100vh - 130px) * 0.7072); justify-self: center; width: 100%; }
     .fig-inner {
@@ -528,7 +529,7 @@
   
     /* ========== Folien: Was die Forschung nahelegt ========== */
     .lage { display:block; margin-top:6px; font-size:12px; font-weight:700; letter-spacing:.6px; text-transform:uppercase; color:var(--muted); }
-    .lead-note { margin:10px 0 0; font-size:15px; color:var(--muted); }
+    .lead-note { margin:0 0 28px; font-size:14.5px; color:var(--muted); max-width:52ch; }
     .vn { display:flex; flex-direction:column; gap:14px; align-items:center; }
     .vn-toggle { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; }
     .vn-toggle button { font:600 14px/1.2 inherit; font-family:inherit; padding:11px 16px; min-height:44px; border-radius:10px; border:1px solid var(--border); background:var(--surface); color:var(--body); cursor:pointer; }
@@ -668,7 +669,7 @@
 
     <section class="annot" id="folie" aria-labelledby="folie-heading">
       <div class="container">
-        <h2 id="folie-heading" class="annot-h">Sieben Prinzipien an einer Folie</h2>
+        <h2 id="folie-heading" class="annot-h">Sieben Prinzipien an zwei Folien</h2>
         <p class="annot-hint">Tippen Sie auf eine Nummer in der Folie oder auf eine Anmerkung.</p>
         <div class="annot-grid">
           <figure class="annot-fig">
@@ -724,6 +725,59 @@
               <h3>Die Quelle steht unter jeder Folie</h3>
               <p>Jede Zahl lässt sich nachschlagen. Die Lehrkraft macht vor, was sie von der Klasse verlangt. Das ist Lernen am Modell (<a class="cite" href="#lit-bandura">Bandura, 1977, S. 22</a>).</p>
               <span class="lage">Beleglage: Theorie, keine Studie zu Folien</span>
+            </li>
+          </ol>
+        </div>
+
+        <h3 class="annot-h2" id="folie2">Dieselben Prinzipien an einer Folie ohne Zahlen</h3>
+        <p class="annot-hint">Auch wenn es nichts zu zählen gibt, greifen die Prinzipien. Hier ist der Fachbegriff „Synkopen“ angetippt.</p>
+        <div class="annot-grid">
+          <figure class="annot-fig">
+            <div class="fig-inner slide">
+              <img src="folie-gegenueber.webp" width="1600" height="900" loading="lazy"
+                   alt="Folie „Vorn kommt zu wenig an, hinten staut sich das Blut – daraus folgen fast alle Zeichen.“ mit zwei Spalten für Vorwärts- und Rückwärtsversagen, einem geöffneten Glossarfenster zum Begriff Synkopen, Merke-Kasten und Quellenzeile.">
+              <a class="hs" href="#b1" data-n="1" style="left:96.5%;top:13%" aria-label="Anmerkung 1: Aussage oben">1</a>
+              <a class="hs" href="#b2" data-n="2" style="left:50%;top:35%" aria-label="Anmerkung 2: Gegenüberstellung">2</a>
+              <a class="hs" href="#b3" data-n="3" style="left:3%;top:56%" aria-label="Anmerkung 3: Erklärung am Wort">3</a>
+              <a class="hs" href="#b4" data-n="4" style="left:3%;top:77%" aria-label="Anmerkung 4: feste Farben">4</a>
+              <a class="hs" href="#b5" data-n="5" style="left:96%;top:72%" aria-label="Anmerkung 5: Schritt für Schritt">5</a>
+              <a class="hs" href="#b7" data-n="7" style="left:3%;top:92%" aria-label="Anmerkung 7: Quelle">7</a>
+            </div>
+            <div class="fig-note">
+              <a class="hs" href="#b6" data-n="6" aria-label="Anmerkung 6: Sprechernotiz">6</a>
+              Sprechernotiz: „Wenn die Pumpe schwächelt – was passiert vorn? Was passiert hinten?“ Die Klasse leitet die Folgen selbst her.
+            </div>
+            <figcaption>Eine Folie aus demselben Vortrag, mit geöffnetem Fachbegriff.</figcaption>
+          </figure>
+
+          <ol class="notes">
+            <li id="b1" class="note" data-n="1">
+              <h3>Die Aussage steht oben</h3>
+              <p>Der Satz enthält schon die ganze Erklärung: vorn zu wenig, hinten Stau. Die Spalten darunter führen ihn nur aus.</p>
+            </li>
+            <li id="b2" class="note" data-n="2">
+              <h3>Eine Gegenüberstellung statt einer Zahl</h3>
+              <p>Zwei Spalten mit derselben Gliederung zeigen den Gegensatz auf einen Blick. Garner und Alley meinen mit sichtbarem Beleg vor allem Bilder und Grafiken; eine Gegenüberstellung ist eine Annäherung daran.</p>
+            </li>
+            <li id="b3" class="note" data-n="3">
+              <h3>Die Erklärung erscheint am Wort</h3>
+              <p>Fachbegriffe sind unterstrichen. Wer „Synkopen“ antippt, sieht die Erklärung direkt am Begriff, mit Artikel und Mehrzahl. Niemand muss in ein Glossar am Ende blättern: das Prinzip der räumlichen Nähe, angewandt auf ein Wort.</p>
+            </li>
+            <li id="b4" class="note" data-n="4">
+              <h3>Dieselben Farben wie überall</h3>
+              <p>Der Merke-Kasten ist marineblau wie auf jeder Folie, „links“ und „rechts“ sind farbig hervorgehoben. Die Klasse erkennt den Kasten, bevor sie ihn liest.</p>
+            </li>
+            <li id="b5" class="note" data-n="5">
+              <h3>Der Merke-Kasten kommt zuletzt</h3>
+              <p>Er erscheint erst, wenn beide Spalten besprochen sind, und schlägt dann die Brücke zum Fall.</p>
+            </li>
+            <li id="b6" class="note" data-n="6">
+              <h3>Erst herleiten, dann lesen</h3>
+              <p>Die Lehrkraft zeichnet ein Herz als Pumpe an die Tafel und fragt nach vorn und hinten. Die Klasse findet die Zeichen selbst, die Folie bestätigt sie.</p>
+            </li>
+            <li id="b7" class="note" data-n="7">
+              <h3>Die Quelle steht unten</h3>
+              <p>Mit Seitenzahlen. Die Abbildungen aus dem Lehrbuch sind genannt, auf dieser Folie aber nicht übernommen.</p>
             </li>
           </ol>
         </div>
@@ -919,43 +973,45 @@
     document.getElementById('btn-theme').addEventListener('click', function() { applyTheme(!isDark); });
   })();
 
-  /* Kommentierter Bogen: Nummer im Bild und Anmerkung gegenseitig hervorheben */
+  /* Kommentierte Folien: Nummer im Bild und Anmerkung gegenseitig hervorheben, je Raster getrennt */
   (function() {
-    var spots = document.querySelectorAll('.hs');
-    var notes = document.querySelectorAll('.note');
-    if (!spots.length) return;
+    var grids = document.querySelectorAll('.annot-grid');
+    if (!grids.length) return;
     var stacked = window.matchMedia('(max-width: 860px)');
     var smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    function select(n) {
-      spots.forEach(function(s) { s.classList.toggle('on', s.dataset.n === n); });
-      notes.forEach(function(x) { x.classList.toggle('on', x.dataset.n === n); });
-    }
-    spots.forEach(function(s) {
-      s.addEventListener('click', function(e) {
-        e.preventDefault();
-        var n = s.dataset.n;
-        select(n);
-        var note = document.getElementById('a' + n);
-        note.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: stacked.matches ? 'start' : 'nearest' });
-        if (history.replaceState) history.replaceState(null, '', '#a' + n);
+    grids.forEach(function(g) {
+      var spots = g.querySelectorAll('.hs');
+      var notes = g.querySelectorAll('.note');
+      function select(n) {
+        spots.forEach(function(s) { s.classList.toggle('on', s.dataset.n === n); });
+        notes.forEach(function(x) { x.classList.toggle('on', x.dataset.n === n); });
+      }
+      g._select = select;
+      spots.forEach(function(s) {
+        s.addEventListener('click', function(e) {
+          e.preventDefault();
+          var n = s.dataset.n;
+          select(n);
+          var note = g.querySelector('.note[data-n="' + n + '"]');
+          note.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: stacked.matches ? 'start' : 'nearest' });
+          if (history.replaceState) history.replaceState(null, '', '#' + note.id);
+        });
+      });
+      notes.forEach(function(x) {
+        x.addEventListener('click', function(e) {
+          if (e.target.closest('a')) return;
+          var n = x.dataset.n;
+          select(n);
+          if (stacked.matches) {
+            var spot = g.querySelector('.hs[data-n="' + n + '"]');
+            spot.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'center' });
+          }
+        });
       });
     });
-    notes.forEach(function(x) {
-      x.addEventListener('click', function(e) {
-        if (e.target.closest('a')) return;
-        var n = x.dataset.n;
-        select(n);
-        if (stacked.matches) {
-          var spot = document.querySelector('.hs[data-n="' + n + '"]');
-          spot.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'center' });
-        }
-      });
-    });
-    var m = location.hash.match(/^#a(\d+)$/);
-    if (m) select(m[1]);
+    var m = location.hash.match(/^#([ab])(\d+)$/);
+    if (m) { var el = document.getElementById(m[1] + m[2]); var g = el && el.closest('.annot-grid'); if (g) g._select(m[2]); }
   })();
-
   /* Borderline-Methode zum Ausprobieren (erfundene Daten) */
   (function() {
     var svg = document.getElementById('bl-svg');
