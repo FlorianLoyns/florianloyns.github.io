@@ -370,7 +370,7 @@
     /* ========== Borderline zum Ausprobieren ========== */
     .bl { padding: 36px 0 32px; border-bottom: 1px solid var(--border); scroll-margin-top: 70px; }
     .bl h2 { margin: 0 0 12px; font-size: clamp(23px, 2.6vw, 30px); font-weight: 800; color: var(--ink); letter-spacing: -.01em; line-height: 1.2; }
-    .bl-lead { margin: 0 0 10px; font-size: 17.5px; max-width: 780px; }
+    .bl-lead { margin: 0 0 20px; font-size: 17.5px; max-width: 780px; }
     .bl-choice { margin: 0 0 20px; font-size: 15px; color: var(--muted); max-width: 780px; }
     .bl-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 24px; align-items: start; }
     .bl-chart { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 16px 14px; }
@@ -400,6 +400,10 @@
     #bl-svg .rread { stroke: var(--marine); stroke-width: 1.4; stroke-dasharray: 4 4; }
     #bl-svg .rdot { fill: var(--surface); stroke: var(--marine); stroke-width: 2.4; }
     #bl-svg .rlabel { fill: var(--marine); font-size: 12px; font-weight: 700; }
+    #bl-svg .rnote { fill: var(--marine); font-size: 11.5px; }
+    #bl-svg .rname { fill: var(--marine); font-size: 11.5px; font-style: italic; paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round; }
+    #bl-svg .rstat rect { fill: var(--surface); stroke: var(--border); }
+    #bl-svg .rstat text { fill: var(--body); font-size: 11.5px; font-variant-numeric: tabular-nums; }
     #bl-svg .draw { transition: stroke-dashoffset 1.1s ease; }
     #bl-svg .fade { transition: opacity .5s ease; }
 
@@ -486,7 +490,8 @@
     [data-theme="dark"] #bl-svg .cut.g text { fill: var(--teal); }
     #bl-svg .key { transition: opacity .3s ease; }
     #bl-svg .key text { fill: var(--body); font-size: 12.5px; }
-    .bl-why { margin: 18px 0 0; padding: 12px 14px; border-left: 3px solid var(--marine); background: var(--marine-soft); border-radius: 0 10px 10px 0; font-size: 15px; line-height: 1.55; color: var(--body); }
+    .bl-why { margin: 22px 0 0; font-size: 15.5px; line-height: 1.55; max-width: 820px; color: var(--body); }
+    .bl-why + .bl-grade { margin-top: 10px; }
     .bl-why strong { color: var(--ink); }
     @media (max-width: 860px) { .bl-how { grid-template-columns: 1fr; } }
     .bl-grade { margin: 22px 0 0; font-size: 15.5px; line-height: 1.55; max-width: 820px; color: var(--body); }
@@ -771,10 +776,9 @@
         <p class="step-label">Zum Ausprobieren</p>
         <h2 id="bl-heading">60 % oder Borderline?</h2>
         <p class="bl-lead">
-          60 % gelten an jeder Station gleich, egal wie schwer sie ist (<a class="cite" href="#lit-schlegel">Schlegel, 2018, S.&nbsp;16</a>).
-          Borderline legt die Grenze nach der Prüfung für jede Station fest: bei der Punktzahl, die die als „knapp“ bewerteten Prüflinge erreichen.
+          Ab wie vielen Punkten ist eine Station bestanden? Eine feste Grenze von 60 % gilt überall gleich, egal wie schwer die Station ist (<a class="cite" href="#lit-schlegel">Schlegel, 2018, S.&nbsp;16</a>).
+          Borderline leitet die Grenze aus dem Gesamteindruck ab, den der Bogen zusätzlich festhält. Die Punkte sind 25 erfundene Prüflinge einer Station.
         </p>
-        <p class="bl-choice">Jeder Punkt ist ein erfundener Prüfling, 25 insgesamt. Achten Sie darauf, ob „bestanden“ zum Gesamteindruck der Prüfenden passt, an einer leichten und an einer schweren Station.</p>
 
         <div class="bl-grid">
           <div class="bl-chart">
@@ -785,7 +789,7 @@
             </div>
             <svg id="bl-svg" viewBox="0 0 520 330" role="img" aria-labelledby="bl-svg-title">
               <title id="bl-svg-title">Erfundene Prüfungsdaten einer Station: Gesamteindruck und Checklistenpunkte, zum Vergleich einer festen Bestehensgrenze mit zwei Borderline-Verfahren</title>
-              <text class="ytitle" x="8" y="162" text-anchor="middle" transform="rotate(-90 8 162)">Punkte (von 21)</text>
+              <text class="ytitle" x="8" y="162" text-anchor="middle" transform="rotate(-90 8 162)">Checklistenpunkte (max. 21)</text>
               <g id="bl-band"></g>
               <g id="bl-axes"></g>
               <g id="bl-fixed"></g>
@@ -793,12 +797,13 @@
               <g id="bl-dots"></g>
               <g id="bl-group"></g>
               <g id="bl-reg"></g>
+              <g id="bl-fixlabel" class="fixed"></g>
               <g id="bl-key" class="key" opacity="0"><circle class="dot miss" cx="62" cy="34" r="5.6"/><text x="74" y="38.5">Ergebnis passt nicht zum Gesamteindruck</text></g>
             </svg>
             <div class="bl-xlabels" aria-hidden="true">
               <span>ungenügend</span><span>schwach</span><span class="mid"><span class="lg">knapp nicht<br>ausreichend</span><span class="sm">knapp<br>nicht ausr.</span></span><span class="mid"><span class="lg">knapp<br>ausreichend</span><span class="sm">knapp<br>ausr.</span></span><span>gut</span><span>sehr gut</span>
             </div>
-            <p class="bl-xtitle">Gesamteindruck der Prüfenden</p>
+            <p class="bl-xtitle">Gesamteindruck der Prüfenden (Stufe 1 bis 6)</p>
           </div>
 
           <div class="bl-panel">
@@ -816,10 +821,10 @@
                 <tr data-method="3"><th scope="row">Regression</th><td id="bl-c3">–</td><td id="bl-k3">–</td></tr>
               </tbody>
             </table>
-            <p class="bl-why" id="bl-why" aria-live="polite"></p>
           </div>
         </div>
 
+        <p class="bl-why" id="bl-why" aria-live="polite"></p>
         <p class="bl-grade"><strong>Und die Note?</strong> Sie verschiebt sich mit, denn die Grenze zwischen 4 und 5 liegt bei der berechneten Punktzahl. Das passt zur PflAPrV, die Noten über die Anforderungen beschreibt, nicht über Prozente (<a class="cite" href="#lit-pflaprv">§&nbsp;17</a>). Wie die Noten 1 bis 3 verteilt werden, muss vor der Prüfung feststehen.</p>
       </section>
     </div>
@@ -991,6 +996,7 @@
       return e;
     }
     function de(v) { return v.toFixed(1).replace('.', ','); }
+    function de2(v) { return v.toFixed(2).replace('.', ','); }
     function pct(v) { return Math.round(v / MAX * 100) + ' %'; }
     function cutOf(v) { return Math.ceil(v - 1e-9); }
     function check(v) {
@@ -1044,7 +1050,9 @@
       data.forEach(function(d) { sx += d.r; sy += d.s; sxx += d.r * d.r; sxy += d.r * d.s; });
       var den = m * sxx - sx * sx;
       var b = den ? (m * sxy - sx * sy) / den : 0, a = (sy - b * sx) / m;
-      return { a: a, b: b, at: function(x) { return a + b * x; } };
+      var syy = 0; data.forEach(function(d) { syy += d.s * d.s; });
+      var dy = m * syy - sy * sy, r2 = den && dy ? Math.pow(m * sxy - sx * sy, 2) / (den * dy) : 0;
+      return { a: a, b: b, r2: r2, at: function(x) { return a + b * x; } };
     }
 
     function drawAxes() {
@@ -1059,7 +1067,8 @@
       el('rect', { x: X0 + 2 * CW, y: Y1, width: 2 * CW, height: Y0 - Y1, 'class': 'band fade', opacity: 0, id: 'bl-bandrect' }, gBand);
       var f = el('g', { 'class': 'fixed' }, gFixed), fy = ys(MAX * 0.6);
       el('line', { x1: X0, x2: X1, y1: fy, y2: fy }, f);
-      var ft = el('text', { x: X1 - 4, y: fy - 6, 'text-anchor': 'end', id: 'bl-fixtxt' }, f); ft.textContent = 'fest: 60 %';
+      var fl = document.getElementById('bl-fixlabel'); clear(fl);
+      var ft = el('text', { x: X1 - 4, y: fy - 6, 'text-anchor': 'end', id: 'bl-fixtxt' }, fl); ft.textContent = 'feste Grenze 60 % = ' + de(MAX * 0.6);
     }
 
     function drawDots(animate) {
@@ -1109,7 +1118,7 @@
       if (step === 2 && gm.v !== null) {
         var gy = ys(gm.v);
         drawLine(gGroup, 'gline', X0, gy, X1, gy, animate && step === 2);
-        label(gGroup, 'glabel', X0 + 6, gy - 6, de(gm.v), 'start');
+        label(gGroup, 'glabel', X0 + 6, gy - 6, 'Mittelwert „knapp“ (n = ' + gm.n + '): ' + de(gm.v), 'start');
         var fy0 = ys(MAX * 0.6), gnear = Math.abs(gy - fy0) < 18;
         label(gGroup, 'glabel', X1 - 4, gnear && gy > fy0 ? gy + 16 : gy - 6, 'bestanden ab ' + cutOf(gm.v), 'end');
         if (gnear && gy <= fy0) document.getElementById('bl-fixtxt').setAttribute('y', fy0 + 15);
@@ -1122,7 +1131,13 @@
         el('line', { x1: px, y1: Y0, x2: px, y2: py, 'class': 'rread' }, rd);
         el('line', { x1: px, y1: py, x2: X0, y2: py, 'class': 'rread' }, rd);
         el('circle', { cx: px, cy: py, r: 5, 'class': 'rdot' }, rd);
-        var lt = el('text', { x: X0 + 6, y: py - 7, 'class': 'rlabel' }, rd); lt.textContent = de(v);
+        var lt = el('text', { x: X0 + 6, y: py - 7, 'class': 'rlabel' }, rd); lt.textContent = 'Grenze ' + de(v);
+        var lx = el('text', { x: px + 8, y: Y0 - 8, 'class': 'rnote' }, rd); lx.textContent = 'x = 3,5';
+        var ln = el('text', { x: X0 + 6, y: ys(Math.max(0, Math.min(MAX, rg.at(0.9)))) + 18, 'text-anchor': 'start', 'class': 'rname' }, rd); ln.textContent = 'Regressionsgerade';
+        var sb = el('g', { 'class': 'rstat' }, rd);
+        el('rect', { x: X1 - 178, y: Y0 - 58, width: 172, height: 48, rx: 6 }, sb);
+        var s1 = el('text', { x: X1 - 168, y: Y0 - 38 }, sb); s1.textContent = 'ŷ = ' + de2(rg.a) + ' + ' + de2(rg.b) + ' · x';
+        var s2 = el('text', { x: X1 - 168, y: Y0 - 20 }, sb); s2.textContent = 'R² = ' + de2(rg.r2) + ' · n = ' + data.length;
         if (!reduce) setTimeout(function() { rd.setAttribute('opacity', 1); }, animate ? 900 : 0);
       }
 
@@ -1143,17 +1158,16 @@
 
       /* Fazit zur gewählten Station */
       var k1 = check(MAX * 0.6), k3 = check(rv), why = '<strong>Darum Borderline:</strong> ';
-      if (k1.c === k3.c || k1.ok === k3.ok) why = '<strong>An dieser ' + DNAME[diff] + ' Station</strong> liegen beide Grenzen ' + (k1.c === k3.c ? 'bei ' + k1.c + ' Punkten' : 'nah beieinander') + '. Hier macht die Methode kaum einen Unterschied; ihr Vorteil zeigt sich an leichten und schweren Stationen.';
-      else if (k1.c > k3.c) why += 'An dieser ' + DNAME[diff] + ' Station ist die feste Grenze zu streng: ' + k1.fail + (k1.fail === 1 ? ' Prüfling fällt' : ' Prüflinge fallen') + ' durch, obwohl die Prüfenden die Leistung als ausreichend sahen. Borderline senkt die Grenze von ' + k1.c + ' auf ' + k3.c + ' Punkte; dann passen ' + k3.ok + ' statt ' + k1.ok + ' von ' + data.length + ' Ergebnissen zum Gesamteindruck.';
-      else why += 'An dieser ' + DNAME[diff] + ' Station ist die feste Grenze zu milde: ' + k1.pass + (k1.pass === 1 ? ' Prüfling besteht' : ' Prüflinge bestehen') + ', obwohl die Prüfenden die Leistung als nicht ausreichend sahen. Borderline hebt die Grenze von ' + k1.c + ' auf ' + k3.c + ' Punkte; dann passen ' + k3.ok + ' statt ' + k1.ok + ' von ' + data.length + ' Ergebnissen zum Gesamteindruck.';
-      if (k1.c !== k3.c && k1.ok !== k3.ok) why += ' Der Maßstab bleibt so derselbe, auch wenn die Stationen unterschiedlich schwer sind.';
+      if (k1.c === k3.c || k1.ok === k3.ok) why += 'An dieser ' + DNAME[diff] + ' Station liegen beide Grenzen ' + (k1.c === k3.c ? 'bei ' + k1.c + ' Punkten' : 'nah beieinander') + '; hier macht das Verfahren kaum einen Unterschied. Der Vorteil zeigt sich an leichten und schweren Stationen.';
+      else if (k1.c > k3.c) why += 'An dieser ' + DNAME[diff] + ' Station wäre die feste Grenze zu streng. ' + k1.fail + (k1.fail === 1 ? ' Prüfling fiele' : ' Prüflinge fielen') + ' durch, obwohl die Prüfenden die Leistung als ausreichend sahen. Borderline senkt die Grenze von ' + k1.c + ' auf ' + k3.c + ' Punkte; dann passen ' + k3.ok + ' statt ' + k1.ok + ' Ergebnisse zum Gesamteindruck.';
+      else why += 'An dieser ' + DNAME[diff] + ' Station wäre die feste Grenze zu milde. ' + k1.pass + (k1.pass === 1 ? ' Prüfling bestünde' : ' Prüflinge bestünden') + ', obwohl die Prüfenden die Leistung als nicht ausreichend sahen. Borderline hebt die Grenze von ' + k1.c + ' auf ' + k3.c + ' Punkte; dann passen ' + k3.ok + ' statt ' + k1.ok + ' Ergebnisse zum Gesamteindruck.';
       document.getElementById('bl-why').innerHTML = why;
 
-      if (step === 1) txt.textContent = 'Ab ' + cutOf(MAX * 0.6) + ' Punkten bestanden, an jeder Station. ' + folge(MAX * 0.6);
+      if (step === 1) txt.textContent = 'Die Grenze liegt an jeder Station bei 60 % der Höchstpunktzahl: ' + de(MAX * 0.6) + ' von ' + MAX + ' Punkten, also bestanden ab ' + cutOf(MAX * 0.6) + '.';
       if (step === 2) txt.textContent = gm.n
-        ? 'Die ' + gm.n + ' knapp Bewerteten haben im Schnitt ' + de(gm.v) + ' Punkte, also bestanden ab ' + cutOf(gm.v) + '. ' + folge(gm.v)
+        ? 'Die Grenze ist der Mittelwert der ' + gm.n + ' Prüflinge, die als „knapp“ bewertet wurden: ' + de(gm.v) + ' Punkte, also bestanden ab ' + cutOf(gm.v) + '.'
         : 'Niemand wurde knapp bewertet, daher gibt es hier keine Gruppengrenze.';
-      if (step === 3) txt.textContent = 'Regression heißt: Eine Linie wird so durch alle Punkte gelegt, dass sie ihnen möglichst nahe kommt. Zwischen den knappen Stufen zeigt sie ' + de(rv) + ' Punkte, also bestanden ab ' + cutOf(rv) + '. ' + folge(rv);
+      if (step === 3) txt.textContent = 'Eine Regressionsgerade wird so durch alle ' + data.length + ' Punkte gelegt, dass sie ihnen möglichst nahe kommt. Wo sie zwischen den beiden knappen Stufen liegt (x = 3,5), ist die Grenze: ' + de(rv) + ' Punkte, also bestanden ab ' + cutOf(rv) + '.';
       stepBtns.forEach(function(b) { b.setAttribute('aria-pressed', String(+b.dataset.step === step)); });
       document.querySelectorAll('.bl-tab [data-method]').forEach(function(r) { r.classList.toggle('is-active', +r.dataset.method === step); });
     }
