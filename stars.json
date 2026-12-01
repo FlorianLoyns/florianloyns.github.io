@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T12:37:33.286Z",
+  "updated": "2026-12-01T20:07:25.706Z",
   "user": "FlorianLoyns",
   "total": 2,
   "repos": {
@@ -10,6 +10,7 @@
     "florianloyns": 0,
     "florianloyns.github.io": 0,
     "gruppeneinteilung": 0,
+    "gruppenrad": 0,
     "impressum": 0,
     "infusionsrechner": 0,
     "isbar-trainer": 0,
@@ -47,6 +48,6 @@
     "reveal.js-sequence": "1.1.2",
     "reveal.js-stepped": "1.0.3",
     "reveal.js-termcluster": "1.4.0",
-    "reveal.js-touchcontrols": "1.7.9"
+    "reveal.js-touchcontrols": "1.8.0"
   }
 }
