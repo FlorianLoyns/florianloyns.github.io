@@ -477,8 +477,9 @@
     #bl-svg .cut text { font-size: 11.5px; font-weight: 700; }
     #bl-svg .cut.g text { fill: var(--teal-dark); } #bl-svg .cut.r text { fill: var(--marine); }
     [data-theme="dark"] #bl-svg .cut.g text { fill: var(--teal); }
-    .bl-legend { margin: 6px 0 0; font-size: 12.5px; color: var(--muted); text-align: center; }
-    .bl-legend .ring { display: inline-block; width: 9px; height: 9px; border: 2px solid var(--ink); border-radius: 50%; background: var(--surface); vertical-align: -1px; margin-right: 6px; }
+    #bl-svg .key { transition: opacity .3s ease; }
+    #bl-svg .key .dot { stroke-width: 2.2; }
+    #bl-svg .key text { fill: var(--body); font-size: 12.5px; }
     .bl-why { margin: 18px 0 0; padding: 12px 14px; border-left: 3px solid var(--marine); background: var(--marine-soft); border-radius: 0 10px 10px 0; font-size: 15px; line-height: 1.55; color: var(--body); }
     .bl-why strong { color: var(--ink); }
     @media (max-width: 860px) { .bl-how { grid-template-columns: 1fr; } }
@@ -785,12 +786,12 @@
               <g id="bl-dots"></g>
               <g id="bl-group"></g>
               <g id="bl-reg"></g>
+              <g id="bl-key" class="key" opacity="0"><circle class="dot miss" cx="62" cy="34" r="5.6"/><text x="74" y="38.5">Ergebnis passt nicht zum Gesamteindruck</text></g>
             </svg>
             <div class="bl-xlabels" aria-hidden="true">
               <span>ungenügend</span><span>schwach</span><span class="mid">knapp nicht ausreichend</span><span class="mid">knapp ausreichend</span><span>gut</span><span>sehr gut</span>
             </div>
             <p class="bl-axisname">25 erfundene Prüflinge · waagerecht: Gesamteindruck · senkrecht: Punkte von 21</p>
-            <p class="bl-legend"><span class="ring" aria-hidden="true"></span>Ergebnis passt nicht zum Gesamteindruck</p>
           </div>
 
           <div class="bl-panel">
@@ -1123,13 +1124,16 @@
       if (step === 2 && cv !== null) {
         var cc = cutOf(cv), cyy = ys(cc - 0.5), cg = el('g', { 'class': 'cut ' + (step === 2 ? 'g' : 'r') }, gCut);
         el('line', { x1: X0, x2: X1, y1: cyy, y2: cyy }, cg);
-        var ctt = el('text', { x: X1 - 4, y: cyy - 6, 'text-anchor': 'end' }, cg); ctt.textContent = 'bestanden ab ' + cc;
+        var near = Math.abs(cyy - ys(MAX * 0.6)) < 18, ctt = el('text', { x: near ? X0 + 6 : X1 - 4, y: cyy - 6, 'text-anchor': near ? 'start' : 'end' }, cg); ctt.textContent = 'bestanden ab ' + cc;
       }
+      var nMiss = 0;
       gDots.querySelectorAll('.dot').forEach(function(c) {
         var miss = false;
         if (cv !== null) { var p = +c.dataset.s >= cutOf(cv), j = +c.dataset.r >= 4; miss = p !== j; }
         c.classList.toggle('miss', miss);
+        if (miss) nMiss++;
       });
+      document.getElementById('bl-key').setAttribute('opacity', nMiss ? 1 : 0);
 
       /* Fazit zur gewählten Station */
       var k1 = check(MAX * 0.6), k3 = check(rv), why = '<strong>Darum Borderline:</strong> ';
