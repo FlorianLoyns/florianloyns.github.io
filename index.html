@@ -648,11 +648,12 @@
     .card:is(:hover, :focus-visible) .card-logo .drip   { animation: fl-drip .8s ease-in-out; }
     .card:is(:hover, :focus-visible) .card-logo .thud   { animation: fl-thud .7s ease-out; }
     .card:is(:hover, :focus-visible) .card-logo .lens   { animation: fl-lens .6s ease-in-out; }
-    /* CR-Trainer: Regelkreis dreht sich einmal um die Linsenmitte, danach nickt der Griff */
-    @keyframes fl-cycle  { 0% { transform: rotate(0); } 70% { transform: rotate(372deg); } 85% { transform: rotate(355deg); } 100% { transform: rotate(360deg); } }
-    .card-logo .cycle { transform-box: view-box; transform-origin: 29.7px 29.27px; }
-    .card:is(:hover, :focus-visible) .card-logo .cycle  { animation: fl-cycle 1s cubic-bezier(.4, 0, .2, 1); }
-    .card[data-repo="clinical-reasoning-trainer"]:is(:hover, :focus-visible) .card-logo .lens { animation-delay: .75s; }
+    /* CR-Trainer: der Regelkreis zeichnet sich vom R aus nach oben, dann erscheint die Pfeilspitze, danach nickt der Griff */
+    @keyframes fl-draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @keyframes fl-tip  { 0%, 80% { opacity: 0; transform: translate(-1.5px, 1px); } 100% { opacity: 1; transform: translate(0, 0); } }
+    .card:is(:hover, :focus-visible) .card-logo .draw { stroke-dasharray: 100; animation: fl-draw .8s cubic-bezier(.4, 0, .2, 1) both; }
+    .card:is(:hover, :focus-visible) .card-logo .tip  { animation: fl-tip .95s ease-out both; }
+    .card[data-repo="clinical-reasoning-trainer"]:is(:hover, :focus-visible) .card-logo .lens { animation-delay: .85s; }
     @media (prefers-reduced-motion: reduce) {
       .card-logo, .card-logo * { animation: none !important; transition: none !important; }
       .card:hover .card-logo { transform: none; }
@@ -718,8 +719,9 @@
           <div class="card teal has-logo" data-repo="clinical-reasoning-trainer">
             <svg class="card-logo" viewBox="0 0 64 64" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
               <rect width="64" height="64" rx="12" fill="url(#fl-ic-grad)"/><rect width="64" height="64" rx="12" fill="url(#fl-ic-sheen)"/><rect x=".5" y=".5" width="63" height="63" rx="11.5" fill="none" stroke="#fff" stroke-opacity=".22"/>
-              <g transform="translate(32.2 28.4) scale(.8) translate(-32 -31)"><circle cx="28.87" cy="32.09" r="15.6" fill="url(#fl-ic-lens)"/><g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
-                <g class="cycle"><path d="M38.2 14.4 A20 20 0 1 0 36.2 50.7" stroke-width="5.6"/><path d="M34.84 8.46 L38.98 14.59 L32.44 18.07" stroke-width="5.6"/></g>
+              <g transform="translate(32.2 28.76) scale(.72) translate(-32 -31)"><circle cx="28.87" cy="32.09" r="15.6" fill="url(#fl-ic-lens)"/><g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+                <path class="draw" d="M36.2 50.7 A20 20 0 1 1 38.2 14.4" stroke-width="5.6" pathLength="100"/>
+                <path class="tip" d="M34.84 8.46 L38.98 14.59 L32.44 18.07" stroke-width="5.6"/>
                 <path d="M36.2 50.7 V35 H42 C46 35 48 38 48 42 S46 49 42 49" stroke-width="5.6"/>
                 <path class="lens" d="M41.5 49.1 L56 62" stroke-width="5.6"/>
               </g></g>
