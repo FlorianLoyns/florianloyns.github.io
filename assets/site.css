@@ -294,3 +294,7 @@ p, li, dd, blockquote, figcaption { overflow-wrap: break-word; }
   .site-head:has(.site-nav a:nth-child(3)) .site-nav a { font-size: .75rem; }
   .theme-btn { width: 40px; height: 40px; }
 }
+
+/* Dunkelmodus: weiße Dokumentbilder dämpfen (Überstrahlen) */
+[data-theme="dark"] :is(.fig-inner img, .shot img, .slide-frame img, .sheet-thumb img, .sheet-back, .post-item .thumb, .ws-teaser img, .band .phone) { filter: brightness(.84); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) :is(.fig-inner img, .shot img, .slide-frame img, .sheet-thumb img, .sheet-back, .post-item .thumb, .ws-teaser img, .band .phone) { filter: brightness(.84); } }
