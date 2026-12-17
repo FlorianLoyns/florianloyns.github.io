@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Werkstatt – Florian Loyns</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://florianloyns.com/werkstatt/">
+  <meta http-equiv="refresh" content="0; url=/werkstatt/">
+  <script>location.replace('/werkstatt/' + location.hash);</script>
+  <script>
+    /* Farbschema vor dem ersten Zeichnen setzen (gemeinsamer Schlüssel „fl-theme“) – sonst blitzt bei gespeichertem Dunkelmodus kurz die helle Seite auf */
+    try { var t = localStorage.getItem('fl-theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>main { max-width: 36rem; margin: 0 auto; padding: 64px var(--gutter); }</style>
+</head>
+<body>
+  <main>
+    <p>Diese Seite ist umgezogen: <a href="/werkstatt/" style="color:var(--link)">Werkstatt</a></p>
+  </main>
+</body>
+</html>

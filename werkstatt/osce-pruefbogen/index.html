@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Werkstattbericht: OSCE-Prüfbogen – Florian Loyns</title>
+  <meta name="description" content="Werkstattbericht zum OSCE-Prüfbogen für die Pflegeausbildung: jedes Element des Bewertungsbogens, Stelle für Stelle mit der Literatur begründet.">
+  <link rel="canonical" href="https://florianloyns.com/werkstatt/osce-pruefbogen/">
+  <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#127878" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+  <script>
+    /* Farbschema vor dem ersten Zeichnen setzen (gemeinsamer Schlüssel „fl-theme“) – sonst blitzt bei gespeichertem Dunkelmodus kurz die helle Seite auf */
+    try { var t = localStorage.getItem('fl-theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2317a09b%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230b5c60%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.22%22%2F%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url%28%23s%29%22%2F%3E%3Crect%20x%3D%22.5%22%20y%3D%22.5%22%20width%3D%2263%22%20height%3D%2263%22%20rx%3D%2213.5%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.22%22%2F%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M33.22%2025.34V29.89H19.87V25.34ZM23.18%2045.0V24.29Q23.18%2022.03%2024.03%2020.54Q24.87%2019.05%2026.38%2018.31Q27.89%2017.57%2029.87%2017.57Q31.16%2017.57%2032.31%2017.78Q33.46%2017.98%2034.00%2018.13L33.01%2022.62Q32.66%2022.52%2032.18%2022.44Q31.70%2022.37%2031.24%2022.37Q30.14%2022.37%2029.71%2022.87Q29.28%2023.37%2029.28%2024.24V45.0Z%20M42.43%2018.80V45.0H36.30V18.80Z%22%2F%3E%3C%2Fsvg%3E">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://florianloyns.com/werkstatt/osce-pruefbogen/">
+  <meta property="og:title" content="Werkstattbericht: OSCE-Prüfbogen – Florian Loyns">
+  <meta property="og:description" content="Ein Prüfbogen, bei dem jede Zeile begründet ist: der OSCE-Bewertungsbogen Stelle für Stelle erklärt.">
+  <meta property="og:image" content="https://florianloyns.com/og-image.png?v=2">
+  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Werkstattbericht: OSCE-Prüfbogen – Florian Loyns">
+  <meta name="twitter:description" content="Vom Lehrbuchablauf zum begründeten Bewertungsinstrument: ein Werkstattbericht aus der Pflegeausbildung.">
+  <meta name="twitter:image" content="https://florianloyns.com/og-image.png?v=2">
+
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/werkstatt.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Ein Prüfbogen, bei dem jede Zeile begründet ist", "description": "Werkstattbericht zum OSCE-Prüfbogen für die Pflegeausbildung: jedes Element des Bewertungsbogens, Stelle für Stelle mit der Literatur begründet.", "inLanguage": "de", "datePublished": "2026-11", "author": {"@type": "Person", "name": "Florian Loyns", "url": "https://florianloyns.com/"}, "publisher": {"@type": "Person", "name": "Florian Loyns"}, "mainEntityOfPage": "https://florianloyns.com/werkstatt/osce-pruefbogen/", "image": "https://florianloyns.com/werkstatt/vorschau-osce.webp"}</script>
+</head>
+<body class="ws">
+
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-head">
+    <div class="site-head__in">
+      <a class="brand" href="/" aria-label="Florian Loyns – zur Startseite"><span class="brand-full">Florian Loyns</span><span class="brand-short" aria-hidden="true">F. Loyns</span></a>
+      <nav class="site-nav" aria-label="Hauptmenü">
+        <a href="/">Werkzeuge</a>
+        <a href="/reveal-plugins/">Plugins</a>
+        <a href="/werkstatt/" aria-current="page">Werkstatt</a>
+      </nav>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Dunkle Ansicht" aria-pressed="false">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="inhalt">
+  <article>
+    <div class="wrap ws-head">
+      <p class="kicker">Werkstattbericht · OSCE</p>
+      <h1>Ein Prüfbogen, bei dem jede Zeile begründet ist</h1>
+      <p class="standfirst">Wie aus der OSCE-Literatur ein Bewertungsbogen für die Pflegeausbildung wird.</p>
+      <div class="byline"><span class="av" aria-hidden="true">FL</span><span class="who-line"><b>Florian Loyns</b> · <time datetime="2026-11">November 2026</time> · 7 Min. Lesezeit</span><a class="tool-link" href="https://florianloyns.com/osce-planer/">Zum OSCE-Planer →</a></div>
+      <p class="jump"><a href="#bogen">Zum kommentierten Bogen ↓</a></p>
+    </div>
+
+    <figure class="band">
+      <div class="bg">
+        <div class="sheet-stack">
+        <img class="sheet-back b2" src="fan-beobachtungsbogen.webp" alt="" width="560" height="791" loading="eager" aria-hidden="true">
+        <img class="sheet-back b1" src="fan-spickzettel.webp" alt="" width="560" height="791" loading="eager" aria-hidden="true">
+        <a href="#bogen" class="sheet-thumb" aria-label="Zum kommentierten Prüfbogen springen">
+          <picture>
+            <source srcset="pruefbogen-absaugen.webp" type="image/webp">
+            <img src="pruefbogen-absaugen.png" alt="" width="1406" height="1988" loading="eager">
+          </picture>
+        </a>
+        </div>
+        <figcaption>Beispiel: Station „Absaugen oral und nasal“, 2. Ausbildungsdrittel.</figcaption>
+      </div>
+    </figure>
+
+    <div class="wrap">
+      <div class="facts">
+        <dl>
+          <div><dt>Kontext</dt><dd>Generalistische Pflegeausbildung, praktische Prüfungen im Parcoursformat (OSCE)</dd></div>
+          <div><dt>Grundlage</dt><dd>Harden et al. (2016), Pugh &amp; Smee (2013), Payne et al. (2008), Schlegel (2018)</dd></div>
+          <div><dt>Beleglage</dt><dd>Überwiegend Empfehlungen aus Handbüchern und Leitfäden, wenige Einzelstudien; Festlegungen ohne Beleg sind gekennzeichnet</dd></div>
+          <div><dt>Umsetzung</dt><dd>Prüfbogen und Türinstruktion je Station, erzeugt aus derselben Datendatei wie das zugehörige Skills Lab</dd></div>
+          <div><dt>Plattform</dt><dd>LaTeX → PDF, druckfertig; eine Änderung in der Datendatei wirkt auf alle Blätter</dd></div>
+          <div><dt>Status</dt><dd>Ausgearbeitet und druckfertig; nächster Schritt ist die wissenschaftliche Validierung</dd></div>
+        </dl>
+      </div>
+
+      <section class="part">
+        <p class="part-kicker"><span class="num">01</span> Ausgangslage</p>
+        <h2>Eine Checkliste ist schnell geschrieben, eine gute nicht</h2>
+        <p class="lead-line">Die Prüfung ist nur so fair wie der Bogen, mit dem bewertet wird.</p>
+        <p>In der OSCE durchlaufen Auszubildende mehrere Stationen und zeigen dort eine pflegerische Handlung an einer Simulationsperson. Bewertet wird mit einer Checkliste, und die Versuchung ist groß, dafür einfach den Ablauf aus dem Lehrbuch abzutippen und Punkte zu verteilen.</p>
+        <p>Dabei stecken in jedem Bogen Entscheidungen, die über Bestehen und Nichtbestehen mitbestimmen, auch wenn man sie beim Schreiben kaum bemerkt: Wie fein wird eine Zeile geschnitten? Zählt jede Zeile gleich viel? Was passiert, wenn jemand fast alles richtig macht, aber die eine gefährliche Stelle verfehlt? Und woher kommt eigentlich die Bestehensgrenze?</p>
+      </section>
+
+      <section class="part">
+        <p class="part-kicker"><span class="num">02</span> Beobachtung</p>
+        <h2>Hohe Punktzahl heißt nicht sichere Pflege</h2>
+        <p>Wie weit Punktzahl und Sicherheit auseinanderliegen können, zeigt eine Studie mit 398 Medizinstudierenden: Selbst unter denen mit überdurchschnittlicher Punktzahl übersahen in neun von zehn Prüfungsfällen 6 bis 46 % genau die Handlung, auf die es für die Sicherheit ankam (<a class="cite" href="#lit-payne">Payne et al., 2008, S. 900</a>). In der Summe der Punkte fällt das nicht auf.</p>
+        <p>Ein zweiter Befund betrifft die Formulierung. Dabei zeigte sich, dass Kriterien, die mehrere Handlungen zusammenfassen oder unklar beschreiben, am ungenauesten erfasst werden, und dass die meisten Fehler zugunsten der Geprüften ausfallen. Im Zweifel wird also abgehakt (<a class="cite" href="#lit-vu">Vu et al., 1992, S. 103</a>).</p>
+      </section>
+
+      <section class="part">
+        <p class="part-kicker"><span class="num">03</span> Lösung</p>
+        <h2>Jedes Element des Bogens folgt einer Begründung</h2>
+        <p>Ich habe den Bogen deshalb nicht frei gestaltet, sondern die Empfehlungen der OSCE-Literatur gesammelt und versucht, jedes Gestaltungselement darauf zurückzuführen. Wo die Literatur keine Antwort gibt, ist das als eigene Festlegung gekennzeichnet, damit niemand eine Begründung vermutet, wo keine ist. Der Bogen unten zeigt, wo welche Entscheidung steckt.</p>
+      </section>
+    </div>
+
+    <section class="ws-section" id="bogen" aria-labelledby="bogen-heading">
+      <div class="ws-wide"><div class="bg">
+        <h2 id="bogen-heading">Der Bogen, Stelle für Stelle</h2>
+        <p class="hint">Tippen Sie auf eine Nummer im Bogen oder auf eine Anmerkung.</p>
+        <div class="annot-grid">
+          <figure class="annot-fig single">
+            <div class="fig-inner">
+              <picture>
+                <source srcset="pruefbogen-absaugen.webp" type="image/webp">
+                <img src="pruefbogen-absaugen.png" width="1406" height="1988" loading="lazy"
+                     alt="OSCE-Prüfbogen der Station Absaugen oral und nasal: Kopf mit Auftrag an der Tür, 21 Checklistenzeilen in vier Abschnitten, Gesamteindruck in sechs Stufen, Frage nach ernsthaften Bedenken und Punktefeld von 21.">
+              </picture>
+              <a class="hs" href="#a1"  data-n="1" style="left:3%;top:14.1%"  aria-label="Anmerkung 1: Auftrag an der Tür">1</a>
+              <a class="hs" href="#a2"  data-n="2" style="left:17.5%;top:17.9%" aria-label="Anmerkung 2: Abschnitte im Ablauf">2</a>
+              <a class="hs" href="#a3"  data-n="3" style="left:47%;top:20.4%"   aria-label="Anmerkung 3: fester Rahmen">3</a>
+              <a class="hs" href="#a4"  data-n="4" style="left:63.5%;top:25.5%"   aria-label="Anmerkung 4: erledigt oder nicht erledigt">4</a>
+              <a class="hs" href="#a5"  data-n="5" style="left:3%;top:22.4%"  aria-label="Anmerkung 5: kritische Schritte">5</a>
+              <a class="hs" href="#a6"  data-n="6" style="left:94.5%;top:41.2%" aria-label="Anmerkung 6: Merkmal und Satz der Prüfenden">6</a>
+              <a class="hs" href="#a7"  data-n="7" style="left:95.5%;top:70.5%"   aria-label="Anmerkung 7: Bewertungsanweisung">7</a>
+              <a class="hs" href="#a8"  data-n="8" style="left:74%;top:73.1%"   aria-label="Anmerkung 8: Gesamteindruck erst danach">8</a>
+              <a class="hs" href="#a9"  data-n="9" style="left:7%;top:75.3%"    aria-label="Anmerkung 9: sechs Stufen">9</a>
+              <a class="hs" href="#a10" data-n="10" style="left:50.2%;top:75.3%" aria-label="Anmerkung 10: Grenzbereich">10</a>
+              <a class="hs" href="#a11" data-n="11" style="left:54.5%;top:82.8%" aria-label="Anmerkung 11: ernsthafte Bedenken">11</a>
+              <a class="hs" href="#a12" data-n="12" style="left:94.5%;top:85.4%" aria-label="Anmerkung 12: Punktzahl ohne Gewichtung">12</a>
+            </div>
+            <figcaption>
+              Station „Absaugen oral und nasal“ (fiktiver Auftrag). <a href="pruefbogen-absaugen.png" target="_blank" rel="noopener">Bogen in voller Größe öffnen</a>
+            </figcaption>
+          </figure>
+
+          <ol class="notes">
+            <li id="a1" class="note" data-n="1">
+              <h3>Der Auftrag an der Tür</h3>
+              <p>Die Aufgabenstellung hängt an der Tür der Station (<a class="cite" href="#lit-schlegel">Schlegel, 2018, S. 14</a>). Sie ist ein eigenes Blatt und verrät keine Lösungsschritte. Prüfbogen und Türinstruktion entstehen aus derselben Datendatei, damit der Auftrag auf beiden Blättern übereinstimmt.</p>
+            </li>
+            <li id="a2" class="note" data-n="2">
+              <h3>Abschnitte in der Reihenfolge des Ablaufs</h3>
+              <p>Die Zeilen folgen dem Handlungsablauf, wie es für chronologische Handlungen empfohlen wird (<a class="cite" href="#lit-schlegel">Schlegel, 2018, S. 15</a>). Die Prüfenden müssen nicht suchen, während sie beobachten.</p>
+            </li>
+            <li id="a3" class="note" data-n="3">
+              <h3>Ein fester Rahmen</h3>
+              <p>Vorstellen, Erklären, Einverständnis und Abschluss stehen auf jedem Bogen. Das ist eine eigene Festlegung, angelehnt an die wiederkehrenden Einstiegs- und Schlusszeilen der Musterbögen bei <a class="cite" href="#lit-hurley11">Hurley (2011, S. 30)</a>.</p>
+            </li>
+            <li id="a4" class="note" data-n="4">
+              <h3>Nur „erledigt“ oder „nicht erledigt“</h3>
+              <p>Jedes Kriterium bildet eine Sache ab, beschreibt etwas Sichtbares und lässt sich mit Ja oder Nein beantworten (<a class="cite" href="#lit-pugh">Pugh &amp; Smee, 2013, S. 12</a>). Eine Stufe „teilweise“ gibt es deshalb nicht.</p>
+            </li>
+            <li id="a5" class="note" data-n="5">
+              <h3>Kritische Schritte mit eigener Markierung</h3>
+              <p>Der gefüllte Kreis markiert Handlungen, die für die Sicherheit des Menschen entscheidend sind. Eine höhere Gewichtung löst das Problem nicht zuverlässig; empfohlen wird, sie gesondert auszuwerten (<a class="cite" href="#lit-payne">Payne et al., 2008, S. 903</a>). Ein verfehlter markierter Schritt führt nicht automatisch zum Nichtbestehen, sondern zu einer Nachschulung im zugehörigen Skills Lab; über weitere Folgen entscheidet die Prüfungsleitung.</p>
+            </li>
+            <li id="a6" class="note" data-n="6">
+              <h3>Merkmal und Satz rechts daneben</h3>
+              <p>Neben jeder Handlung steht, woran sie zu erkennen ist, oder der festgelegte Satz der Simulationsperson; Vorbild ist die Examiner’s Checklist bei <a class="cite" href="#lit-hurley11">Hurley (2011, S. 393–394)</a>. Wartezeiten überbrücken die Prüfenden mit einem festen Satz wie „Zwei Minuten sind vergangen.“ So bleibt jeder Durchgang gleich.</p>
+            </li>
+            <li id="a7" class="note" data-n="7">
+              <h3>Eine Bewertungsanweisung für zusammengesetzte Zeilen</h3>
+              <p>Wo zwei Handgriffe eng zusammengehören und sich nicht trennen lassen, brauchen die Prüfenden eine genaue Anweisung (<a class="cite" href="#lit-pugh">Pugh &amp; Smee, 2013, S. 12</a>). Sie steht unter jeder Checkliste: Der Punkt zählt nur, wenn alles in der Zeile erfüllt ist.</p>
+            </li>
+            <li id="a8" class="note" data-n="8">
+              <h3>Der Gesamteindruck kommt zuletzt</h3>
+              <p>Checkliste und globale Beurteilung ergänzen einander: die eine liefert die genaue Rückmeldung, die andere erfasst die Leistung als Ganzes (<a class="cite" href="#lit-harden">Harden et al., 2016, S. 133–136</a>). Angekreuzt wird erst, wenn der Prüfling die Station verlassen hat (<a class="cite" href="#lit-schlegel">Schlegel, 2018, S. 16</a>).</p>
+            </li>
+            <li id="a9" class="note" data-n="9">
+              <h3>Sechs Stufen, keine Mitte</h3>
+              <p>Eine gerade Zahl von Stufen verhindert, dass Prüfende auf die Mitte ausweichen (<a class="cite" href="#lit-harden">Harden et al., 2016, S. 132–133</a>).</p>
+            </li>
+            <li id="a10" class="note" data-n="10">
+              <h3>Der Grenzbereich für die Bestehensgrenze</h3>
+              <p>„Knapp nicht ausreichend“ und „knapp ausreichend“ kennzeichnen Leistungen an der Grenze. Daraus lässt sich nach der Prüfung die Bestehensgrenze jeder Station berechnen (<a class="cite" href="#lit-harden">Harden et al., 2016, S. 144–145</a>); eine feste Grenze bleibt ebenso möglich. <a class="cite" href="#borderline">Wie das funktioniert, zeigt das Beispiel unten.</a></p>
+            </li>
+            <li id="a11" class="note" data-n="11">
+              <h3>Raum für ernsthafte Bedenken</h3>
+              <p>Unsicheres oder respektloses Verhalten erfasst nicht immer eine Checklistenzeile. Für solche „red flags“ gibt es eine eigene Frage (<a class="cite" href="#lit-harden">Harden et al., 2016, S. 137</a>). Kleinere Lücken ohne eigene Zeile, etwa eine fehlende Händedesinfektion, fließen in den Gesamteindruck ein, werden unter Bemerkung notiert und nach der Prüfung nachgeschult.</p>
+            </li>
+            <li id="a12" class="note" data-n="12">
+              <h3>Jede Zeile ein Punkt</h3>
+              <p>Eine Gewichtung verändert Zuverlässigkeit und Bestehensquoten kaum und lohnt den Aufwand nicht (<a class="cite" href="#lit-harden">Harden et al., 2016, S. 131</a>; <a class="cite" href="#lit-pugh">Pugh &amp; Smee, 2013, S. 16</a>). Die Punktzahl ergibt sich aus festen Regeln und liegt zwischen 15 und 25. Üblich sind 10 bis 30 Kriterien (<a class="cite" href="#lit-harden">Harden et al., 2016, S. 130</a>); eine längere Liste verschlechtert die Übereinstimmung der Prüfenden nicht (<a class="cite" href="#lit-hurley15">Hurley et al., 2015</a>).</p>
+            </li>
+          </ol>
+        </div>
+
+      </div></div>
+    </section>
+
+    <section class="ws-section bl" id="borderline" aria-labelledby="bl-heading">
+      <div class="ws-wide">
+        <p class="part-kicker">Zum Ausprobieren</p>
+        <h2 id="bl-heading">60 % oder Borderline?</h2>
+        <p class="intro">
+          Ab wie vielen Punkten ist eine Station bestanden? Eine feste Grenze von 60 % gilt überall gleich, egal wie schwer die Station ist (<a class="cite" href="#lit-schlegel">Schlegel, 2018, S.&nbsp;16</a>).
+          Borderline leitet die Grenze aus dem Gesamteindruck ab, den der Bogen zusätzlich festhält. Die Punkte sind 25 erfundene Prüflinge einer Station.
+        </p>
+
+        <div class="bl-grid">
+          <div class="bl-chart">
+            <div class="bl-size" role="group" aria-label="Schwierigkeit der Station">
+              <button type="button" data-d="leicht" aria-pressed="false"><span class="lg">leichte Station</span><span class="sm">leicht</span></button>
+              <button type="button" data-d="mittel" aria-pressed="false"><span class="lg">mittlere Station</span><span class="sm">mittel</span></button>
+              <button type="button" data-d="schwer" aria-pressed="true"><span class="lg">schwere Station</span><span class="sm">schwer</span></button>
+            </div>
+            <svg id="bl-svg" viewBox="0 0 520 330" role="img" aria-labelledby="bl-svg-title">
+              <title id="bl-svg-title">Erfundene Prüfungsdaten einer Station: Gesamteindruck und Checklistenpunkte, zum Vergleich einer festen Bestehensgrenze mit zwei Borderline-Verfahren</title>
+              <text class="ytitle" x="8" y="162" text-anchor="middle" transform="rotate(-90 8 162)">Checklistenpunkte (max. 21)</text>
+              <g id="bl-band"></g>
+              <g id="bl-axes"></g>
+              <g id="bl-fixed"></g>
+              <g id="bl-cut"></g>
+              <g id="bl-dots"></g>
+              <g id="bl-group"></g>
+              <g id="bl-reg"></g>
+              <g id="bl-fixlabel" class="fixed"></g>
+              <g id="bl-key" class="key" opacity="0"><circle class="dot miss" cx="62" cy="34" r="5.6"/><text x="74" y="38.5">Ergebnis passt nicht zum Gesamteindruck</text></g>
+              <g id="bl-key-reg" class="key" opacity="0"><line x1="54" x2="70" y1="56" y2="56" class="rline"/><text x="78" y="60.5">Regressionsgerade</text></g>
+            </svg>
+            <div class="bl-xlabels" aria-hidden="true">
+              <span>ungenügend</span><span>schwach</span><span class="mid"><span class="lg">knapp nicht<br>ausreichend</span><span class="sm">knapp<br>nicht ausr.</span></span><span class="mid"><span class="lg">knapp<br>ausreichend</span><span class="sm">knapp<br>ausr.</span></span><span>gut</span><span>sehr gut</span>
+            </div>
+            <p class="bl-xtitle">Gesamteindruck der Prüfenden (Stufe 1 bis 6)</p>
+          </div>
+
+          <div class="bl-panel">
+            <div class="bl-steps" role="group" aria-label="Verfahren vergleichen">
+              <button type="button" data-step="1" aria-pressed="true">Feste 60 %</button>
+              <button type="button" data-step="2" aria-pressed="false">Borderline-Gruppe</button>
+              <button type="button" data-step="3" aria-pressed="false">Borderline-Regression</button>
+            </div>
+            <p class="bl-text" id="bl-text" aria-live="polite"></p>
+            <table class="bl-tab">
+              <thead><tr><th scope="col"></th><th scope="col">bestanden ab</th><th scope="col">passt zum Eindruck</th></tr></thead>
+              <tbody>
+                <tr data-method="1"><th scope="row">Feste 60&nbsp;%</th><td id="bl-c1">–</td><td id="bl-k1">–</td></tr>
+                <tr data-method="2"><th scope="row">Gruppe</th><td id="bl-c2">–</td><td id="bl-k2">–</td></tr>
+                <tr data-method="3"><th scope="row">Regression</th><td id="bl-c3">–</td><td id="bl-k3">–</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <p class="bl-why" id="bl-why" aria-live="polite"></p>
+        <p class="bl-grade"><strong>Und die Note?</strong> Sie entsteht weiter aus den Punkten, nur der Maßstab verschiebt sich: Der Übergang von 4 zu 5 liegt dort, wo Borderline die Grenze berechnet, und die übrigen Noten verteilen sich darüber und darunter. An der schweren Station bekommt jemand mit 10 von 21 Punkten mit fester Grenze eine 5, mit Borderline eine 4. Das passt zur PflAPrV, die Noten über die Anforderungen beschreibt, nicht über Prozente (<a class="cite" href="#lit-pflaprv">§&nbsp;17</a>). Welcher Notenschlüssel dafür gilt, muss vor der Prüfung feststehen.</p>
+
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="part">
+        <p class="part-kicker"><span class="num">04</span> Grenzen</p>
+        <h2>Was dieser Bogen nicht leistet</h2>
+        <p>Kritische Schritte führen bei diesem Bogen nicht automatisch zum Nichtbestehen, obwohl solche „Killerkriterien“ für Abschlussprüfungen diskutiert werden (<a class="cite" href="#lit-schlegel">Schlegel, 2018, S. 15</a>). Hinzu kommt, dass Checklisten vollständiges Abarbeiten belohnen und fortgeschrittenes Können schlechter abbilden (<a class="cite" href="#lit-harden">Harden et al., 2016, S. 133–136</a>).</p>
+        <p>Der Gesamteindruck taugt nur, wenn die Prüfenden vorher gemeinsam eingewiesen werden. Und die Borderline-Methode braucht Prüfungsdaten: Vor der ersten Durchführung gibt es keine so ermittelte Grenze, und in kleinen Kursen schwankt sie stärker (<a class="cite" href="#lit-homer">Homer et al., 2020</a>).</p>
+        <p>Die meisten Empfehlungen und Studien stammen aus der Medizin, nur <a class="cite" href="#lit-schlegel">Schlegel (2018)</a> bezieht sich auf die Pflegeausbildung. Dass sie sich übertragen lassen, halte ich für naheliegend, eigens geprüft ist es aber nicht. Der Bogen als Ganzes ist somit noch nicht validiert.</p>
+      </section>
+
+      <section class="part">
+        <p class="part-kicker"><span class="num">05</span> Ergebnis</p>
+        <h2>Geübt und geprüft wird dasselbe</h2>
+        <p>Was im Skills Lab als kritischer Schritt geübt wird, ist im Prüfbogen derselbe markierte Schritt. Das klingt selbstverständlich, ist es aber nicht, solange Übungsblatt und Prüfbogen getrennt gepflegt werden.</p>
+        <p>Für die Schule ist damit jede Station nachvollziehbar begründet, die Prüfenden haben klare Anweisungen, und eine Korrektur in der Datendatei erreicht Spickzettel, Prüfbogen und Türinstruktion zugleich.</p>
+      </section>
+
+      <section class="refs" aria-labelledby="refs-heading">
+        <h2 id="refs-heading">Literatur</h2>
+        <ul>
+          <li id="lit-harden">Harden, R. M., Lilley, P. &amp; Patricio, M. (2016). <i>The definitive guide to the OSCE: The Objective Structured Clinical Examination as a performance assessment</i>. Elsevier.</li>
+          <li id="lit-homer">Homer, M., Fuller, R., Hallam, J. &amp; Pell, G. (2020). Setting defensible standards in small cohort OSCEs: Understanding better when borderline regression can ‘work’. <i>Medical Teacher, 42</i>(3), 306–315. <a href="https://doi.org/10.1080/0142159X.2019.1681388" target="_blank" rel="noopener">https://doi.org/10.1080/0142159X.2019.1681388</a></li>
+          <li id="lit-hurley11">Hurley, K. F. (2011). <i>OSCE and clinical skills handbook</i> (2. Aufl.). Elsevier Saunders.</li>
+          <li id="lit-hurley15">Hurley, K. F., Giffin, N. A., Stewart, S. A. &amp; Bullock, G. B. (2015). Probing the effect of OSCE checklist length on inter-observer reliability and observer accuracy. <i>Medical Education Online, 20</i>, 29242. <a href="https://doi.org/10.3402/meo.v20.29242" target="_blank" rel="noopener">https://doi.org/10.3402/meo.v20.29242</a></li>
+          <li id="lit-payne">Payne, N. J., Bradley, E. B., Heald, E. B., Maughan, K. L., Michaelsen, V. E., Wang, X.-Q. &amp; Corbett, E. C. (2008). Sharpening the eye of the OSCE with critical action analysis. <i>Academic Medicine, 83</i>(10), 900–905. <a href="https://doi.org/10.1097/ACM.0b013e3181850990" target="_blank" rel="noopener">https://doi.org/10.1097/ACM.0b013e3181850990</a></li>
+          <li id="lit-pflaprv">Pflegeberufe-Ausbildungs- und -Prüfungsverordnung (PflAPrV) vom 2. Oktober 2018 (BGBl. I S. 1572), § 17 Benotung. <a href="https://www.gesetze-im-internet.de/pflaprv/__17.html" target="_blank" rel="noopener">https://www.gesetze-im-internet.de/pflaprv/__17.html</a></li>
+          <li id="lit-pugh">Pugh, D. &amp; Smee, S. (2013). <i>Guidelines for the development of objective structured clinical examination (OSCE) cases</i>. Medical Council of Canada.</li>
+          <li id="lit-schlegel">Schlegel, C. (Hrsg.). (2018). <i>OSCE – Kompetenzorientiert Prüfen in der Pflegeausbildung</i>. Springer. <a href="https://doi.org/10.1007/978-3-662-55800-3" target="_blank" rel="noopener">https://doi.org/10.1007/978-3-662-55800-3</a></li>
+          <li id="lit-vu">Vu, N. V., Marcy, M. M., Colliver, J. A., Verhulst, S. J., Travis, T. A. &amp; Barrows, H. S. (1992). Standardized (simulated) patients’ accuracy in recording clinical performance check-list items. <i>Medical Education, 26</i>(2), 99–104. <a href="https://doi.org/10.1111/j.1365-2923.1992.tb00133.x" target="_blank" rel="noopener">https://doi.org/10.1111/j.1365-2923.1992.tb00133.x</a></li>
+        </ul>
+      </section>
+
+      <div class="end">
+        <p>Für die Organisation des Parcours mit Rotation, Wechselzeiten und Pausen gibt es den OSCE-Planer.</p>
+        <a class="btn btn-primary" href="https://florianloyns.com/osce-planer/">OSCE-Planer öffnen →</a>
+      </div>
+
+      <nav class="more" aria-labelledby="more-heading">
+        <h2 id="more-heading">Weiterlesen in der Werkstatt</h2>
+        <a class="item" href="/werkstatt/folienstil/"><b>Folien im Unterricht: Was die Forschung nahelegt</b><span>Wie Folien aussehen können, wenn man Befunden aus der Lern- und Sprachforschung folgt.</span></a>
+        <a class="item" href="/werkstatt/clinical-reasoning-trainer/"><b>Das Mitdenken bequemer machen als die Abkürzung</b><span>Wie eine Gestaltungsentscheidung Auszubildende dazu bringt, ihre Pflegeplanung wieder selbst zu durchdenken.</span></a>
+      </nav>
+    </div>
+  </article>
+  </main>
+
+  <footer class="site-foot site-foot--lese">
+    <div class="site-foot__in">
+      <span class="who">Florian Loyns · Lehrer für Pflegeberufe</span>
+      <a href="mailto:r-5182@florianloyns.com">Kontakt</a>
+      <a href="https://florianloyns.com/Impressum/">Impressum &amp; Datenschutz</a>
+      <a href="https://github.com/FlorianLoyns" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/florianloyns/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js"></script>
+  <script>
+  /* Kommentierter Bogen: Nummer im Bild und Anmerkung gegenseitig hervorheben */
+  (function() {
+    var spots = document.querySelectorAll('.hs');
+    var notes = document.querySelectorAll('.note');
+    if (!spots.length) return;
+    var stacked = window.matchMedia('(max-width: 860px)');
+    var smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function select(n) {
+      spots.forEach(function(s) { s.classList.toggle('on', s.dataset.n === n); });
+      notes.forEach(function(x) { x.classList.toggle('on', x.dataset.n === n); });
+    }
+    spots.forEach(function(s) {
+      s.addEventListener('click', function(e) {
+        e.preventDefault();
+        var n = s.dataset.n;
+        select(n);
+        var note = document.getElementById('a' + n);
+        note.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: stacked.matches ? 'start' : 'nearest' });
+        if (history.replaceState) history.replaceState(null, '', '#a' + n);
+      });
+    });
+    notes.forEach(function(x) {
+      x.addEventListener('click', function(e) {
+        if (e.target.closest('a')) return;
+        var n = x.dataset.n;
+        select(n);
+        if (stacked.matches) {
+          var spot = document.querySelector('.hs[data-n="' + n + '"]');
+          spot.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto', block: 'center' });
+        }
+      });
+    });
+    var m = location.hash.match(/^#a(\d+)$/);
+    if (m) select(m[1]);
+  })();
+
+  /* Borderline-Methode zum Ausprobieren (erfundene Daten) */
+  (function() {
+    var svg = document.getElementById('bl-svg');
+    if (!svg) return;
+    var NS = 'http://www.w3.org/2000/svg';
+    var X0 = 44, X1 = 506, Y0 = 310, Y1 = 14, MAX = 21;
+    var CW = (X1 - X0) / 6;
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var gBand = document.getElementById('bl-band'), gAxes = document.getElementById('bl-axes'),
+        gFixed = document.getElementById('bl-fixed'), gDots = document.getElementById('bl-dots'),
+        gGroup = document.getElementById('bl-group'), gReg = document.getElementById('bl-reg'), gCut = document.getElementById('bl-cut');
+    var txt = document.getElementById('bl-text');
+    var stepBtns = document.querySelectorAll('.bl-steps button');
+    var diffBtns = document.querySelectorAll('.bl-size button');
+    var n = 25, seed = 7, step = 1, data = [], diff = 'schwer';
+    var OFF = { leicht: 2.5, mittel: 0, schwer: -3 };
+    var DNAME = { leicht: 'leichten', mittel: 'mittelschweren', schwer: 'schweren' };
+
+    function xr(r) { return X0 + (r - 0.5) * CW; }
+    function ys(s) { return Y0 - s / MAX * (Y0 - Y1); }
+    function el(name, attrs, parent) {
+      var e = document.createElementNS(NS, name);
+      for (var k in attrs) e.setAttribute(k, attrs[k]);
+      if (parent) parent.appendChild(e);
+      return e;
+    }
+    function de(v) { return v.toFixed(1).replace('.', ','); }
+    function de2(v) { return v.toFixed(2).replace('.', ','); }
+    function pct(v) { return Math.round(v / MAX * 100) + ' %'; }
+    function cutOf(v) { return Math.ceil(v - 1e-9); }
+    function check(v) {
+      var c = cutOf(v), fail = 0, pass = 0, ok = 0;
+      data.forEach(function(d) {
+        var p = d.s >= c, j = d.r >= 4;
+        if (p === j) ok++; else if (j) fail++; else pass++;
+      });
+      return { c: c, ok: ok, fail: fail, pass: pass };
+    }
+    function fill(i, v) {
+      var c = document.getElementById('bl-c' + i), k = document.getElementById('bl-k' + i);
+      if (v === null) { c.textContent = '–'; k.textContent = '–'; return; }
+      var r = check(v); c.textContent = r.c + ' Punkten'; k.textContent = r.ok + ' von ' + data.length;
+    }
+    function folge(v) {
+      var k = check(v), t = [];
+      if (k.fail) t.push(k.fail + (k.fail === 1 ? ' fällt' : ' fallen') + ' durch, obwohl die Prüfenden die Leistung als ausreichend sahen');
+      if (k.pass) t.push(k.pass + (k.pass === 1 ? ' besteht' : ' bestehen') + ', obwohl die Prüfenden die Leistung als nicht ausreichend sahen');
+      return t.length ? t.join('; ') + '.' : 'Das passt für alle zum Urteil der Prüfenden.';
+    }
+    function clear(g) { while (g.firstChild) g.removeChild(g.firstChild); }
+
+    function rng(a) {
+      return function() {
+        a |= 0; a = a + 0x6D2B79F5 | 0;
+        var t = Math.imul(a ^ a >>> 15, 1 | a);
+        t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+        return ((t ^ t >>> 14) >>> 0) / 4294967296;
+      };
+    }
+    function makeData() {
+      var R = rng(seed * 9973 + n), w = [0.04, 0.10, 0.18, 0.24, 0.28, 0.16], out = [];
+      for (var i = 0; i < n; i++) {
+        var u = R(), c = 0, r = 1;
+        for (var j = 0; j < 6; j++) { c += w[j]; if (u <= c) { r = j + 1; break; } r = 6; }
+        var z = Math.sqrt(-2 * Math.log(R() || 1e-9)) * Math.cos(2 * Math.PI * R());
+        var s = Math.round(MAX * (0.1975 + 0.115 * r) + OFF[diff] + z * 1.9);
+        s = Math.max(0, Math.min(MAX, s));
+        out.push({ r: r, s: s, jx: (R() - 0.5) * CW * 0.62 });
+      }
+      return out;
+    }
+    function groupMean() {
+      var b = data.filter(function(d) { return d.r === 3 || d.r === 4; });
+      if (!b.length) return { n: 0, v: null };
+      return { n: b.length, v: b.reduce(function(a, d) { return a + d.s; }, 0) / b.length };
+    }
+    function regression() {
+      var m = data.length, sx = 0, sy = 0, sxx = 0, sxy = 0;
+      data.forEach(function(d) { sx += d.r; sy += d.s; sxx += d.r * d.r; sxy += d.r * d.s; });
+      var den = m * sxx - sx * sx;
+      var b = den ? (m * sxy - sx * sy) / den : 0, a = (sy - b * sx) / m;
+      var syy = 0; data.forEach(function(d) { syy += d.s * d.s; });
+      var dy = m * syy - sy * sy, r2 = den && dy ? Math.pow(m * sxy - sx * sy, 2) / (den * dy) : 0;
+      return { a: a, b: b, r2: r2, at: function(x) { return a + b * x; } };
+    }
+
+    function drawAxes() {
+      clear(gAxes); clear(gBand); clear(gFixed);
+      var g = el('g', { 'class': 'grid' }, gAxes);
+      [0, 7, 14, 21].forEach(function(s) {
+        el('line', { x1: X0, x2: X1, y1: ys(s), y2: ys(s) }, g);
+        var t = el('text', { x: X0 - 10, y: ys(s) + 4, 'text-anchor': 'end', 'class': 'tick' }, gAxes);
+        t.textContent = s;
+      });
+      for (var c = 0; c <= 6; c++) el('line', { x1: X0 + c * CW, x2: X0 + c * CW, y1: Y1, y2: Y0, opacity: c === 0 || c === 6 ? 1 : .45 }, g);
+      el('rect', { x: X0 + 2 * CW, y: Y1, width: 2 * CW, height: Y0 - Y1, 'class': 'band fade', opacity: 0, id: 'bl-bandrect' }, gBand);
+      var f = el('g', { 'class': 'fixed' }, gFixed), fy = ys(MAX * 0.6);
+      el('line', { x1: X0, x2: X1, y1: fy, y2: fy }, f);
+      var fl = document.getElementById('bl-fixlabel'); clear(fl);
+      var ft = el('text', { x: X1 - 4, y: fy - 6, 'text-anchor': 'end', id: 'bl-fixtxt' }, fl); ft.textContent = 'feste Grenze 60 % = ' + de(MAX * 0.6);
+    }
+
+    function drawDots(animate) {
+      clear(gDots);
+      var anim = animate && !reduce;
+      data.forEach(function(d, i) {
+        var cy = ys(d.s);
+        var c = el('circle', { 'class': 'dot', cx: xr(d.r) + d.jx, cy: cy, r: n > 50 ? 4.2 : 5.6 }, gDots);
+        c.dataset.r = d.r; c.dataset.s = d.s;
+        if (anim) {
+          c.style.opacity = 0;
+          c.style.transform = 'translateY(' + (Y1 - 30 - cy) + 'px)';
+          c.style.transitionDelay = Math.round(i * (900 / n)) + 'ms';
+          requestAnimationFrame(function() { requestAnimationFrame(function() { c.style.transform = 'none'; c.style.opacity = 1; }); });
+        }
+      });
+    }
+
+    function drawLine(g, cls, x1, y1, x2, y2, animate) {
+      var l = el('line', { x1: x1, y1: y1, x2: x2, y2: y2, 'class': cls }, g);
+      if (animate && !reduce) {
+        var len = Math.hypot(x2 - x1, y2 - y1);
+        l.style.strokeDasharray = len; l.style.strokeDashoffset = len;
+        l.classList.add('draw');
+        requestAnimationFrame(function() { requestAnimationFrame(function() { l.style.strokeDashoffset = 0; }); });
+        l.addEventListener('transitionend', function() { l.style.strokeDasharray = ''; }, { once: true });
+      }
+      return l;
+    }
+    function label(g, cls, x, y, s, anchor) {
+      var t = el('text', { x: x, y: y, 'class': cls + ' fade', 'text-anchor': anchor || 'start', opacity: reduce ? 1 : 0 }, g);
+      t.textContent = s;
+      if (!reduce) setTimeout(function() { t.setAttribute('opacity', 1); }, 500);
+      return t;
+    }
+
+    function apply(animate) {
+      var gm = groupMean(), rg = regression();
+      document.getElementById('bl-bandrect').setAttribute('opacity', step >= 2 ? 1 : 0);
+      gDots.querySelectorAll('.dot').forEach(function(c) {
+        var r = +c.dataset.r;
+        c.classList.toggle('bl-in', step === 2 && (r === 3 || r === 4));
+        c.classList.toggle('bl-all', step === 3);
+      });
+      clear(gGroup); clear(gReg);
+      document.getElementById('bl-fixtxt').setAttribute('y', ys(MAX * 0.6) - 6);
+      if (step === 2 && gm.v !== null) {
+        var gy = ys(gm.v);
+        drawLine(gGroup, 'gline', X0, gy, X1, gy, animate && step === 2);
+        label(gGroup, 'glabel', X0 + 6, gy - 6, 'Mittelwert „knapp“ (n = ' + gm.n + '): ' + de(gm.v), 'start');
+        var fy0 = ys(MAX * 0.6), gnear = Math.abs(gy - fy0) < 18;
+        label(gGroup, 'glabel', X1 - 4, gnear && gy > fy0 ? gy + 16 : gy - 6, 'bestanden ab ' + cutOf(gm.v), 'end');
+        if (gnear && gy <= fy0) document.getElementById('bl-fixtxt').setAttribute('y', fy0 + 15);
+      }
+      if (step === 3) {
+        var xa = 0.5, xb = 6.5, ya = rg.at(xa), yb = rg.at(xb);
+        drawLine(gReg, 'rline', xr(xa), ys(Math.max(-1, Math.min(MAX + 1, ya))), xr(xb), ys(Math.max(-1, Math.min(MAX + 1, yb))), animate);
+        var v = Math.max(0, Math.min(MAX, rg.at(3.5))), px = X0 + 3 * CW, py = ys(v);
+        var rd = el('g', { 'class': 'fade', opacity: reduce ? 1 : 0 }, gReg);
+        el('line', { x1: px, y1: Y0, x2: px, y2: py, 'class': 'rread' }, rd);
+        el('line', { x1: px, y1: py, x2: X0, y2: py, 'class': 'rread' }, rd);
+        el('circle', { cx: px, cy: py, r: 5, 'class': 'rdot' }, rd);
+        var lt = el('text', { x: X0 + 6, y: py - 7, 'class': 'rlabel' }, rd); lt.textContent = 'Grenze ' + de(v);
+
+        if (!reduce) setTimeout(function() { rd.setAttribute('opacity', 1); }, animate ? 900 : 0);
+      }
+
+      var rv = Math.max(0, Math.min(MAX, rg.at(3.5)));
+      fill(1, MAX * 0.6); fill(2, gm.v); fill(3, rv);
+
+      /* Grenze der gewählten Methode und Prüflinge, deren Ergebnis dem Gesamteindruck widerspricht */
+      var cv = step === 1 ? MAX * 0.6 : step === 2 ? gm.v : rv;
+      clear(gCut);
+      var nMiss = 0;
+      gDots.querySelectorAll('.dot').forEach(function(c) {
+        var miss = false;
+        if (cv !== null) { var p = +c.dataset.s >= cutOf(cv), j = +c.dataset.r >= 4; miss = p !== j; }
+        c.classList.toggle('miss', miss);
+        if (miss) nMiss++;
+      });
+      document.getElementById('bl-key').setAttribute('opacity', nMiss ? 1 : 0);
+      document.getElementById('bl-key-reg').setAttribute('opacity', step === 3 ? 1 : 0);
+
+      /* Fazit zur gewählten Station */
+      var k1 = check(MAX * 0.6), k3 = check(rv), why = '<strong>Darum Borderline:</strong> ';
+      if (k1.c === k3.c || k1.ok === k3.ok) why += 'An dieser ' + DNAME[diff] + ' Station liegen beide Grenzen ' + (k1.c === k3.c ? 'bei ' + k1.c + ' Punkten' : 'nah beieinander') + '; hier macht das Verfahren kaum einen Unterschied. Der Vorteil zeigt sich an leichten und schweren Stationen.';
+      else if (k1.c > k3.c) why += 'An dieser ' + DNAME[diff] + ' Station wäre die feste Grenze zu streng. ' + k1.fail + (k1.fail === 1 ? ' Prüfling fiele' : ' Prüflinge fielen') + ' durch, obwohl die Prüfenden die Leistung als ausreichend sahen. Borderline senkt die Grenze von ' + k1.c + ' auf ' + k3.c + ' Punkte; dann passen ' + k3.ok + ' statt ' + k1.ok + ' Ergebnisse zum Gesamteindruck.';
+      else why += 'An dieser ' + DNAME[diff] + ' Station wäre die feste Grenze zu milde. ' + k1.pass + (k1.pass === 1 ? ' Prüfling bestünde' : ' Prüflinge bestünden') + ', obwohl die Prüfenden die Leistung als nicht ausreichend sahen. Borderline hebt die Grenze von ' + k1.c + ' auf ' + k3.c + ' Punkte; dann passen ' + k3.ok + ' statt ' + k1.ok + ' Ergebnisse zum Gesamteindruck.';
+      document.getElementById('bl-why').innerHTML = why;
+
+      if (step === 1) txt.textContent = 'Die Grenze liegt an jeder Station bei 60 % der Höchstpunktzahl: ' + de(MAX * 0.6) + ' von ' + MAX + ' Punkten, also bestanden ab ' + cutOf(MAX * 0.6) + '.';
+      if (step === 2) txt.textContent = gm.n
+        ? 'Die Grenze ist der Mittelwert der ' + gm.n + ' Prüflinge, die als „knapp“ bewertet wurden: ' + de(gm.v) + ' Punkte, also bestanden ab ' + cutOf(gm.v) + '.'
+        : 'Niemand wurde knapp bewertet, daher gibt es hier keine Gruppengrenze.';
+      if (step === 3) txt.textContent = 'Eine Regressionsgerade wird so durch alle ' + data.length + ' Punkte gelegt, dass sie ihnen möglichst nahe kommt. Wo sie genau zwischen den beiden knappen Stufen liegt, ist die Grenze: ' + de(rv) + ' Punkte, also bestanden ab ' + cutOf(rv) + '.';
+      stepBtns.forEach(function(b) { b.setAttribute('aria-pressed', String(+b.dataset.step === step)); });
+      document.querySelectorAll('.bl-tab [data-method]').forEach(function(r) { r.classList.toggle('is-active', +r.dataset.method === step); });
+    }
+
+    function go(s, animate) { step = s; apply(animate); }
+    function newCourse(animate) {
+      data = makeData();
+      drawDots(animate);
+      apply(false);
+    }
+
+    stepBtns.forEach(function(b) { b.addEventListener('click', function() { go(+b.dataset.step, true); }); });
+    diffBtns.forEach(function(b) {
+      b.addEventListener('click', function() {
+        diff = b.dataset.d;
+        diffBtns.forEach(function(x) { x.setAttribute('aria-pressed', String(x === b)); });
+        newCourse(true);
+      });
+    });
+
+    drawAxes();
+    data = makeData();
+    drawDots(false);
+    apply(false);
+  })();
+  
+  /* Fächer im Kopf: erst öffnen, wenn die Bilder fertig dekodiert sind, sonst ruckelt es */
+  (function() {
+    var st = document.querySelector('.sheet-stack');
+    if (!st) return;
+    var imgs = [].slice.call(st.querySelectorAll('img'));
+    var done = false;
+    function open() {
+      if (done) return; done = true;
+      requestAnimationFrame(function() { requestAnimationFrame(function() {
+        st.classList.add('fan-open');
+        setTimeout(function() { st.classList.add('fan-ready'); }, 1100);
+      }); });
+    }
+    Promise.all(imgs.map(function(i) { return i.decode ? i.decode().catch(function(){}) : Promise.resolve(); }))
+      .then(function() { setTimeout(open, 250); });
+    setTimeout(open, 2500);
+  })();
+  </script>
+</body>
+</html>

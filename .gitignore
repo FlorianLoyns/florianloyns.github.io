@@ -23,3 +23,6 @@ Desktop.ini
 .env
 .env.*
 *.local
+
+# Entwurf, noch nicht veröffentlichen
+/ueber/

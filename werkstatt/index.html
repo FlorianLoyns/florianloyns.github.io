@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Werkstatt – Florian Loyns</title>
+  <meta name="description" content="Werkstattberichte aus der Pflegeausbildung: wie die Werkzeuge von florianloyns.com entstanden sind – aus der Unterrichtssituation bis zur fertigen App.">
+  <link rel="canonical" href="https://florianloyns.com/werkstatt/">
+  <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#127878" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+  <script>
+    /* Farbschema vor dem ersten Zeichnen setzen (gemeinsamer Schlüssel „fl-theme“) – sonst blitzt bei gespeichertem Dunkelmodus kurz die helle Seite auf */
+    try { var t = localStorage.getItem('fl-theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2317a09b%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230b5c60%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.22%22%2F%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url%28%23s%29%22%2F%3E%3Crect%20x%3D%22.5%22%20y%3D%22.5%22%20width%3D%2263%22%20height%3D%2263%22%20rx%3D%2213.5%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.22%22%2F%3E%3Cpath%20fill%3D%22%23fff%22%20d%3D%22M33.22%2025.34V29.89H19.87V25.34ZM23.18%2045.0V24.29Q23.18%2022.03%2024.03%2020.54Q24.87%2019.05%2026.38%2018.31Q27.89%2017.57%2029.87%2017.57Q31.16%2017.57%2032.31%2017.78Q33.46%2017.98%2034.00%2018.13L33.01%2022.62Q32.66%2022.52%2032.18%2022.44Q31.70%2022.37%2031.24%2022.37Q30.14%2022.37%2029.71%2022.87Q29.28%2023.37%2029.28%2024.24V45.0Z%20M42.43%2018.80V45.0H36.30V18.80Z%22%2F%3E%3C%2Fsvg%3E">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://florianloyns.com/werkstatt/">
+  <meta property="og:title" content="Werkstatt – Florian Loyns">
+  <meta property="og:description" content="Werkstattberichte aus der Pflegeausbildung: wie die Werkzeuge von florianloyns.com entstanden sind – aus der Unterrichtssituation bis zur fertigen App.">
+  <meta property="og:image" content="https://florianloyns.com/og-image.png?v=2">
+  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Werkstatt – Florian Loyns">
+  <meta name="twitter:description" content="Werkstattberichte aus der Pflegeausbildung: wie die Werkzeuge von florianloyns.com entstanden sind – aus der Unterrichtssituation bis zur fertigen App.">
+  <meta name="twitter:image" content="https://florianloyns.com/og-image.png?v=2">
+
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/werkstatt.css">
+</head>
+<body class="ws">
+
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="site-head">
+    <div class="site-head__in">
+      <a class="brand" href="/" aria-label="Florian Loyns – zur Startseite"><span class="brand-full">Florian Loyns</span><span class="brand-short" aria-hidden="true">F. Loyns</span></a>
+      <nav class="site-nav" aria-label="Hauptmenü">
+        <a href="/">Werkzeuge</a>
+        <a href="/reveal-plugins/">Plugins</a>
+        <a href="/werkstatt/" aria-current="page">Werkstatt</a>
+      </nav>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Dunkle Ansicht" aria-pressed="false">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <div class="wrap">
+      <header class="page-head">
+        <p class="kicker">Werkstattberichte</p>
+        <h1>Werkstatt</h1>
+        <p class="standfirst">Hier beschreibe ich, wie die Werkzeuge entstanden sind: was mir im Unterricht aufgefallen ist, wie ich es zu lösen versucht habe und was die Lösung nicht leistet.</p>
+      </header>
+      <ol class="post-list" reversed>
+        <li class="post-item">
+          <img class="thumb" src="/werkstatt/vorschau-folien.webp" alt="" width="200" height="150" loading="lazy">
+          <p class="kicker">Folien im Unterricht</p>
+          <h2><a href="/werkstatt/folienstil/">Folien im Unterricht: Was die Forschung nahelegt</a></h2>
+          <p>Wie Folien für den Pflegeunterricht aussehen können, wenn man Befunden aus der Lern- und Sprachforschung folgt.</p>
+          <p class="meta"><time datetime="2026-11">November 2026</time> · 7 Min. Lesezeit</p>
+        </li>
+        <li class="post-item">
+          <img class="thumb" src="/werkstatt/vorschau-osce.webp" alt="" width="200" height="150" loading="lazy">
+          <p class="kicker">OSCE</p>
+          <h2><a href="/werkstatt/osce-pruefbogen/">Ein Prüfbogen, bei dem jede Zeile begründet ist</a></h2>
+          <p>Wie aus der OSCE-Literatur ein Bewertungsbogen für die Pflegeausbildung wird.</p>
+          <p class="meta"><time datetime="2026-11">November 2026</time> · 7 Min. Lesezeit</p>
+        </li>
+        <li class="post-item">
+          <img class="thumb" src="/werkstatt/vorschau-crt.webp" alt="" width="200" height="150" loading="lazy">
+          <p class="kicker">Clinical Reasoning</p>
+          <h2><a href="/werkstatt/clinical-reasoning-trainer/">Das Mitdenken bequemer machen als die Abkürzung</a></h2>
+          <p>Wie eine Gestaltungsentscheidung Auszubildende dazu bringt, ihre Pflegeplanung wieder selbst zu durchdenken, anstatt sie von einer KI schreiben zu lassen.</p>
+          <p class="meta"><time datetime="2026-08">August 2026</time> · 3 Min. Lesezeit</p>
+        </li>
+      </ol>
+    </div>
+  </main>
+
+  <footer class="site-foot site-foot--lese">
+    <div class="site-foot__in">
+      <span class="who">Florian Loyns · Lehrer für Pflegeberufe</span>
+      <a href="mailto:r-5182@florianloyns.com">Kontakt</a>
+      <a href="https://florianloyns.com/Impressum/">Impressum &amp; Datenschutz</a>
+      <a href="https://github.com/FlorianLoyns" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/florianloyns/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js"></script>
+</body>
+</html>

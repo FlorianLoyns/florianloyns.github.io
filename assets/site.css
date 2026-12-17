@@ -1,0 +1,296 @@
+/* =========================================================
+   site.css – gemeinsamer Rahmen für alle Seiten von florianloyns.com
+   Farben, Schriftleiter, Inter, Kopfzeile, Footer, Buttons,
+   Fokusring, Skip-Link, Tippflächen. Wird auf jeder Seite ZUERST
+   geladen; katalog.css (Startseite, Plugin-Seite) und werkstatt.css
+   (Berichte, Übersicht) bauen darauf auf.
+
+   Farbregel:
+   - Teal (--accent) = klickbar. Links, Buttons, Fokusring,
+     aktiver Menüpunkt.
+   - Marine = Bereichsfarbe „Für Lehrende“ im Katalog. In der
+     Werkstatt nicht verwendet.
+   - Alles andere sind Neutraltöne.
+
+   Hell/Dunkel: Ohne gespeicherte Wahl folgt die Seite der System-
+   einstellung. Eine Wahl per Knopf steht in localStorage „fl-theme“
+   und wird vom Inline-Skript im <head> vor dem ersten Zeichnen als
+   data-theme gesetzt. Die dunkle Palette steht deshalb zweimal:
+   einmal für das System, einmal für die Knopfwahl.
+   ========================================================= */
+
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+
+  /* Bunt */
+  --teal: #127878;
+  --teal-dark: #0e5f5f;
+  --teal-soft: #e6f3f3;
+  --marine: #2c4a6e;
+  --marine-dark: #1e3452;
+  --marine-soft: #eef2f7;
+
+  /* Neutral */
+  --ink: #111827;
+  --body: #374151;
+  --muted: #6b7280;
+  --bg: #fbfbfc;
+  --surface: #ffffff;
+  --sunken: #f3f4f6;
+  --border: #e5e7eb;          /* dekorativ */
+  --line: var(--border);
+  --line-strong: #858d97;     /* Bedienelemente, >= 3:1 */
+
+  /* Rollen */
+  --accent: var(--teal);
+  --accent-hover: var(--teal-dark);
+  --on-accent: #ffffff;
+  --link: var(--teal-dark);
+
+  /* Schrift */
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif: Georgia, "Noto Serif", "Droid Serif", "Liberation Serif", "Times New Roman", serif;
+
+  /* Schriftleiter (~1.25). Nie Grade direkt ins Regelwerk schreiben –
+     Stufe nehmen oder die Leiter ergänzen. */
+  --t-2xs: .6875rem;  /* 11px  – Kicker in Karten */
+  --t-xs: .75rem;     /* 12px */
+  --t-sm: .875rem;    /* 14px */
+  --t-md: 1rem;       /* 16px */
+  --t-lg: 1.25rem;    /* 20px */
+  --t-xl: 1.5rem;     /* 24px */
+  --t-2xl: 1.875rem;  /* 30px */
+
+  /* Maße */
+  --wide: 1120px;
+  --gutter: 24px;
+  --head-h: 56px;
+  --sticky-offset: 72px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --teal: #2dd4bf; --teal-dark: #14b8a6; --teal-soft: rgba(45,212,191,.12);
+    --marine: #7dd3fc; --marine-dark: #38bdf8; --marine-soft: rgba(125,211,252,.1);
+    --ink: #f1f5f9; --body: #cbd5e1; --muted: #94a3b8;
+    --bg: #0f172a; --surface: #1e293b; --sunken: #172033; --border: #334155;
+    --line-strong: #6b7a90;
+    --on-accent: #0f172a;
+    --link: var(--teal);
+  }
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --teal: #2dd4bf; --teal-dark: #14b8a6; --teal-soft: rgba(45,212,191,.12);
+  --marine: #7dd3fc; --marine-dark: #38bdf8; --marine-soft: rgba(125,211,252,.1);
+  --ink: #f1f5f9; --body: #cbd5e1; --muted: #94a3b8;
+  --bg: #0f172a; --surface: #1e293b; --sunken: #172033; --border: #334155;
+  --line-strong: #6b7a90;
+  --on-accent: #0f172a;
+  --link: var(--teal);
+}
+
+/* ---------- Grundlagen ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html, body { overflow-x: clip; }
+body {
+  margin: 0;
+  font-family: var(--sans);
+  background: var(--bg);
+  color: var(--body);
+  line-height: 1.6;
+  font-size: 17px;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+/* Glättung nur im Dunkelmodus (gegen Überstrahlen); hell bleibt Standard */
+[data-theme="dark"] body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+}
+a { color: inherit; }
+img { max-width: 100%; }
+p, li, dd, blockquote, figcaption { overflow-wrap: break-word; }
+
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+/* Sprungziele nicht unter der Sticky-Kopfzeile verstecken */
+[id] { scroll-margin-top: var(--sticky-offset); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+
+/* ---------- Skip-Link (erster Tab-Stopp) ---------- */
+.skip-link {
+  position: absolute; left: 12px; top: -80px; z-index: 200;
+  background: var(--accent); color: var(--on-accent);
+  padding: 10px 16px; border-radius: 8px;
+  font-weight: 600; font-size: var(--t-sm); text-decoration: none;
+  transition: top .15s ease;
+}
+.skip-link:focus { top: calc(8px + env(safe-area-inset-top)); }
+
+.vh { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- Kopfzeile ----------
+   Raster statt Flex: Marke und Theme-Knopf in festen auto-Spalten,
+   die Linkleiste in minmax(0,1fr). So kann sie schrumpfen und im
+   Notfall waagerecht scrollen, statt mit der Marke zu kollidieren.
+   Ein weiterer Menüpunkt („Über mich“) ist nur ein weiteres <a>
+   in .site-nav – siehe Abschnitt „Drei Menüpunkte“ unten. */
+.site-head {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  padding-top: env(safe-area-inset-top);
+}
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .site-head {
+    background: color-mix(in srgb, var(--bg) 90%, transparent);
+    -webkit-backdrop-filter: saturate(180%) blur(10px);
+    backdrop-filter: saturate(180%) blur(10px);
+  }
+}
+.site-head__in {
+  max-width: var(--wide); margin: 0 auto;
+  height: var(--head-h);
+  padding: 0 max(var(--gutter), env(safe-area-inset-right)) 0 max(var(--gutter), env(safe-area-inset-left));
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center; gap: 16px;
+}
+.brand {
+  font-family: var(--sans); font-weight: 800; font-size: 1.125rem;
+  letter-spacing: -.02em; color: var(--ink); text-decoration: none;
+  white-space: nowrap; min-height: 44px; display: inline-flex; align-items: center;
+}
+.brand .brand-short { display: none; }
+.site-nav {
+  display: flex; align-items: center; gap: 22px; min-width: 0;
+  justify-content: flex-end; justify-content: safe flex-end;
+  overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none;
+}
+.site-nav::-webkit-scrollbar { display: none; }
+.site-nav a {
+  flex: none; white-space: nowrap;
+  color: var(--body); text-decoration: none;
+  font-size: var(--t-sm); font-weight: 600; line-height: 1;
+  min-height: 44px; display: inline-flex; align-items: center;
+  box-shadow: inset 0 -2px 0 transparent;
+  transition: color .15s ease, box-shadow .15s ease;
+}
+.site-nav a:hover { color: var(--ink); }
+.site-nav a[aria-current] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--accent); }
+.site-nav a:focus-visible { outline-offset: -1px; }
+
+.theme-btn {
+  width: 40px; height: 40px; border-radius: 50%;
+  border: 1px solid var(--line-strong); background: transparent; color: var(--ink);
+  display: grid; place-items: center; cursor: pointer; padding: 0;
+  transition: border-color .15s ease, background .15s ease;
+}
+.theme-btn:hover { border-color: var(--accent); }
+.theme-btn:active { transform: scale(.94); }
+.theme-btn svg { width: 16px; height: 16px; }
+.theme-btn .i-sun { display: none; }
+[data-theme="dark"] .theme-btn .i-sun { display: block; }
+[data-theme="dark"] .theme-btn .i-moon { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-btn .i-sun { display: block; }
+  :root:not([data-theme="light"]) .theme-btn .i-moon { display: none; }
+}
+
+/* ---------- Footer ---------- */
+.site-foot {
+  border-top: 1px solid var(--border);
+  color: var(--muted); font-size: var(--t-sm);
+}
+.site-foot__in {
+  max-width: var(--wide); margin: 0 auto;
+  padding: 14px max(var(--gutter), env(safe-area-inset-right)) calc(28px + env(safe-area-inset-bottom)) max(var(--gutter), env(safe-area-inset-left));
+  display: flex; flex-wrap: wrap; align-items: center; column-gap: 24px; row-gap: 0;
+}
+.site-foot .who { color: var(--ink); font-weight: 600; margin-right: 4px; padding: 12px 0; }
+.site-foot a {
+  color: var(--muted); text-decoration: none;
+  min-height: 44px; display: inline-flex; align-items: center;
+  transition: color .15s ease;
+}
+.site-foot a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 48px; padding: 0 22px; border-radius: 10px;
+  font-family: var(--sans); font-weight: 600; font-size: var(--t-md); line-height: 1.2;
+  text-decoration: none; border: 1px solid transparent; cursor: pointer;
+  transition: background .15s ease, color .15s ease, gap .15s ease;
+}
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--accent); color: var(--on-accent); }
+.btn-primary:hover { background: var(--accent-hover); color: var(--on-accent); gap: 12px; }
+.btn-secondary { background: transparent; color: var(--marine); border-color: var(--marine); }
+.btn-secondary:hover { background: var(--marine); color: var(--on-accent); gap: 12px; }
+
+/* ---------- Schmale Bildschirme ---------- */
+@media (max-width: 640px) {
+  :root { --gutter: 18px; }
+  .site-head__in { gap: 10px; }
+  .brand { font-size: 1.0625rem; }
+  .site-nav { gap: 14px; }
+}
+
+/* ---------- Drei Menüpunkte (z. B. später „Über mich“) ----------
+   Bei 390 px passen Marke + drei Punkte + Theme-Knopf nicht mehr mit
+   dem vollen Namen in eine Zeile. Sobald die Leiste ein drittes <a>
+   enthält, zeigt die Marke unter 480 px die Kurzform. Ohne :has()
+   bleibt der volle Name, die Leiste scrollt dann notfalls waagerecht. */
+@media (max-width: 480px) {
+  .site-head:has(.site-nav a:nth-child(3)) .brand .brand-full { display: none; }
+  .site-head:has(.site-nav a:nth-child(3)) .brand .brand-short { display: inline; }
+  .site-head:has(.site-nav a:nth-child(3)) .site-head__in { gap: 8px; }
+  .site-head:has(.site-nav a:nth-child(3)) .site-nav { gap: 12px; }
+  .site-head:has(.site-nav a:nth-child(3)) .site-nav a { font-size: .8125rem; }
+}
+/* Sehr schmale Geräte (iPhone SE, kleine Android-Telefone) */
+@media (max-width: 379px) {
+  .site-head__in { gap: 8px; }
+  .brand { font-size: var(--t-md); }
+  .site-nav { gap: 12px; }
+  .site-nav a { font-size: .8125rem; }
+  .site-head:has(.site-nav a:nth-child(3)) .site-head__in { gap: 6px; }
+  .site-head:has(.site-nav a:nth-child(3)) .site-nav { gap: 10px; }
+  .site-head:has(.site-nav a:nth-child(3)) .site-nav a { font-size: .78125rem; }
+}
+
+/* ---------- Tippflächen (Fingereingabe) ---------- */
+@media (pointer: coarse), (max-width: 640px) {
+  .theme-btn { width: 44px; height: 44px; }
+}
+
+/* 8.4 E3: Kopf unter 640px teil-persistent – klappt beim Runterscrollen ein,
+   kommt beim Hochscrollen sofort zurück; Fortschrittsbalken bleibt sichtbar */
+@media (max-width: 640px) {
+  .site-head { transition: transform .22s ease; will-change: transform; }
+  .site-head.is-away { transform: translateY(-100%); }
+}
+@media (prefers-reduced-motion: reduce) { .site-head { transition: none; } }
+/* Kleinstgeräte (≤ 359px): drei Menüpunkte müssen in eine Zeile passen */
+@media (max-width: 359px) {
+  .site-head__in { gap: 6px; padding-left: 12px; padding-right: 12px; }
+  .site-head:has(.site-nav a:nth-child(3)) .brand { font-size: .9375rem; }
+  .site-head:has(.site-nav a:nth-child(3)) .site-nav { gap: 8px; }
+  .site-head:has(.site-nav a:nth-child(3)) .site-nav a { font-size: .75rem; }
+  .theme-btn { width: 40px; height: 40px; }
+}
