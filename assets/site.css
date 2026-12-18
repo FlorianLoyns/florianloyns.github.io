@@ -298,3 +298,9 @@ p, li, dd, blockquote, figcaption { overflow-wrap: break-word; }
 /* Dunkelmodus: weiße Dokumentbilder dämpfen (Überstrahlen) */
 [data-theme="dark"] :is(.fig-inner img, .shot img, .slide-frame img, .sheet-thumb img, .sheet-back, .post-item .thumb, .ws-teaser img, .band .phone) { filter: brightness(.84); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) :is(.fig-inner img, .shot img, .slide-frame img, .sheet-thumb img, .sheet-back, .post-item .thumb, .ws-teaser img, .band .phone) { filter: brightness(.84); } }
+/* Kleinstgeräte mit zwei Menüpunkten: Platz für „Werkstatt“ schaffen */
+@media (max-width: 359px) {
+  .brand { font-size: .9375rem; }
+  .site-nav { gap: 10px; }
+  .site-nav a { font-size: .78125rem; }
+}
