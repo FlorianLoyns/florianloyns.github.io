@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:58:50.301Z",
+  "updated": "2026-12-19T08:46:38.999Z",
   "user": "FlorianLoyns",
   "total": 3,
   "repos": {
@@ -18,7 +18,6 @@
     "lerntypentest": 0,
     "noch-ein-bett": 0,
     "osce-planer": 0,
-    "pengt": 0,
     "pflegegrad-rechner": 0,
     "pflegelatein": 0,
     "reveal.js-cycle": 0,
@@ -35,8 +34,7 @@
     "sozialversicherungs-trainer": 0,
     "unterrichtstimer": 0,
     "validation-training": 0,
-    "vier-ohren-selbsttest": 0,
-    "wortgold": 0
+    "vier-ohren-selbsttest": 0
   },
   "versions": {
     "reveal.js-cycle": "1.1.1",
