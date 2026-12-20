@@ -167,10 +167,6 @@ Aufgefallen:
 - Das Positionspapier der Aktion Saubere Hände nennt die Befolgung in
   beiden klinischen Studien signifikant verbessert. Bei Harnoß et al.
   ist der Unterschied nicht gesichert (p = 0,2).
-- Price et al. (2022) berichten, Dharan et al. (2003) hätten 30 s
-  überlegen gefunden. Pires et al. (2017) geben dieselbe Studie als
-  "kein signifikanter Unterschied" wieder. Dharan et al. wurde nicht
-  im Original gelesen.
 - An allen fünf Studien ist die Arbeitsgruppe aus Greifswald oder
   die aus Genf beteiligt, an zweien beide.
 - Der korrespondierende Autor der S2k-Leitlinie ist an drei der fünf
