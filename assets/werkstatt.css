@@ -396,3 +396,31 @@ main:has(.byline) .wrap > *, main:has(.byline) .band .bg { margin-left: auto; ma
 /* Notiz: kurzer Text ohne Titelbild und Steckbrief */
 .ws .quellen { margin: 0; }
 .entwurf { margin: 0 0 14px; font-size: var(--t-sm); font-weight: 600; color: var(--muted); }
+
+/* Notiz: Befundtabelle mit Text und Flussdiagramm zum Suchweg */
+.ws table.befund th, .ws table.befund td { text-align: left; vertical-align: top; }
+.ws table.befund td { font-weight: 400; color: var(--body); }
+.ws table.befund { margin-bottom: 1.6em; }
+.ws table.befund tbody th { color: var(--ink); width: 24%; }
+.ws table.befund tbody th small { display: block; margin-top: 2px; font-weight: 400; color: var(--muted); }
+@media (max-width: 640px) {
+  .ws table.befund thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .ws table.befund tr { display: block; padding: 12px 0; border-bottom: 1px solid var(--border); }
+  .ws table.befund th, .ws table.befund td, .ws table.befund tbody th { display: block; width: auto; padding: 0; border: 0; }
+  .ws table.befund td::before { content: attr(data-l); display: block; margin-top: 8px; font-size: var(--t-2xs); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+}
+.suchweg { margin: 20px 0 0; }
+.suchweg ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 24px; max-width: 560px; }
+.suchweg li { position: relative; margin: 0; display: grid; grid-template-columns: minmax(0, 1fr) 150px; gap: 14px; align-items: center; }
+.suchweg li:not(:last-child)::after { content: "\2193"; position: absolute; left: 22px; bottom: -23px; line-height: 22px; color: var(--muted); }
+.sw-box { border: 1px solid var(--line-strong); border-radius: 10px; padding: 10px 14px; font-size: var(--t-sm); color: var(--body); }
+.sw-box b { margin-right: 6px; font-size: var(--t-lg); color: var(--ink); font-variant-numeric: tabular-nums; }
+.sw-box small { display: block; color: var(--muted); }
+.sw-aus { font-size: var(--t-sm); color: var(--muted); }
+.sw-aus::before { content: "\2192\00a0"; }
+.suchweg figcaption { margin-top: 14px; font-size: var(--t-sm); color: var(--muted); }
+@media (max-width: 520px) {
+  .suchweg li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .sw-aus { padding-left: 15px; }
+}
+.ws .part h3 { margin: 1.6em 0 .5em; font-size: var(--t-md); font-weight: 700; color: var(--ink); line-height: 1.35; }

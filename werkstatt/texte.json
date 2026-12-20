@@ -38,5 +38,15 @@
     "datum": "2026-12-20",
     "lesezeit": 3,
     "entwurf": true
+  },
+  {
+    "art": "notiz",
+    "pfad": "einwirkzeit-haendedesinfektion",
+    "thema": "Hygiene",
+    "titel": "15 oder 30 Sekunden? Die Einwirkzeit bei der Händedesinfektion",
+    "vorspann": "Ein Lehrbuch nennt 15 Sekunden, zwei andere nennen 30.",
+    "datum": "2026-12-20",
+    "lesezeit": 5,
+    "entwurf": true
   }
 ]

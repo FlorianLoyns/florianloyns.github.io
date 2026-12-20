@@ -1,0 +1,201 @@
+SUCHPROTOKOLL
+Notiz:        15 oder 30 Sekunden? Die Einwirkzeit bei der Händedesinfektion
+Art:          Orientierende Recherche mit offengelegtem Suchweg
+Gesucht am:   20.12.2026
+
+
+1 FRAGE
+
+Wie lange muss das alkoholische Händedesinfektionsmittel bei der
+hygienischen Händedesinfektion einwirken?
+
+Wer:        Pflegende und anderes Personal in der Patientenversorgung,
+            Hände ohne sichtbare Verschmutzung
+Was:        hygienische Händedesinfektion mit alkoholischem Einreibepräparat
+Vergleich:  15 Sekunden gegenüber 30 Sekunden
+Gesucht:    empfohlene Einwirkzeit und worauf sie sich stützt
+            (Keimreduktion, Befolgung)
+
+
+2 AUSWAHLKRITERIEN (vor der Suche festgelegt)
+
+Einbezogen:
+- Leitlinien und Empfehlungen nationaler oder internationaler Stellen
+  in gültiger Fassung
+- systematische Übersichtsarbeiten und Metaanalysen, 2010 bis 2026
+- Lehrbücher: I care Pflege, Thiemes Pflege, Pflege Heute
+  (jeweils die Auflage im Bestand)
+- Deutsch oder Englisch
+
+Ausgeschlossen:
+- chirurgische Händedesinfektion
+- Händewaschen
+- Arbeiten nur zu Technik oder Menge ohne Vergleich der Dauer
+- Arbeiten nur zur Befolgung ohne Vergleich der Dauer
+- Einzelstudien, sofern Stufe 1 und 2 etwas ergeben
+
+
+3 SUCHE JE QUELLE
+
+Stufe 1: Leitlinien und Empfehlungen
+
+Quelle           | Suche                                         | Treffer
+KRINKO/RKI       | "KRINKO Händehygiene in Einrichtungen des      | 1
+                 | Gesundheitswesens Empfehlung Einwirkzeit"      |
+                 | (Websuche), Übersichtsseite des RKI            |
+AWMF-Register    | "AWMF Leitlinie Händedesinfektion und          | 1
+                 | Händehygiene" (Websuche); gültig ist           |
+                 | 075-004, die Fassungen unter 029-027 sind      |
+                 | abgelöst                                       |
+DNQP             | Liste der Expertenstandards durchgesehen       | 0
+NVL              | Themenliste durchgesehen                       | 0
+DGKH             | "DGKH 2019 Verkürzung Einwirkzeit hygienische  | 1
+                 | Händedesinfektion 15 Sekunden Stellungnahme"   |
+VAH              | "VAH Mitteilung hygienische Händedesinfektion  | 0
+                 | Einwirkzeit 15 Sekunden"; nur Mitteilungen     |
+                 | zu Rezepturen und Listung, keine zur Frage     |
+WHO              | "WHO guidelines on hand hygiene in health      | 1
+                 | care 2009 handrub duration"                    |
+Aktion Saubere   | über die Suche zur KRINKO gefunden,            | 1
+Hände            | siehe 7 ÄNDERUNGEN                             |
+                                                         Summe:   5
+
+Stufe 2: Übersichtsarbeiten
+
+PubMed, 20.12.2026, Zeitraum 2010 bis 2026
+(hand disinfection[MeSH Terms] OR "hand rub" OR handrub OR "hand hygiene")
+AND (alcohol OR alcohol-based)
+AND ("application time" OR "contact time" OR duration OR "15 seconds"
+     OR "30 seconds")
+AND (systematic review[Publication Type] OR meta-analysis[Publication Type])
+Treffer: 5
+
+Cochrane-Übersichtsarbeiten, gesucht über PubMed, 20.12.2026,
+Zeitraum 2010 bis 2026
+"Cochrane Database Syst Rev"[Journal] AND (hand hygiene[Title/Abstract]
+OR hand disinfection[MeSH Terms] OR handrub[Title/Abstract]
+OR "hand rub"[Title/Abstract])
+Treffer: 19
+                                                         Summe:  24
+
+Stufe 3: Lehrbücher (Volltext nach "Einwirkzeit", "Sekunden", "Sek.")
+
+I care Pflege (2025)      S. 325, 327
+Thiemes Pflege (2021)     S. 557, 558, 561
+Pflege Heute (2019)       S. 1243, 1244
+                                                         Summe:   3
+
+
+4 AUSWAHL
+
+Gefunden                                   32   (5 + 24 + 3)
+Doppelt, entfernt                           2   (PMID 26799160, 33471367:
+                                                in beiden PubMed-Suchen)
+Nach Titel und Zusammenfassung geprüft     30
+Ausgeschlossen                             21
+Im Volltext gelesen                         9
+Ausgeschlossen                              0
+Einbezogen                                  9
+
+Rechnung: 32 - 2 - 21 - 0 = 9
+
+Ausgeschlossen nach Titel und Zusammenfassung (PMID, Grund):
+35167898              Einreibetechnik, kein Vergleich der Dauer
+40907706              Qualität der Durchführung, kein Vergleich der Dauer
+28862335, 20824842    Befolgung fördern
+33539552, 26346329    Händewaschen, Durchfall
+36715243, 33215698,   Ausbreitung von Atemwegsviren
+21735402
+25089848, 22592690    Nagellack und Ringe vor Operationen
+31259389, 32412096,   persönliche Schutzausrüstung
+32293717
+35037252              Maßnahmen an Schulen
+23904195              Wasser, Sanitär, Ernährung von Kindern
+32270476              Fehlzeiten in Kita und Schule
+33471367, 34228360,   Vergleich von Mitteln bei Neugeborenen
+37278689              (33471367 zurückgezogen)
+26799160              chirurgische Händedesinfektion
+
+
+5 EINBEZOGENE QUELLEN
+
+Kurzangabe                   | Art              | Fundstelle
+KRINKO (2016)                | Empfehlung       | S. 1196; Abschnitt 11.1,
+                             |                  | S. 1209, Kategorie IB
+DGKH (2023), AWMF 075-004,   | S2k-Leitlinie    | Empfehlung 8, S. 7
+Version 4.0, Stand 02/2023,  |                  |
+Überprüfung geplant 02/2028  |                  |
+DGKH-Vorstand (2019)         | Stellungnahme    | Hyg Med 44(11), S. 190-191
+Aktion Saubere Hände (2020)  | Positionspapier  | S. 1-2
+WHO (2009)                   | Empfehlung       | Poster "How to handrub?"
+Price et al. (2022)          | Übersichtsarbeit | doi 10.1186/s13756-021-01049-9
+I care Pflege (2025)         | Lehrbuch         | S. 325, 327
+Thiemes Pflege (2021)        | Lehrbuch         | S. 558, 561
+Pflege Heute (2019)          | Lehrbuch         | S. 1243, 1244
+
+
+5a ERGÄNZEND GELESEN (nicht gesucht, nicht in der Zählung)
+
+Einzelstudien, auf die sich die Leitlinie, das Positionspapier und die
+Stellungnahme berufen. Im Volltext gelesen am 20.12.2026.
+
+Kramer et al. (2017)   doi 10.1017/ice.2017.217
+  14 Pflegende, neonatologische Intensivstation. Keimreduktion nach
+  15 und 30 s ohne Unterschied (P = .59). Häufigkeit 7,9 gegenüber
+  5,8 pro Stunde. Dauer der einzelnen Desinfektion zwischen den
+  Gruppen nicht verschieden. Menge 3,4 und 3,3 ml. Bedingung der
+  Autoren: Wirksamkeit des Mittels für 15 s nachgewiesen.
+Harnoß et al. (2020)   doi 10.1016/j.jhin.2019.09.004
+  14 Pflegende, gynäkologische Station, Crossover. Keimreduktion ohne
+  Unterschied (p = 0,638). Befolgung 69,5 % gegenüber 54,7 %;
+  Häufigkeit pro Stunde p = 0,2. Menge 3,3 und 3,2 ml.
+  Gelesen wurde die angenommene Fassung vor dem Satz.
+Pires et al. (2017)    doi 10.1017/ice.2017.25
+  32 geschulte Beschäftigte, Labor, E. coli, 3 ml. 15 s um 0,11 log10
+  geringer als 30 s (95 %-KI -0,46 bis 0,24), nicht unterlegen bei
+  einer Grenze von 0,6 log10.
+Pires et al. (2019)    doi 10.1016/j.cmi.2018.10.012
+  18 geschulte Beschäftigte, Labor, S. aureus und E. coli, Menge nach
+  Handgröße (im Median 2,2 bis 3,2 ml). 15 s nicht unterlegen
+  (-0,06 log10, 95 %-KI -0,34 bis 0,22).
+Paula et al. (2018)    doi 10.1016/j.ajic.2018.02.015
+  20 Studierende, 3 ml. Benetzte Fläche ungeschult 77,1 % (15 s) und
+  82,2 % (30 s), geschult 86,9 % und 90,6 %. Unterschied nach Dauer
+  nicht signifikant, nach Schulung signifikant.
+
+Aufgefallen:
+- Das Positionspapier der Aktion Saubere Hände nennt die Befolgung in
+  beiden klinischen Studien signifikant verbessert. Bei Harnoß et al.
+  ist der Unterschied nicht gesichert (p = 0,2).
+- Price et al. (2022) berichten, Dharan et al. (2003) hätten 30 s
+  überlegen gefunden. Pires et al. (2017) geben dieselbe Studie als
+  "kein signifikanter Unterschied" wieder. Dharan et al. wurde nicht
+  im Original gelesen.
+- An allen fünf Studien ist die Arbeitsgruppe aus Greifswald oder
+  die aus Genf beteiligt, an zweien beide.
+
+
+6 GRENZEN
+
+- Gesucht und ausgewählt hat eine Person. Es gab keine zweite Prüfung.
+- Die Cochrane Library wurde nicht direkt durchsucht, sondern über
+  PubMed. CINAHL und Embase wurden nicht durchsucht.
+- Einzelstudien wurden nicht eigens gesucht. Fünf wurden ergänzend
+  gelesen (5a), die übrigen sind nur aus Price et al. (2022) bekannt.
+- Die Leitlinie der WHO von 2009 wurde nicht im Volltext geöffnet.
+  Die Angabe stammt vom zugehörigen Poster.
+- I care nennt als Belege "DGKH 2019" und "Aktion Saubere Hände 2020".
+  Vollständige Angaben dazu wurden im Buch nicht gefunden. Die hier
+  einbezogenen Papiere dieser beiden Stellen sind vermutlich gemeint.
+- Die Gebrauchsinformationen einzelner Präparate wurden nicht geprüft.
+- PMID 40907706 wurde nur anhand der Zusammenfassung beurteilt.
+
+
+7 ÄNDERUNGEN
+
+20.12.2026  Das Positionspapier der Aktion Saubere Hände stand nicht in
+            der vorab festgelegten Liste. Es wurde aufgenommen, weil die
+            KRINKO-Suche darauf führte und I care es als Beleg nennt.
+20.12.2026  Fünf Einzelstudien ergänzend im Volltext gelesen (5a). Sie
+            waren nach den Kriterien ausgeschlossen und wurden nicht
+            gesucht. Die Zählung bleibt deshalb unverändert.
