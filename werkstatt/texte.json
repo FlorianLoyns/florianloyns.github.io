@@ -31,16 +31,6 @@
   },
   {
     "art": "notiz",
-    "pfad": "normwerte-kinder",
-    "thema": "Vitalzeichen",
-    "titel": "Wie schnell atmet ein Säugling? Drei Lehrbücher, drei Antworten",
-    "vorspann": "Bei den Normwerten für Kinder stimmen die gängigen Pflegelehrbücher nicht überein.",
-    "datum": "2026-12-20",
-    "lesezeit": 3,
-    "entwurf": true
-  },
-  {
-    "art": "notiz",
     "pfad": "einwirkzeit-haendedesinfektion",
     "thema": "Hygiene",
     "titel": "15 oder 30 Sekunden? Die Einwirkzeit bei der Händedesinfektion",
