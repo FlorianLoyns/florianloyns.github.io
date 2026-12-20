@@ -138,25 +138,35 @@ Kramer et al. (2017)   doi 10.1017/ice.2017.217
   14 Pflegende, neonatologische Intensivstation. Keimreduktion nach
   15 und 30 s ohne Unterschied (P = .59). Häufigkeit 7,9 gegenüber
   5,8 pro Stunde. Dauer der einzelnen Desinfektion zwischen den
-  Gruppen nicht verschieden. Menge 3,4 und 3,3 ml. Bedingung der
+  Gruppen nicht verschieden (nur in der Diskussion, ohne Zahlen).
+  Verbrauch im Mittel 3,4 und 3,3 ml. Bedingung der
   Autoren: Wirksamkeit des Mittels für 15 s nachgewiesen.
 Harnoß et al. (2020)   doi 10.1016/j.jhin.2019.09.004
   14 Pflegende, gynäkologische Station, Crossover. Keimreduktion ohne
   Unterschied (p = 0,638). Befolgung 69,5 % gegenüber 54,7 %;
-  Häufigkeit pro Stunde p = 0,2. Menge 3,3 und 3,2 ml.
+  Häufigkeit pro Stunde p = 0,2, von den Autoren als Trend bezeichnet.
+  Menge 3,3 und 3,2 ml. Einreibedauer laut Methodenteil mit der
+  Stoppuhr gemessen, im Ergebnisteil nicht berichtet.
   Zitiert nach der angenommenen Manuskriptfassung.
 Pires et al. (2017)    doi 10.1017/ice.2017.25
-  32 geschulte Beschäftigte, Labor, E. coli, 3 ml. 15 s um 0,11 log10
-  geringer als 30 s (95 %-KI -0,46 bis 0,24), nicht unterlegen bei
-  einer Grenze von 0,6 log10.
+  32 in der Händehygiene besonders erfahrene Beschäftigte, Labor,
+  E. coli, 3 ml Isopropanol 60 % (Referenzmittel der EN 1500).
+  Vergleich 15 gegen 30 s mit 18 von ihnen: 15 s um 0,11 log10
+  geringer (95 %-KI -0,46 bis 0,24), nicht unterlegen bei einer
+  Grenze von 0,6 log10. Einreiben über 45 und 60 s wirkte schwächer
+  als über 30 s.
 Pires et al. (2019)    doi 10.1016/j.cmi.2018.10.012
-  18 geschulte Beschäftigte, Labor, S. aureus und E. coli, Menge nach
-  Handgröße (im Median 2,2 bis 3,2 ml). 15 s nicht unterlegen
-  (-0,06 log10, 95 %-KI -0,34 bis 0,22).
+  18 in der Händehygiene besonders erfahrene Beschäftigte, Labor,
+  S. aureus und E. coli, Isopropanol 60 %, Menge nach Handgröße (im
+  Median 2,2 bis 3,2 ml). 15 s nicht unterlegen (-0,06 log10, 95 %-KI
+  -0,34 bis 0,22). Mit dieser Menge waren die Hände nach 15 s noch
+  nicht trocken.
 Paula et al. (2018)    doi 10.1016/j.ajic.2018.02.015
-  20 Studierende, 3 ml. Benetzte Fläche ungeschult 77,1 % (15 s) und
-  82,2 % (30 s), geschult 86,9 % und 90,6 %. Unterschied nach Dauer
-  nicht signifikant, nach Schulung signifikant.
+  20 Studierende ohne Vorkenntnisse, 3 ml. Benetzte Fläche beider
+  Hände ungeschult 77,1 % (15 s) und 82,2 % (30 s), geschult 86,9 %
+  und 90,6 %. Unterschied nach Dauer nicht signifikant, nach Schulung
+  signifikant. Handinnenflächen besser benetzt als Handrücken
+  (92,3 % gegenüber 76,1 %).
 Dharan et al. (2003)   doi 10.1086/502182
   12 Freiwillige, Labor, Crossover. Nur Fingerkuppen kontaminiert
   (S. aureus, P. aeruginosa, E. faecalis), 0,4 ml. Drei Lösungen und
@@ -171,10 +181,10 @@ Aufgefallen:
   beiden klinischen Studien signifikant verbessert. Bei Harnoß et al.
   ist der Unterschied nicht gesichert (p = 0,2).
 - Price et al. (2022) werten Dharan et al. (2003) als Beleg für 30 s,
-  Pires et al. (2017) als Studie ohne signifikanten Unterschied. Beide
-  Lesarten haben eine Grundlage: Gegenüber dem Referenzmittel erfüllen
-  die Lösungen die Norm schon nach 15 s, im Vergleich 15 gegen 30 s ist
-  die Keimreduktion nach 30 s signifikant höher.
+  Pires et al. (2017), S. 4, als Studie ohne signifikanten Unterschied.
+  Dharan et al. berichten im Ergebnisteil einen signifikanten
+  Unterschied (S. 162), in der Diskussion einen Trend (S. 163). Die
+  Wiedergabe bei Pires et al. passt nur zur Diskussion.
 - An allen sechs Studien ist die Arbeitsgruppe aus Greifswald oder
   die aus Genf beteiligt, an zweien beide.
 - Der korrespondierende Autor der S2k-Leitlinie ist an drei der sechs
