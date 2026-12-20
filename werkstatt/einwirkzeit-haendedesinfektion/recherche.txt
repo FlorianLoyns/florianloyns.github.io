@@ -131,7 +131,8 @@ Pflege Heute (2019)          | Lehrbuch         | S. 1243, 1244
 5a ERGÄNZEND GELESEN (nicht gesucht, nicht in der Zählung)
 
 Einzelstudien, auf die sich die Leitlinie, das Positionspapier und die
-Stellungnahme berufen.
+Stellungnahme berufen, dazu die Studie, die Price et al. (2022) als
+einzige für 30 s werten.
 
 Kramer et al. (2017)   doi 10.1017/ice.2017.217
   14 Pflegende, neonatologische Intensivstation. Keimreduktion nach
@@ -156,14 +157,27 @@ Paula et al. (2018)    doi 10.1016/j.ajic.2018.02.015
   20 Studierende, 3 ml. Benetzte Fläche ungeschult 77,1 % (15 s) und
   82,2 % (30 s), geschult 86,9 % und 90,6 %. Unterschied nach Dauer
   nicht signifikant, nach Schulung signifikant.
+Dharan et al. (2003)   doi 10.1086/502182
+  12 Freiwillige, Labor, Crossover. Nur Fingerkuppen kontaminiert
+  (S. aureus, P. aeruginosa, E. faecalis), 0,4 ml. Drei Lösungen und
+  ein Gel gegen das Referenzmittel nach EN 1500. Die Lösungen erfüllen
+  die Norm nach 15 und 30 s, das Gel zu keiner Zeit. Keimreduktion
+  nach 30 s signifikant höher als nach 15 s (P < .01, Abbildung
+  S. 162). Die Diskussion spricht von einem Trend zu geringerer
+  Wirkung bei Verkürzung (S. 163).
 
 Aufgefallen:
 - Das Positionspapier der Aktion Saubere Hände nennt die Befolgung in
   beiden klinischen Studien signifikant verbessert. Bei Harnoß et al.
   ist der Unterschied nicht gesichert (p = 0,2).
-- An allen fünf Studien ist die Arbeitsgruppe aus Greifswald oder
+- Price et al. (2022) werten Dharan et al. (2003) als Beleg für 30 s,
+  Pires et al. (2017) als Studie ohne signifikanten Unterschied. Beide
+  Lesarten haben eine Grundlage: Gegenüber dem Referenzmittel erfüllen
+  die Lösungen die Norm schon nach 15 s, im Vergleich 15 gegen 30 s ist
+  die Keimreduktion nach 30 s signifikant höher.
+- An allen sechs Studien ist die Arbeitsgruppe aus Greifswald oder
   die aus Genf beteiligt, an zweien beide.
-- Der korrespondierende Autor der S2k-Leitlinie ist an drei der fünf
+- Der korrespondierende Autor der S2k-Leitlinie ist an drei der sechs
   Studien als Autor beteiligt (Kramer 2017, Harnoß 2020, Paula 2018).
 - Die Leitlinie nennt beobachtete Einreibezeiten von durchschnittlich
   8,5 s (Ärztinnen und Ärzte) und 6,6 s (Pflegepersonal), S. 7.
@@ -177,7 +191,7 @@ Aufgefallen:
 - Eine Person hat gesucht und ausgewählt, ohne Zweitprüfung.
 - Cochrane-Übersichtsarbeiten wurden über PubMed gesucht. CINAHL und
   Embase sind nicht berücksichtigt.
-- Einzelstudien wurden nicht systematisch gesucht. Fünf sind ergänzend
+- Einzelstudien wurden nicht systematisch gesucht. Sechs sind ergänzend
   einbezogen (5a).
 - WHO: Die Angabe folgt dem Poster von 2009, nicht dem Text der
   Leitlinie.
@@ -193,5 +207,5 @@ Aufgefallen:
 - Das Positionspapier der Aktion Saubere Hände stand nicht in der
   vorab festgelegten Liste. Es ist aufgenommen, weil I care es als
   Beleg nennt.
-- Fünf Einzelstudien sind ergänzend einbezogen (5a). Sie gehörten
+- Sechs Einzelstudien sind ergänzend einbezogen (5a). Sie gehörten
   nicht zur Suche, die Zählung bleibt deshalb unverändert.
