@@ -5,8 +5,16 @@
   <link href="https://florianloyns.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://florianloyns.com/werkstatt/"/>
   <id>https://florianloyns.com/werkstatt/</id>
-  <updated>2026-11-30T08:00:00Z</updated>
+  <updated>2026-12-20T08:00:00Z</updated>
   <author><name>Florian Loyns</name></author>
+  <entry>
+    <title>15 oder 30 Sekunden? Die Einwirkzeit bei der Händedesinfektion</title>
+    <link href="https://florianloyns.com/werkstatt/einwirkzeit-haendedesinfektion/"/>
+    <id>https://florianloyns.com/werkstatt/einwirkzeit-haendedesinfektion/</id>
+    <updated>2026-12-20T08:00:00Z</updated>
+    <category term="Notiz"/>
+    <summary>Ein Lehrbuch nennt 15 Sekunden, zwei andere nennen 30.</summary>
+  </entry>
   <entry>
     <title>Folien im Unterricht: Was die Forschung nahelegt</title>
     <link href="https://florianloyns.com/werkstatt/folienstil/"/>
