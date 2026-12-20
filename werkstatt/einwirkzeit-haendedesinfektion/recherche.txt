@@ -173,6 +173,13 @@ Aufgefallen:
   im Original gelesen.
 - An allen fünf Studien ist die Arbeitsgruppe aus Greifswald oder
   die aus Genf beteiligt, an zweien beide.
+- Der korrespondierende Autor der S2k-Leitlinie ist an drei der fünf
+  Studien als Autor beteiligt (Kramer 2017, Harnoß 2020, Paula 2018).
+- Die Leitlinie nennt beobachtete Einreibezeiten von durchschnittlich
+  8,5 s (Ärztinnen und Ärzte) und 6,6 s (Pflegepersonal), S. 7.
+- KRINKO (2016), S. 1205, führt unter den Gründen für fehlende
+  Befolgung an, die Händedesinfektion könne die Beziehung zum
+  Patienten stören.
 
 
 6 GRENZEN
@@ -199,3 +206,7 @@ Aufgefallen:
 20.12.2026  Fünf Einzelstudien ergänzend im Volltext gelesen (5a). Sie
             waren nach den Kriterien ausgeschlossen und wurden nicht
             gesucht. Die Zählung bleibt deshalb unverändert.
+20.12.2026  KRINKO (2016) und S2k-Leitlinie (2023) im Original geprüft:
+            KRINKO S. 1196 und S. 1209 (Kategorie IB), Leitlinie
+            Empfehlung 8 auf S. 7, Gültigkeit fünf Jahre, Überprüfung
+            02/2028. Angaben bestätigt.
