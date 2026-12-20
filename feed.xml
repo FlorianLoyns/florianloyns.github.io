@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+  <title>Florian Loyns – Werkstatt</title>
+  <subtitle>Werkstattberichte und Notizen aus der Pflegeausbildung</subtitle>
+  <link href="https://florianloyns.com/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://florianloyns.com/werkstatt/"/>
+  <id>https://florianloyns.com/werkstatt/</id>
+  <updated>2026-11-30T08:00:00Z</updated>
+  <author><name>Florian Loyns</name></author>
+  <entry>
+    <title>Folien im Unterricht: Was die Forschung nahelegt</title>
+    <link href="https://florianloyns.com/werkstatt/folienstil/"/>
+    <id>https://florianloyns.com/werkstatt/folienstil/</id>
+    <updated>2026-11-30T08:00:00Z</updated>
+    <category term="Werkstattbericht"/>
+    <summary>Wie Folien für den Pflegeunterricht aussehen können, wenn man Befunden aus der Lern- und Sprachforschung folgt.</summary>
+  </entry>
+  <entry>
+    <title>Ein Prüfbogen, bei dem jede Zeile begründet ist</title>
+    <link href="https://florianloyns.com/werkstatt/osce-pruefbogen/"/>
+    <id>https://florianloyns.com/werkstatt/osce-pruefbogen/</id>
+    <updated>2026-11-29T08:00:00Z</updated>
+    <category term="Werkstattbericht"/>
+    <summary>Wie aus der OSCE-Literatur ein Bewertungsbogen für die Pflegeausbildung wird.</summary>
+  </entry>
+  <entry>
+    <title>Das Mitdenken bequemer machen als die Abkürzung</title>
+    <link href="https://florianloyns.com/werkstatt/clinical-reasoning-trainer/"/>
+    <id>https://florianloyns.com/werkstatt/clinical-reasoning-trainer/</id>
+    <updated>2026-08-03T08:00:00Z</updated>
+    <category term="Werkstattbericht"/>
+    <summary>Wie eine Gestaltungsentscheidung Auszubildende dazu bringt, ihre Pflegeplanung wieder selbst zu durchdenken, anstatt sie von einer KI schreiben zu lassen.</summary>
+  </entry>
+</feed>

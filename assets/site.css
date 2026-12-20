@@ -324,3 +324,11 @@ p, li, dd, blockquote, figcaption { overflow-wrap: break-word; }
   .site-nav { gap: 10px; }
   .site-nav a { font-size: .78125rem; }
 }
+
+/* Werkstatt: Marke „Neu“ (setzt site.js für 30 Tage) und Feed-Link */
+.neu { display: inline-block; margin-right: 8px; padding: 2px 7px; border-radius: 6px; background: var(--accent-soft, #e3f1f1); color: var(--accent-hover, #0a5a5d); font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; vertical-align: 2px; position: relative; }
+:root[data-theme="dark"] .neu { background: #17403f; color: #9fd9d6; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .neu { background: #17403f; color: #9fd9d6; } }
+.feed-link { margin: 18px 0 0; font-size: 13px; }
+.feed-link a { color: var(--muted); }
+.ws-teaser li[hidden] { display: none; }

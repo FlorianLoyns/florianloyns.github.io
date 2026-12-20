@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!--
+  VORLAGE FÜR EINE NOTIZ  (kurzer Text zu einer einzelnen Frage; kein Titelbild, kein Steckbrief.
+  Diese Datei wird nirgends verlinkt und hat noindex; Ordner mit „_“ veröffentlicht GitHub Pages nicht.)
+
+  So legst du eine Notiz an:
+  1. Ordner kopieren:  werkstatt/_vorlage-notiz/  →  werkstatt/<slug>/   (slug: klein, mit Bindestrichen)
+  2. In werkstatt/<slug>/index.html:
+     - <title>, description, canonical, og:url, og:title, og:description, twitter:* setzen
+       (Adresse immer https://florianloyns.com/werkstatt/<slug>/).
+     - <meta name="robots" content="noindex,nofollow"> ändern in content="index,follow".
+     - Alle [Platzhalter] ersetzen. Aufbau: Die Frage – Der Befund – Was daraus folgt – Quellen.
+     - Autorzeile: Monat Jahr und Lesezeit eintragen (Wörter / 200, aufgerundet).
+     - Diesen Kommentar löschen.
+  3. Liste  werkstatt/texte.json:  einen Eintrag mit "art": "notiz" ergänzen (pfad = <slug>, thema, titel,
+     vorspann, datum als JJJJ-MM-TT, lesezeit; kein bild). Solange "entwurf": true gesetzt ist, erscheint
+     die Notiz nirgends. Dann im Hauptordner  python3 scripts/werkstatt.py  ausführen.
+  Notizen stehen in der Werkstatt-Übersicht ohne Bild und im Feed, nicht auf der Startseite.
+-->
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>[Titel] – Florian Loyns</title>
+  <meta name="description" content="[Beschreibung, ca. 150 Zeichen]">
+  <link rel="canonical" href="https://florianloyns.com/werkstatt/[slug]/">
+  <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#127878" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+  <script>
+    /* Farbschema vor dem ersten Zeichnen setzen (gemeinsamer Schlüssel „fl-theme“) – sonst blitzt bei gespeichertem Dunkelmodus kurz die helle Seite auf */
+    try { var t = localStorage.getItem('fl-theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3CclipPath%20id%3D%22c%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22/%3E%3C/clipPath%3E%3Cg%20clip-path%3D%22url%28%23c%29%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%230d7377%22/%3E%3Cpath%20d%3D%22M64%200V64H0Z%22%20fill%3D%22%232c4a6e%22/%3E%3C/g%3E%3Cpath%20d%3D%22M34.81%2025.92H30.17V24.05C30.17%2022.24%2030.84%2021.56%2032.67%2021.56H34.81V16.59H31.23C26.33%2016.59%2023.86%2018.74%2023.86%2022.98V25.92H19.75V30.88H23.86V48.61H30.17V30.88H34.81ZM44.25%2016.59H37.91V48.61H44.25Z%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://florianloyns.com/werkstatt/[slug]/">
+  <meta property="og:title" content="[Titel] – Florian Loyns">
+  <meta property="og:description" content="[Beschreibung, ca. 150 Zeichen]">
+  <meta property="og:image" content="https://florianloyns.com/og-image.jpg">
+  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="[Titel] – Florian Loyns">
+  <meta name="twitter:description" content="[Beschreibung, ca. 150 Zeichen]">
+  <meta name="twitter:image" content="https://florianloyns.com/og-image.jpg">
+
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/werkstatt.css">
+</head>
+<body class="ws">
+
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-head">
+    <div class="site-head__in">
+      <a class="brand" href="/" aria-label="Florian Loyns – zur Startseite"><span class="brand-full">Florian Loyns</span><span class="brand-short" aria-hidden="true">F. Loyns</span></a>
+      <nav class="site-nav" aria-label="Hauptmenü">
+        <a href="/">Werkzeuge</a>
+        <a href="/werkstatt/" aria-current="page">Werkstatt</a>
+      </nav>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Dunkle Ansicht" aria-pressed="false">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="inhalt">
+  <article>
+    <div class="wrap ws-head">
+      <p class="kicker">Notiz · [Thema]</p>
+      <h1>[Titel als Frage oder Aussage]</h1>
+      <p class="standfirst">[Vorspann: ein Satz, worum es geht.]</p>
+      <div class="byline"><span class="av" aria-hidden="true">FL</span><span class="who-line"><b>Florian Loyns</b> · <time datetime="2027-01">[Monat Jahr]</time> · [n] Min. Lesezeit</span></div>
+    </div>
+
+    <div class="wrap">
+      <section class="part">
+        <h2>Die Frage</h2>
+        <p>[Woran die Frage aufgefallen ist.]</p>
+      </section>
+
+      <section class="part">
+        <h2>[Der Befund als Überschrift]</h2>
+        <p>[Was die Quellen sagen. Tabellen sind möglich: einfaches table-Element.]</p>
+      </section>
+
+      <section class="part">
+        <h2>Was daraus folgt</h2>
+        <ul class="plain-list">
+          <li>[Folgerung 1]</li>
+          <li>[Folgerung 2]</li>
+        </ul>
+      </section>
+
+      <section class="part">
+        <h2>Quellen</h2>
+        <p class="lead-note quellen">[Kurzbelege mit Seitenzahl, durch · getrennt]</p>
+      </section>
+
+      <div class="signet-schluss" role="img" aria-label="Signet: Segelboot"></div>
+    </div>
+  </article>
+  </main>
+
+  <footer class="site-foot site-foot--lese">
+    <div class="site-foot__in">
+      <span class="who">Florian Loyns · Lehrer für Pflegeberufe</span>
+      <a href="mailto:r-5182@florianloyns.com">Kontakt</a>
+      <a href="https://florianloyns.com/Impressum/">Impressum &amp; Datenschutz</a>
+      <a href="https://github.com/FlorianLoyns" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/florianloyns/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <span class="signet" role="img" aria-label="Signet: Segelboot"></span>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js"></script>
+</body>
+</html>

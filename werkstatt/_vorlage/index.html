@@ -13,16 +13,13 @@
      - Alle [Platzhalter in eckigen Klammern] ersetzen, nicht benötigte Blöcke löschen.
      - Autorzeile: Monat Jahr und Lesezeit eintragen. Lesezeit = Wörter des Textes / 200, aufgerundet.
      - Diesen Kommentar löschen.
-  3. Werkstatt-Übersicht  werkstatt/index.html:  einen <li class="post-item"> OBEN in die Liste kopieren
-     (neueste zuerst) und Kicker, Titel, Link, Vorspann, Datum und Lesezeit anpassen.
+  3. Liste  werkstatt/texte.json:  einen Eintrag mit "art": "bericht" ergänzen (pfad = <slug>, thema, titel,
+     vorspann, datum als JJJJ-MM-TT, lesezeit, bild = Vorschaubild 4:3 in werkstatt/). Dann im Hauptordner
+     python3 scripts/werkstatt.py  ausführen: Übersicht, Startseiten-Block, Feed und Sitemap entstehen daraus.
   4. „Weiterlesen in der Werkstatt“: In JEDEM bestehenden Bericht (werkstatt/*/index.html, Block
      <nav class="more">) einen Eintrag <a class="item" href="/werkstatt/<slug>/"><b>Titel</b><span>Ein Satz</span></a>
      als ersten Eintrag ergänzen; im neuen Bericht dort die übrigen Berichte eintragen.
-  5. sitemap.xml: einen Eintrag ergänzen:
-       <url>
-         <loc>https://florianloyns.com/werkstatt/<slug>/</loc>
-         <priority>0.7</priority>
-       </url>
+  5. sitemap.xml: ergänzt der Generator aus Schritt 3 selbst.
   6. Optional: auf der Startseite in der Karte des Werkzeugs einen Link „Werkstattbericht →“ ergänzen
      (Muster: Karte „Pflegeplanung Schritt für Schritt durchdenken“, Klasse „stretch“ + <a class="case-link">).
 

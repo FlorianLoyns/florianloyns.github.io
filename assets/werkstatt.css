@@ -392,3 +392,7 @@ main:has(.byline) .wrap > *, main:has(.byline) .band .bg { margin-left: auto; ma
 /* 7.2e: Quittung beim Drücken */
 .post-item:active h2 a, .more a.item:active b { color: var(--accent-hover); }
 .btn:active { transform: translateY(1px); }
+
+/* Notiz: kurzer Text ohne Titelbild und Steckbrief */
+.ws .quellen { margin: 0; }
+.entwurf { margin: 0 0 14px; font-size: var(--t-sm); font-weight: 600; color: var(--muted); }

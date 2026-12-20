@@ -1,0 +1,42 @@
+[
+  {
+    "art": "bericht",
+    "pfad": "folienstil",
+    "thema": "Folien im Unterricht",
+    "titel": "Folien im Unterricht: Was die Forschung nahelegt",
+    "vorspann": "Wie Folien für den Pflegeunterricht aussehen können, wenn man Befunden aus der Lern- und Sprachforschung folgt.",
+    "datum": "2026-11-30",
+    "lesezeit": 7,
+    "bild": "vorschau-folien.webp"
+  },
+  {
+    "art": "bericht",
+    "pfad": "osce-pruefbogen",
+    "thema": "OSCE",
+    "titel": "Ein Prüfbogen, bei dem jede Zeile begründet ist",
+    "vorspann": "Wie aus der OSCE-Literatur ein Bewertungsbogen für die Pflegeausbildung wird.",
+    "datum": "2026-11-29",
+    "lesezeit": 7,
+    "bild": "vorschau-osce.webp"
+  },
+  {
+    "art": "bericht",
+    "pfad": "clinical-reasoning-trainer",
+    "thema": "Clinical Reasoning",
+    "titel": "Das Mitdenken bequemer machen als die Abkürzung",
+    "vorspann": "Wie eine Gestaltungsentscheidung Auszubildende dazu bringt, ihre Pflegeplanung wieder selbst zu durchdenken, anstatt sie von einer KI schreiben zu lassen.",
+    "datum": "2026-08-03",
+    "lesezeit": 3,
+    "bild": "vorschau-crt.webp"
+  },
+  {
+    "art": "notiz",
+    "pfad": "normwerte-kinder",
+    "thema": "Vitalzeichen",
+    "titel": "Wie schnell atmet ein Säugling? Drei Lehrbücher, drei Antworten",
+    "vorspann": "Bei den Normwerten für Kinder stimmen die gängigen Pflegelehrbücher nicht überein.",
+    "datum": "2026-12-20",
+    "lesezeit": 3,
+    "entwurf": true
+  }
+]

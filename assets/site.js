@@ -4,6 +4,9 @@
       dem ersten Zeichnen erledigt das Inline-Skript im <head> jeder Seite:
       <script>try{var t=localStorage.getItem('fl-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
    2. Lesefortschritt (#progress, nur Werkstattberichte): 3 px, ab 80 % 6 px.
+   3. Werkstatt: Marke „Neu“ an Einträgen mit data-datum, die jünger als 30 Tage
+      sind; auf der Startseite wechselt der dritte Platz, sobald es mehr als
+      drei Berichte gibt.
    Keine externen Aufrufe. */
 (function () {
   'use strict';
@@ -81,4 +84,27 @@
     });
   }, { passive: true });
   head.addEventListener('focusin', function () { head.classList.remove('is-away'); });
+})();
+
+/* Werkstatt: „Neu“-Marke und wechselnder dritter Platz (Liste aus scripts/werkstatt.py) */
+(function () {
+  var TAGE = 30, jetzt = Date.now();
+  document.querySelectorAll('[data-datum]').forEach(function (li) {
+    var t = Date.parse(li.getAttribute('data-datum'));
+    if (isNaN(t)) return;
+    var alter = (jetzt - t) / 864e5;
+    if (alter < 0 || alter > TAGE) return;
+    var h = li.querySelector('h2, h3');
+    if (!h || h.querySelector('.neu')) return;
+    var s = document.createElement('span');
+    s.className = 'neu';
+    s.textContent = 'Neu';
+    h.insertBefore(s, h.firstChild);
+  });
+  var ul = document.querySelector('.ws-teaser ul[data-wechsel]');
+  if (!ul) return;
+  var rest = Array.prototype.slice.call(ul.children, 2);
+  if (rest.length < 2) return;
+  var k = Math.floor(Math.random() * rest.length);
+  rest.forEach(function (li, i) { li.hidden = (i !== k); });
 })();
