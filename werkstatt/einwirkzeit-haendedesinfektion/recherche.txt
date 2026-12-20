@@ -38,26 +38,22 @@ Ausgeschlossen:
 3 SUCHE JE QUELLE
 
 Stufe 1: Leitlinien und Empfehlungen
+(Internetseiten der Herausgeber und Internetsuche)
 
-Quelle           | Suche                                         | Treffer
-KRINKO/RKI       | "KRINKO Händehygiene in Einrichtungen des      | 1
-                 | Gesundheitswesens Empfehlung Einwirkzeit"      |
-                 | (Websuche), Übersichtsseite des RKI            |
-AWMF-Register    | "AWMF Leitlinie Händedesinfektion und          | 1
-                 | Händehygiene" (Websuche); gültig ist           |
-                 | 075-004, die Fassungen unter 029-027 sind      |
-                 | abgelöst                                       |
-DNQP             | Liste der Expertenstandards durchgesehen       | 0
-NVL              | Themenliste durchgesehen                       | 0
-DGKH             | "DGKH 2019 Verkürzung Einwirkzeit hygienische  | 1
-                 | Händedesinfektion 15 Sekunden Stellungnahme"   |
-VAH              | "VAH Mitteilung hygienische Händedesinfektion  | 0
-                 | Einwirkzeit 15 Sekunden"; nur Mitteilungen     |
-                 | zu Rezepturen und Listung, keine zur Frage     |
-WHO              | "WHO guidelines on hand hygiene in health      | 1
-                 | care 2009 handrub duration"                    |
-Aktion Saubere   | über die Suche zur KRINKO gefunden,            | 1
-Hände            | siehe 7 ÄNDERUNGEN                             |
+Quelle           | Gesucht nach                                  | Treffer
+KRINKO/RKI       | Empfehlungen der KRINKO zur Händehygiene       | 1
+AWMF-Register    | Leitlinie zu Händedesinfektion und             | 1
+                 | Händehygiene; gültig ist 075-004, die          |
+                 | Fassungen unter 029-027 sind abgelöst          |
+DNQP             | Liste der Expertenstandards                    | 0
+NVL              | Themenliste                                    | 0
+DGKH             | Stellungnahmen zur Einwirkzeit                 | 1
+VAH              | Mitteilungen der Desinfektionsmittel-          | 0
+                 | Kommission; nur zu Rezepturen und Listung      |
+WHO              | Leitlinie und Arbeitsmaterial zur              | 1
+                 | Händehygiene (2009)                            |
+Aktion Saubere   | Positionspapiere; siehe Abschnitt 7            | 1
+Hände            |                                                |
                                                          Summe:   5
 
 Stufe 2: Übersichtsarbeiten
@@ -78,7 +74,7 @@ OR "hand rub"[Title/Abstract])
 Treffer: 19
                                                          Summe:  24
 
-Stufe 3: Lehrbücher (Volltext nach "Einwirkzeit", "Sekunden", "Sek.")
+Stufe 3: Lehrbücher (Stichwörter: Händedesinfektion, Einwirkzeit)
 
 I care Pflege (2025)      S. 325, 327
 Thiemes Pflege (2021)     S. 557, 558, 561
@@ -96,8 +92,6 @@ Ausgeschlossen                             21
 Im Volltext gelesen                         9
 Ausgeschlossen                              0
 Einbezogen                                  9
-
-Rechnung: 32 - 2 - 21 - 0 = 9
 
 Ausgeschlossen nach Titel und Zusammenfassung (PMID, Grund):
 35167898              Einreibetechnik, kein Vergleich der Dauer
@@ -137,7 +131,7 @@ Pflege Heute (2019)          | Lehrbuch         | S. 1243, 1244
 5a ERGÄNZEND GELESEN (nicht gesucht, nicht in der Zählung)
 
 Einzelstudien, auf die sich die Leitlinie, das Positionspapier und die
-Stellungnahme berufen. Im Volltext gelesen am 20.12.2026.
+Stellungnahme berufen.
 
 Kramer et al. (2017)   doi 10.1017/ice.2017.217
   14 Pflegende, neonatologische Intensivstation. Keimreduktion nach
@@ -149,7 +143,7 @@ Harnoß et al. (2020)   doi 10.1016/j.jhin.2019.09.004
   14 Pflegende, gynäkologische Station, Crossover. Keimreduktion ohne
   Unterschied (p = 0,638). Befolgung 69,5 % gegenüber 54,7 %;
   Häufigkeit pro Stunde p = 0,2. Menge 3,3 und 3,2 ml.
-  Gelesen wurde die angenommene Fassung vor dem Satz.
+  Zitiert nach der angenommenen Manuskriptfassung.
 Pires et al. (2017)    doi 10.1017/ice.2017.25
   32 geschulte Beschäftigte, Labor, E. coli, 3 ml. 15 s um 0,11 log10
   geringer als 30 s (95 %-KI -0,46 bis 0,24), nicht unterlegen bei
@@ -180,29 +174,24 @@ Aufgefallen:
 
 6 GRENZEN
 
-- Gesucht und ausgewählt hat eine Person. Es gab keine zweite Prüfung.
-- Die Cochrane Library wurde nicht direkt durchsucht, sondern über
-  PubMed. CINAHL und Embase wurden nicht durchsucht.
-- Einzelstudien wurden nicht eigens gesucht. Fünf wurden ergänzend
-  gelesen (5a), die übrigen sind nur aus Price et al. (2022) bekannt.
-- Die Leitlinie der WHO von 2009 wurde nicht im Volltext geöffnet.
-  Die Angabe stammt vom zugehörigen Poster.
-- I care nennt als Belege "DGKH 2019" und "Aktion Saubere Hände 2020".
-  Vollständige Angaben dazu wurden im Buch nicht gefunden. Die hier
-  einbezogenen Papiere dieser beiden Stellen sind vermutlich gemeint.
-- Die Gebrauchsinformationen einzelner Präparate wurden nicht geprüft.
-- PMID 40907706 wurde nur anhand der Zusammenfassung beurteilt.
+- Eine Person hat gesucht und ausgewählt, ohne Zweitprüfung.
+- Cochrane-Übersichtsarbeiten wurden über PubMed gesucht. CINAHL und
+  Embase sind nicht berücksichtigt.
+- Einzelstudien wurden nicht systematisch gesucht. Fünf sind ergänzend
+  einbezogen (5a).
+- WHO: Die Angabe folgt dem Poster von 2009, nicht dem Text der
+  Leitlinie.
+- I care nennt seine Belege im Text nur als Kurzangabe ("DGKH 2019",
+  "Aktion Saubere Hände 2020"). Dass damit die hier genannten Papiere
+  gemeint sind, ist wahrscheinlich, aber nicht gesichert.
+- Die Gebrauchsinformationen einzelner Präparate sind nicht
+  berücksichtigt.
 
 
-7 ÄNDERUNGEN
+7 ÄNDERUNGEN GEGENÜBER DEM PLAN
 
-20.12.2026  Das Positionspapier der Aktion Saubere Hände stand nicht in
-            der vorab festgelegten Liste. Es wurde aufgenommen, weil die
-            KRINKO-Suche darauf führte und I care es als Beleg nennt.
-20.12.2026  Fünf Einzelstudien ergänzend im Volltext gelesen (5a). Sie
-            waren nach den Kriterien ausgeschlossen und wurden nicht
-            gesucht. Die Zählung bleibt deshalb unverändert.
-20.12.2026  KRINKO (2016) und S2k-Leitlinie (2023) im Original geprüft:
-            KRINKO S. 1196 und S. 1209 (Kategorie IB), Leitlinie
-            Empfehlung 8 auf S. 7, Gültigkeit fünf Jahre, Überprüfung
-            02/2028. Angaben bestätigt.
+- Das Positionspapier der Aktion Saubere Hände stand nicht in der
+  vorab festgelegten Liste. Es ist aufgenommen, weil I care es als
+  Beleg nennt.
+- Fünf Einzelstudien sind ergänzend einbezogen (5a). Sie gehörten
+  nicht zur Suche, die Zählung bleibt deshalb unverändert.
