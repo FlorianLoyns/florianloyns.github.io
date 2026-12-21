@@ -228,27 +228,6 @@ p, li, dd, blockquote, figcaption { overflow-wrap: break-word; }
   transition: color .15s ease;
 }
 .site-foot a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
-/* Signet: Segelboot rechts in der Fußzeile, Farbe folgt der Schrift (hell und dunkel aus einer Datei) */
-.site-foot .signet {
-  margin-left: auto; flex: none; width: 50px; height: 48px; background: var(--ink);
-  -webkit-mask: url(/img/signet-boot.png) center / contain no-repeat;
-          mask: url(/img/signet-boot.png) center / contain no-repeat;
-}
-@media (max-width: 640px) { .site-foot .signet { flex: 0 0 100%; margin: 8px 0 0; } }
-@media print { .site-foot .signet { display: none; } }
-/* Boot groß auf der Fehlerseite */
-.signet-gross {
-  width: min(190px, 50vw); aspect-ratio: 509 / 482; background: var(--ink); margin: 0 0 28px -6px;
-  -webkit-mask: url(/img/signet-boot.png) center / contain no-repeat;
-          mask: url(/img/signet-boot.png) center / contain no-repeat;
-}
-/* klein: nur das Boot, ohne Spruch */
-.signet-schluss {
-  margin: 56px auto 8px; width: 100px; aspect-ratio: 509 / 482; background: var(--ink);
-  -webkit-mask: url(/img/signet-boot.png) center / contain no-repeat;
-          mask: url(/img/signet-boot.png) center / contain no-repeat;
-}
-
 /* ---------- Buttons ---------- */
 .btn {
   display: inline-flex; align-items: center; gap: 8px;
